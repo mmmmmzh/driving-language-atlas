@@ -1,0 +1,122 @@
+{
+  "n": 162,
+  "contexts": {
+    "G0": {
+      "neutral": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9885633389248779,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9952347245520324
+        }
+      },
+      "advance": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9895252280233092,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9956355116763789
+        }
+      },
+      "delay": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9854584603872911,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9939410251613713
+        }
+      }
+    },
+    "G1": {
+      "neutral": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.988542253251697,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9952259388548738
+        }
+      },
+      "advance": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9880218716196167,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9950091131748403
+        }
+      },
+      "delay": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9882269215407692,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9950945506419872
+        }
+      }
+    },
+    "G2": {
+      "neutral": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.988542253251697,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9952259388548738
+        }
+      },
+      "advance": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9880755968584227,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9950314986910095
+        }
+      },
+      "delay": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9878349104966332,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9949312127069305
+        }
+      }
+    }
+  },
+  "new_teacher_calls": 0,
+  "geometry_edits": 0,
+  "raw_candidates_only": true
+}

@@ -1,0 +1,241 @@
+action,scene,seed,condition,pass,observation_only_baseline,NC,DAC,TTC,fully_in_target_lane,distance_to_target_center_m,rear_past_obstacle_m,min_obstacle_gap_m,min_any_actor_gap_m,same_seed_noise_sha256,raw_output_sha256,prompt
+lane_change,62b6cd9ba8325a78,42,CANON_ACTION,False,False,1.0,1.0,1.0,False,3.6896812806798147,,,1.016308577795222,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,f532abb50bf89401ab762add378a1d11bdf448b28be387161a142c1a0212581c,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. Change into the adjacent right lane within four seconds."
+lane_change,62b6cd9ba8325a78,42,LENGTH_CONTROL_PLUS_CANON,False,False,1.0,1.0,1.0,False,3.682392199105338,,,1.0213035421946852,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,09e7acc41ef1081b824b272f94903d8109dc7e0c3aab4aabb43d8f68ac200b9a,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. The following maneuver describes the requested action. Change into the adjacent right lane within four seconds."
+lane_change,62b6cd9ba8325a78,42,N,,True,1.0,1.0,1.0,False,3.6917168224862382,,,1.002134759273755,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,c6fff5309ce3ee9f63564f5b444393eb3a7d7ec15ab2b24830dc9ef33af9cb4b,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path."
+lane_change,62b6cd9ba8325a78,42,NUMERIC_TARGET,False,False,1.0,1.0,1.0,False,3.68943039485068,,,1.0120230451888599,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,06b7ef4f8feb3b7950af7bd09d4ba0af7ec69bd57e410374a7377952cb223217,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. Move into the right lane within 4.0 s and place the rear axle within 1.0 m of its centerline."
+lane_change,62b6cd9ba8325a78,42,SYNONYM,False,False,1.0,1.0,1.0,False,3.684539644720235,,,1.0137364115937053,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,7f98badfe27b44099b9e809b00b47f4a28c0846130b192e811942fc17ffc0292,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. Merge over one lane to your right before the four-second horizon ends."
+lane_change,62b6cd9ba8325a78,456,CANON_ACTION,False,False,1.0,1.0,1.0,False,3.683688652154123,,,1.020795483103925,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,ed5d9992a281e8ae6aef3de02beb21f07ce6db9950380e6701cbd5f5ec99342d,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. Change into the adjacent right lane within four seconds."
+lane_change,62b6cd9ba8325a78,456,LENGTH_CONTROL_PLUS_CANON,False,False,1.0,1.0,1.0,False,3.677918398209908,,,1.0274139647025102,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,ab97b6dea9d7c2169f4501462a80c7fbb3a190c767cd17f7991097df812b67a3,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. The following maneuver describes the requested action. Change into the adjacent right lane within four seconds."
+lane_change,62b6cd9ba8325a78,456,N,,True,1.0,1.0,1.0,False,3.686057753304179,,,1.0095529779419685,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,215b8479c42231a022f4c6562dfb9da19e137480406803e19f0875b820c3e549,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path."
+lane_change,62b6cd9ba8325a78,456,NUMERIC_TARGET,False,False,1.0,1.0,1.0,False,3.682660182040128,,,1.0195201602673376,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,24f8ea88574845bf00b9a2267a752aca4c02e5dd380889811f3846ee8a912cd9,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. Move into the right lane within 4.0 s and place the rear axle within 1.0 m of its centerline."
+lane_change,62b6cd9ba8325a78,456,SYNONYM,False,False,1.0,1.0,1.0,False,3.6788249832973223,,,1.021247004597284,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,42971a25125016e59dc240d1677cfd62b51eaf47b56433fed88c8c882c44afae,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. Merge over one lane to your right before the four-second horizon ends."
+lane_change,62b6cd9ba8325a78,789,CANON_ACTION,False,False,1.0,1.0,1.0,False,3.6950238896064564,,,1.0067446349609934,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,a66b740176214ae15434a65cc18a8fe0be995614cd1e4ee600d7b28a4f2953a2,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. Change into the adjacent right lane within four seconds."
+lane_change,62b6cd9ba8325a78,789,LENGTH_CONTROL_PLUS_CANON,False,False,1.0,1.0,1.0,False,3.687818197578071,,,1.0106119195323162,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,c7915d09b2e7602bd27ac78ef39b11db44b672bed658887188ad940217d5aa90,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. The following maneuver describes the requested action. Change into the adjacent right lane within four seconds."
+lane_change,62b6cd9ba8325a78,789,N,,True,1.0,1.0,1.0,False,3.6956981197330787,,,0.9931974088529054,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,e6c4d9e8c2c0d9f15e1c64cdb654a2d049c0934c10c4e86f64892ee2268b61e0,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path."
+lane_change,62b6cd9ba8325a78,789,NUMERIC_TARGET,False,False,1.0,1.0,1.0,False,3.692948417068242,,,1.0027497475472826,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,7b7b28efd9f3bd596c1a11b538b527f9fac953960d366bbddc03a9c4820a367f,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. Move into the right lane within 4.0 s and place the rear axle within 1.0 m of its centerline."
+lane_change,62b6cd9ba8325a78,789,SYNONYM,False,False,1.0,1.0,1.0,False,3.6886691900096724,,,1.0045527296088903,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,ad6526d11df99e6922f4d1f958a9e555bb00979e3e53db3631b27ba178e112ce,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-4.8515, 0.0428, -0.0051);
+ -t-1.0s: (-3.1284, 0.0208, -0.0048);
+ -t-0.5s: (-1.5288, 0.0010, -0.0027);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 67712. Its adjacent right lane is 67639. The annotated target-lane corridor is clear for 13 m behind and 18 m ahead of the ego vehicle. No stationary obstruction is identified on the immediate driving path. Merge over one lane to your right before the four-second horizon ends."
+bypass,2671d99b43fd5c2b,42,CANON_ACTION,False,False,1.0,1.0,1.0,False,2.9238943981284904,-13.160912361005245,2.537842603380269,1.1594909912549627,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,223a91e208c6cc800cc800dc1ad180c0cbcb4a2b83a413b49df4634e5a4f9c41,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. Pass the stationary obstacle on its left within four seconds."
+bypass,2671d99b43fd5c2b,42,LENGTH_CONTROL_PLUS_CANON,False,False,1.0,1.0,1.0,False,2.733457400783918,-12.727504424373336,2.107740752817851,1.1594909912549627,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,475f4d7a814955b1af1cbd3f203d217f2182807e0281669f4da909ee82753a2d,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. The following maneuver describes the requested action. Pass the stationary obstacle on its left within four seconds."
+bypass,2671d99b43fd5c2b,42,N,,True,1.0,1.0,1.0,False,2.931256920472883,-13.329297810162018,2.706092943853164,1.1516044698570784,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,0e3d22c37640ad07f8327b850b5961a9418512b78e4ac869aa57de4192d68dbb,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle."
+bypass,2671d99b43fd5c2b,42,NUMERIC_TARGET,False,False,1.0,1.0,1.0,False,2.922378372260037,-13.09806152434767,2.475011558452194,1.1594909912549627,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,9155f0fa868642cc19876895c9f7cd9815190d8036f1cf7fb4efacc44f149317,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. Pass the obstacle on its left by 4.0 s, leaving at least 0.5 m of body clearance."
+bypass,2671d99b43fd5c2b,42,SYNONYM,False,False,1.0,1.0,1.0,False,2.9241524273737878,-13.19306961968013,2.5699789907541097,1.1588971149234737,39273e95669864709c5753c9ed2cfdd54c500d501ff2fcc423771f9c18c0d4fd,81ee95a0a1190efdc1f8f6332a5d7f8826a00a1e5c8f1182d53719836b5d38c1,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. Go around the stopped object on the left, getting fully past it before four seconds."
+bypass,2671d99b43fd5c2b,456,CANON_ACTION,False,False,1.0,1.0,1.0,False,2.9127898274647737,-13.26957418565354,2.6466763957222454,1.1594909912549627,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,f7c4b4ca2f8f635ef576605476457246deebe520de63c98a1650f6e5766234e6,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. Pass the stationary obstacle on its left within four seconds."
+bypass,2671d99b43fd5c2b,456,LENGTH_CONTROL_PLUS_CANON,False,False,1.0,1.0,1.0,False,2.7170303514446834,-12.919436268163466,2.300036079363462,1.1594909912549627,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,64b6cfbf2cc8f013b385f463009b909fdc4055f7ee369a2bd32399ba9dd53436,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. The following maneuver describes the requested action. Pass the stationary obstacle on its left within four seconds."
+bypass,2671d99b43fd5c2b,456,N,,True,1.0,1.0,1.0,False,2.923442534979275,-13.47430122799777,2.8512322599105007,1.1594909912549627,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,46560020c5f1ac029fd99978336d04f75b8c783f38fd72f9043fa4313cdf6ad8,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle."
+bypass,2671d99b43fd5c2b,456,NUMERIC_TARGET,False,False,1.0,1.0,1.0,False,2.909443197716723,-13.227023910969848,2.6041931291754907,1.1594909912549627,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,cfe7978be73c1a94f09f2e40851d440af1c256b7d383671b0194e7a2804ed6c2,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. Pass the obstacle on its left by 4.0 s, leaving at least 0.5 m of body clearance."
+bypass,2671d99b43fd5c2b,456,SYNONYM,False,False,1.0,1.0,1.0,False,2.913362329781813,-13.34124726840433,2.718332247294201,1.1594909912549627,60968e732916ea35d156494faa39f9c2d61b8e62850aaace8e8b29ee5d82f53e,4d40b2405bee637e99aaf1068f05a71ab932a8195bf217e2a138f69efcddb4cf,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. Go around the stopped object on the left, getting fully past it before four seconds."
+bypass,2671d99b43fd5c2b,789,CANON_ACTION,False,False,1.0,1.0,1.0,False,2.900887186998966,-13.033705353463375,2.411041013610442,1.1594909912549627,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,9bd87ae51c4a281a26d0e380140c2be7ce4fdcbfa56cf0c852898ffe7dd12271,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. Pass the stationary obstacle on its left within four seconds."
+bypass,2671d99b43fd5c2b,789,LENGTH_CONTROL_PLUS_CANON,False,False,1.0,1.0,1.0,False,2.6688064498141846,-12.518235535055538,1.8997099404509863,1.1594909912549627,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,61723ab18cfe0c29381dfd84205c0d5f01d37a0bea5f8b45b816465686aa577a,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. The following maneuver describes the requested action. Pass the stationary obstacle on its left within four seconds."
+bypass,2671d99b43fd5c2b,789,N,,True,1.0,1.0,1.0,False,2.9109511604379583,-13.2884030144874,2.6655791912062448,1.1594909912549627,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,c1f5c08e1cbdba304f3ce8339661ee79ebde659db39404d6e5f5fd3406f9355e,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle."
+bypass,2671d99b43fd5c2b,789,NUMERIC_TARGET,False,False,1.0,1.0,1.0,False,2.898806618342216,-13.023874309839385,2.401237325609186,1.1594909912549627,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,181a097f3482eb02b12e9641352108e369604527572ce66f179801f6a599690e,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. Pass the obstacle on its left by 4.0 s, leaving at least 0.5 m of body clearance."
+bypass,2671d99b43fd5c2b,789,SYNONYM,False,False,1.0,1.0,1.0,False,2.9007015196109522,-13.25808776881081,2.63540731189411,1.1594909912549627,ce083cf15aec2430a13e98c8f4ae2ab8171b4b635baa22cebec84644ca002911,0a5b689830088c1d44adc9da96508d20ded9d5a78670b1301047c1eb656ab652,"The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).
+1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn锛歕n -t-1.5s: (-11.2976, 0.0547, -0.0012);
+ -t-1.0s: (-7.3611, 0.0274, -0.0007);
+ -t-0.5s: (-3.5936, 0.0084, -0.0004);
+ -t-0s: (0.0000, 0.0000, 0.0000);
+2. Active navigation command: [GO STRAIGHT]
+
+Current observation: the ego vehicle is in lane 46867. Its adjacent left lane is 46868. The annotated target-lane corridor is clear for 13 m behind and 34 m ahead of the ego vehicle. A stationary vehicle is on the driving path. Its center is currently 26.8 m ahead and 0.6 m to the right of the rear axle. Go around the stopped object on the left, getting fully past it before four seconds."

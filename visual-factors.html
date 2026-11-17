@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>把视觉因素逐项拆开 · Driving Language Atlas</title>
+  <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="model-response.css">
+  <link rel="stylesheet" href="visual-factors.css">
+  <script defer src="visual-factors-data.js"></script><script defer src="visual-factors.js"></script>
+</head>
+<body>
+  <header class="diag-mast"><a href="index.html">Driving Language Atlas</a><a href="model-influence.html">影响因素研究 ↗</a></header>
+  <main class="diag-page vf-page">
+    <header class="diag-lead">
+      <p>Qwen-Drive-1.0-4B　/　同场视觉对照</p>
+      <h1>同一个场景，<br>逐项改变画面。</h1>
+      <p>每组都固定同一驾驶场景，改变路缘线索、前车、行人所在区域，或过去图像的时序。指令、导航、数值运动历史和采样噪声保持一致，比较模型说了什么、预测了怎样的轨迹。</p>
+    </header>
+    <nav class="diag-nav" aria-label="页面章节"><a href="#overview">四因素总图</a><a href="#experiment">逐帧核对</a><a href="#protocol">干预与判读</a></nav>
+    <section id="overview" class="vf-overview" aria-labelledby="vf-overview-title">
+      <div class="vf-overview-heading">
+        <div><h2 id="vf-overview-title">哪些视觉线索改变了轨迹？</h2><p>每项一组配对对照。点击任一面板，核对完整三视图、原生预测与三个种子的结果。</p></div>
+        <div class="vf-overview-downloads"><a href="assets/visual-factors-overview/overview.png" download>整图 PNG</a><a href="assets/visual-factors-overview/overview.pdf" download>整图 PDF</a></div>
+      </div>
+      <div class="vf-legend vf-overview-legend" aria-label="总图轨迹图例"><span><i style="background:#326d57"></i>原始输入</span><span><i style="background:#7a7796"></i>邻近背景对照</span><span><i style="background:#b2752b"></i>目标因素干预</span></div>
+      <div class="vf-overview-panels">
+        <figure class="vf-overview-item"><a class="vf-overview-panel" href="#experiment" data-vf-overview data-factor="road" data-scene="4928802ac51c52fb" data-operation="blur" data-seed="42" aria-label="道路线索，查看波士顿局部低通的完整对照">
+          <img width="2172" height="1926" src="assets/visual-factors-overview/road.png" alt="道路线索。原图与路缘、出口窄带低通输入，以及真实地图上的自车跟踪轨迹与同刻位置差。">
+          <span>核对道路线索的输入与输出</span>
+        </a><a class="vf-overview-zoom" href="assets/visual-factors-overview/road.png" target="_blank" rel="noopener" aria-label="放大道路线索总图，在新标签页打开">放大图</a></figure>
+        <figure class="vf-overview-item"><a class="vf-overview-panel" href="#experiment" data-vf-overview data-factor="lead" data-scene="4928802ac51c52fb" data-operation="blur" data-seed="42" aria-label="前车，查看波士顿局部低通的完整对照">
+          <img width="2172" height="1926" src="assets/visual-factors-overview/lead.png" alt="前车。原图与同车道前车低通输入，以及真实地图上的自车跟踪轨迹与同刻位置差。">
+          <span>核对前车的输入与输出</span>
+        </a><a class="vf-overview-zoom" href="assets/visual-factors-overview/lead.png" target="_blank" rel="noopener" aria-label="放大前车总图，在新标签页打开">放大图</a></figure>
+        <figure class="vf-overview-item"><a class="vf-overview-panel" href="#experiment" data-vf-overview data-factor="pedestrian" data-scene="e95446d5e0ef57f2" data-operation="blur" data-seed="42" aria-label="行人，查看拉斯维加斯横道70697局部低通的完整对照">
+          <img width="2172" height="1926" src="assets/visual-factors-overview/pedestrian.png" alt="行人。原图与横道行人区域低通输入，以及真实地图上的自车跟踪轨迹与同刻位置差。">
+          <span>核对行人的输入与输出</span>
+        </a><a class="vf-overview-zoom" href="assets/visual-factors-overview/pedestrian.png" target="_blank" rel="noopener" aria-label="放大行人总图，在新标签页打开">放大图</a></figure>
+        <figure class="vf-overview-item"><a class="vf-overview-panel" href="#experiment" data-vf-overview data-factor="visual_history" data-scene="4928802ac51c52fb" data-operation="repeat_current" data-seed="42" aria-label="画面运动历史，查看波士顿重复当前画面的完整对照">
+          <img width="2172" height="1926" src="assets/visual-factors-overview/visual-history.png" alt="画面运动历史。当前图像相同，对比原始四帧与重复当前帧时的自车跟踪轨迹与同刻位置差。">
+          <span>核对画面运动历史的输入与输出</span>
+        </a><a class="vf-overview-zoom" href="assets/visual-factors-overview/visual-history.png" target="_blank" rel="noopener" aria-label="放大画面运动历史总图，在新标签页打开">放大图</a></figure>
+      </div>
+      <p class="diag-fine vf-overview-note">四图均取种子 42，前三组使用局部低通。鸟瞰图由真实日志地图与实测预测的 PDM 自车跟踪重绘，显示 0–4 秒的开环结果。曲线均为相对同一种子原始轨迹的同刻后轴位置距离。周车的 0 秒与 4 秒位置取自同段日志，未模拟其对预测自车的反应。</p>
+      <details id="vf-overview-evidence" class="vf-overview-evidence">
+        <summary>查看全部 21 组对照</summary>
+        <p>补图汇总 5 个独立场景的原生预测，取 0.1–4 秒的同刻均距。区域干预绘制目标减等形背景的配对差，历史干预绘制相对原始时序的偏移。每组包含三个配对种子，点为均值，横线为样本标准差。不同因素的编辑面积与场景组成不同，不能据此做重要性排序。</p>
+        <a class="vf-evidence-image" href="assets/visual-factors-overview/overview-evidence.png" target="_blank" rel="noopener" aria-label="放大全部21组原生预测对照图，在新标签页打开"><img loading="lazy" width="4740" height="3150" src="assets/visual-factors-overview/overview-evidence.png" alt="全部21组原生预测对照。道路和行人响应接近邻近背景，前车响应因场景和操作不同，重排或重复过去图像也影响预测。图中展示每个种子、均值与样本标准差。"></a>
+        <div class="vf-evidence-downloads"><a href="assets/visual-factors-overview/overview-evidence.png" download>补图 PNG</a><a href="assets/visual-factors-overview/overview-evidence.pdf" download>补图 PDF</a><a href="assets/visual-factors-overview/overview-source-data.json" download>图表数值 JSON</a><a href="evidence/visual-factors-overview.md">分析说明</a></div>
+      </details>
+    </section>
+    <section id="experiment" tabindex="-1" aria-labelledby="vf-experiment-title">
+      <h2 id="vf-experiment-title">逐帧核对输入与输出</h2>
+      <div class="vf-controls">
+        <label>视觉因素<select id="vf-factor"></select></label>
+        <label>真实场景<select id="vf-scene"></select></label>
+        <label>操作<select id="vf-operation"></select></label>
+        <label>配对种子<select id="vf-seed"></select></label>
+      </div>
+      <p id="vf-condition" class="vf-condition"></p>
+      <details class="vf-instruction"><summary>本组共同的模型指令</summary><blockquote id="vf-instruction" lang="en"></blockquote></details>
+      <div class="vf-timeline"><label for="vf-frame">输入时刻</label><input id="vf-frame" type="range" min="0" max="3" step="1" value="3"><output id="vf-time" for="vf-frame">0.0 s</output></div>
+      <div id="vf-images" class="vf-images"></div>
+      <p class="diag-fine">此处展示逐帧同步缩图。模型使用原尺寸图像和同一份官方预处理。</p>
+      <div class="vf-outcomes">
+        <figure class="vf-plot"><figcaption>模型原生轨迹 · 当前后轴坐标</figcaption><div id="vf-plot"></div><div id="vf-legend" class="vf-legend"></div><div id="vf-deviations"></div></figure>
+        <div id="vf-answers" class="vf-answers"></div>
+      </div>
+      <div id="vf-measures" class="vf-measures"></div>
+      <p id="vf-paired" class="vf-paired"></p>
+      <p class="diag-fine">轨迹取 0.1–4.0 秒，共 40 点，与同一次运行、同一种子的原图预测比较。同刻均距为位置差的均值，RMS 为均方根，端点差取第 4 秒。横向正值向左，纵向正值向前。</p>
+      <a id="vf-source" href="evidence/visual-factors-display.json">本组原始输入与逐条结果 ↗</a>
+    </section>
+    <section id="protocol">
+      <h2>能从这些变化读出什么？</h2>
+      <p>对象组用区域遮挡或低通降低局部图像信息，再对邻近背景施加相同操作。波士顿前车使用逐帧人工核验的车身轮廓，避免把邻车混入目标区域。其余目标从三维标注框投影，并处理近处对象的遮挡关系。三维框同时包含部分背景。</p>
+      <p>多数对照用同形状、等面积、同高度的水平平移。红灯前车场景的画面拥挤，匹配背景采用二维平移，高度也有变化。辅助生成修补只在登记的局部支撑内合成，保留区域外的实拍像素，仍可观察到局部路面接缝。目标组和背景组应成对阅读。</p>
+      <p>道路组只处理人工核验过的前相机路缘及出口窄带。匹兹堡的邻近对照还包含其他道路标记。这组结果衡量所选线索的可见性，无法代表完整路口结构变化。所有对象和道路线索干预均保留各自区域外的实拍像素。</p>
+      <p>运动历史组在三路相机使用相同时间映射，只逆置前三帧，或在四个输入槽位重复当前画面。当前三张图逐像素保留。画面中的自车和周车运动会一起改变，数值历史继续使用原记录。</p>
+      <p>本页使用固定场景的开环模型输出和自车跟踪。图像中对象的未来交互与碰撞安全，需要在同步更新的交通状态中另行计算。</p>
+      <p class="diag-fine"><a href="evidence/visual-factors-protocol.md">冻结方案与输入校验</a> · <a href="model-influence.html">回看完整输入因素研究</a></p>
+    </section>
+  </main>
+</body>
+</html>

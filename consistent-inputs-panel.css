@@ -1,0 +1,21 @@
+#consistent-inputs-panel{margin:1.4rem 0;color:#243631;font-size:1rem;font-variant-numeric:tabular-nums}
+#consistent-inputs-panel .sci-bar{border-block:1px solid #b8c5bb;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+#consistent-inputs-panel .sci-field,#consistent-inputs-panel .sci-marker{display:flex;align-items:center;gap:.55rem;color:#35574e;font-size:.87rem}
+#consistent-inputs-panel select{background:#f8f9f3;color:#243c33;border:1px solid #abbbb1;border-radius:.35rem;font:inherit;padding:.5rem .65rem;max-width:100%}
+#consistent-inputs-panel input{width:1rem;height:1rem;accent-color:#376658}
+#consistent-inputs-panel .sci-compare{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.1rem}
+#consistent-inputs-panel .sci-card{padding:1rem 0 .4rem}
+#consistent-inputs-panel .sci-card h4{font-size:1.1rem;font-weight:650;letter-spacing:.03em;margin:0}
+#consistent-inputs-panel .sci-facts,#consistent-inputs-panel .sci-caption,#consistent-inputs-panel .sci-overline{color:#53695e;font-size:.79rem;line-height:1.6;margin:.35rem 0 .65rem}
+#consistent-inputs-panel .sci-facts{min-height:2.6em}
+#consistent-inputs-panel .sci-photo img,#consistent-inputs-panel .sci-map{width:100%;height:auto;display:block}
+#consistent-inputs-panel .sci-raw,#consistent-inputs-panel .sci-task{font:1.1rem/1.46 Georgia,serif;color:#25483d;margin:.3rem 0 .8rem}
+#consistent-inputs-panel .sci-overline{margin:.75rem 0 0}
+#consistent-inputs-panel .sci-stats{display:grid;grid-template-columns:1fr auto;column-gap:.3rem;font-size:.83rem}
+#consistent-inputs-panel .sci-stats>*{border-top:1px solid #d3dbd1;margin:0;padding:.32rem 0}
+#consistent-inputs-panel .sci-stats dd{text-align:right}
+#consistent-inputs-panel .sci-context{border-block:1px solid #c5cec4;padding:.65rem 0;margin:1rem 0}
+#consistent-inputs-panel summary{cursor:pointer;color:#2c584a;font-size:.9rem}
+#consistent-inputs-panel .sci-map{max-height:410px;object-fit:contain;margin:.8rem auto;background:#f5f5ee}
+#consistent-inputs-panel .sci-evidence{font-size:.85rem}
+@media(max-width:650px){#consistent-inputs-panel .sci-compare{grid-template-columns:1fr;gap:0}#consistent-inputs-panel .sci-facts{min-height:0}#consistent-inputs-panel .sci-bar{align-items:flex-start;flex-wrap:wrap;gap:.5rem 1.1rem}#consistent-inputs-panel .sci-marker{align-self:center}}

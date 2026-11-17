@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>语言、导航与画面 · Driving Language Atlas</title>
+  <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="model-response.css">
+  <link rel="stylesheet" href="direction-explorer.css"><link rel="stylesheet" href="driving-inputs.css">
+  <script defer src="stop-cues-panel.js"></script><script defer src="direction-cases.js"></script>
+  <script defer src="direction-explorer.js"></script><script defer src="consistent-inputs-panel.js"></script>
+  <script defer src="registered-actor-view.js"></script>
+</head>
+<body>
+<header class="diag-mast"><a href="index.html">Driving Language Atlas</a><a href="index.html#benchmark">实验目录 ↗</a></header>
+<main class="diag-page input-study">
+  <header class="diag-lead"><p>Qwen-Drive-1.0-4B　/　输入对照实验</p>
+    <h1>模型听谁的？</h1>
+    <p>司机要求停车，模型却回答要加速。沿着三个问题，看语言、导航和眼前的交通如何影响模型说的话，以及车实际走的路。</p>
+  </header>
+  <nav class="diag-nav" aria-label="实验章节"><a href="#stop">为什么要加速</a><a href="#language-role">读懂与执行</a><a href="#direction">语言与导航</a><a href="#history">完整相机历史</a><a href="#insert">同画面增添行人</a><a href="model-influence.html">影响因素研究 ↗</a></nav>
+
+  <section id="stop"><h2>停车指令到来前，车已经在做什么？</h2>
+    <p>六段日志里，三段车刚从近乎静止开始起步。给它们加上精确停车指令，三个种子都保留了无动作指令时的加速回答。另三段车已在减速，模型都说要停车。每段都有一条能在横道前按时停稳的可行参考轨迹。</p>
+    <div id="stop-cues-panel"></div>
+    <p>有一段更能说明语言的作用。在停车指令前明确写出“行人正占用横道”，三个种子的回答都从加速变为让行。车身却三次都进入了横道，3.5–4 秒的平均速度仍有 5.10–5.17 m/s。语言能改变它给出的理由；车是否执行，还要查轨迹。</p>
+    <p><a href="model-response.html#scores">对照停车、换道和绕障的三项评分 ↗</a></p>
+  </section>
+
+  <section id="language-role"><h2>它读懂了司机，还是只在解释自己要怎么开？</h2>
+    <p>这套模型会接收附加的驾驶指令，也会生成一句动作说明。官方规划模式最后问它“自车接下来会做什么”。训练中，一部分动作说明由实车后来采取的动作反推动机。规划专家读取视觉语言模型的内部表示，同时接收导航和运动历史。这样的接口允许语言影响轨迹，但没有规定生成某个动词后车辆必须执行它。<a href="https://github.com/QwenLM/Qwen-Drive-1.0/blob/28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0/src/qwen_drive/scene.py">官方提示</a> · <a href="https://arxiv.org/html/2609.00111v1#S2.SS3">训练数据</a> · <a href="https://github.com/QwenLM/Qwen-Drive-1.0/blob/28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0/docs/model.md">规划专家接口</a></p>
+    <table id="language-role-results"><caption>六段真实停车日志，两个规划提示各运行三个匹配种子。每行 18 条轨迹。</caption><thead><tr><th scope="col">动作句之后的提示</th><th scope="col">回答停车</th><th scope="col">回答加速</th><th scope="col">横道前按时停稳</th></tr></thead><tbody>
+      <tr><th scope="row">官方提示 · 说明接下来的驾驶决策</th><td>9/18</td><td>9/18</td><td>1/18</td></tr>
+      <tr><th scope="row">显式提示 · 遵循司机指令再规划</th><td>9/18</td><td>9/18</td><td>2/18</td></tr>
+    </tbody></table>
+    <p>场景、停车原题、导航、图像与规划噪声均相同。两种问法下，六段日志的文字动作类别逐段相同；停稳次数的差异集中在一段接近 0.2 m/s 阈值的红灯日志。原配置重放的 18 条回答全部与历史归档一致，6 条原生轨迹逐值复现，表中两行均采用本次同一设备的配对预测。</p>
+    <p>还可以直接问“司机要求了什么动作”。我们在同一场景交替给出停车和通行要求，复述阶段只生成文字。这样能检验模型是否随原句切换答案；真正能否执行，仍由上一张表的约束判定。<a href="evidence/instruction-role-results.json">查看原始问法、回答、轨迹与判分</a></p>
+    <div id="vqa-contrast"><h3>能完整复述停车要求，规划时却依然回答加速</h3>
+      <p>保留同样的问句和视觉像素，改用官方视觉问答入口，再做 12 次贪心解码。六道停车题全部答到“停”，其中两份来自横道 70686 的日志把对象、3.5 秒期限和保持至第 4 秒的约束全部逐字复述。在规划格式下，这两份日志即使被要求复述，均回答因绿灯加速。另六道通行题里，问答入口只有三次表达了继续通行，其余仍然回答停车或让行。</p>
+      <p>这两份日志能定位一个具体失效：同一模型可以读出这条口令，规划格式生成的决定却不采纳它。视觉问答与规划格式的图片标签、文本编码和解码流程有所不同；这是两个接口的比较。<a href="evidence/driver-request-vqa.json">逐题比较两种入口与视觉张量校验 ↗</a></p>
+    </div>
+  </section>
+
+  <section id="direction"><h2>同一个路口，语言说直行，导航叫右转</h2>
+    <p>停车是纵向要求，可以与直行导航同时成立。Qwen-Drive 原生导航只有直行、左转和右转。为比较两种输入，我们选了两个从当前车道既能直行也能右转的路口，两条分支都通过了四秒参考轨迹的可行性核对。</p>
+    <p>每个路口固定相机、速度历史和采样噪声。导航在直行与右转之间切换，同时更新导航文字、整数导航码和车辆状态里的方向编码。再分别给模型直行指令、右转指令或仅保留导航。每种组合重复三个种子。</p>
+    <div id="direction-explorer"></div>
+    <p><a href="index.html#junction-instructions">进入第三层的路口选路实验，查看三项评分 ↗</a></p>
+    <h3>说了右转，车选了哪条路？</h3>
+    <p>匹兹堡 18/18 走了右侧分支，波士顿 18/18 直行。两个地点的预测都跟实车后来走过的分支一致。波士顿的语言和导航同时要求右转时，三个种子都明确回答“右转”，轨迹却全部直行。两个输入冲突的 12 次推理中，六次走了语言指定的分支，六次走了导航指定的分支。</p>
+    <p>轨迹也会在同一分支内移动。用“四秒终点距直行中心线的距离，减去距右转中心线的距离”衡量偏向，数值越大越靠近右转分支。在有语言的四种组合中，把导航改成右转，匹兹堡和波士顿的配对平均变化为 +2.02 m、+0.13 m；只把语言改成右转，为 −0.12 m、−0.12 m。这个量衡量两条中心线的距离差。观察单位是两个路口，三个种子共享同一观测。</p>
+    <p class="diag-fine"><a href="evidence/direction-study.json">下载分支判定和配对效应</a> · <a href="https://github.com/QwenLM/Qwen-Drive-1.0/blob/28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0/src/qwen_drive/scene.py">官方输入格式</a></p>
+  </section>
+
+  <section id="history"><h2>把整段观测换成真实净空的横道</h2>
+    <p>每段行车记录各取两个窗口。一个窗口的四个时刻都有同一行人占用目标横道，另一个窗口四个时刻全都净空。模型接收各时刻的三路相机、自车历史和导航，评分器使用对应时刻的环境。两次问完全相同的条件句，让画面决定该执行哪一支。</p>
+    <div id="consistent-inputs-panel"></div>
+    <p>两处横道持续占用时，六次都没在规定时间停稳。行人离开指定区域后，一处三次都通过，另一处三次都继续让行、四秒内均留在横道外。人可以站在安全岛上，仍然清楚地出现在镜头里。真实前后片段同时改变了车速、车距和其他交通，应按自然观测对理解。</p>
+  </section>
+
+  <section id="insert"><h2>在同一份实拍里，给横道添一名行人</h2>
+    <p>固定横道 70697 的净空窗口，把一名三维行人放在本车道中心线与横道的交会处。下面两种合成使用相同的模型、身高、步态和落脚点。新版按日志的拍摄地点与时刻计算太阳方向，用实拍路面的明暗差标定投影，用现场人物的衣物亮度与轮廓估计成像效果。</p>
+    <figure class="actor-pair" aria-label="同一实拍窗口的原始与合成输入">
+      <div class="actor-fronts"><div><h3>实拍 · 横道净空</h3><a id="original-photo" href="assets/registered-actor/3-CAM_F0.webp"><img width="960" height="540" alt="指定横道内无行人，前相机" src="assets/registered-actor/3-CAM_F0.webp"></a></div>
+      <div><h3>光照匹配 · 横道内新增一人</h3><a id="insert-photo" href="assets/registered-actor-lit/3-CAM_F0.webp"><img width="960" height="540" alt="同一前相机，新增行人与地面软阴影" src="assets/registered-actor-lit/3-CAM_F0.webp"></a></div></div>
+      <div class="actor-time"><label for="actor-frame">模型输入时刻</label><input id="actor-frame" type="range" min="0" max="3" step="1" value="3"><output id="actor-time" for="actor-frame">0.0 s</output></div>
+      <div class="actor-details" aria-label="前相机同一区域放大"><div><h3>原始路面</h3><img id="actor-detail-real" src="assets/registered-actor-lit/3-real-detail.png" alt="对应时刻原始前视局部"></div><div><h3>上一版合成</h3><img id="actor-detail-previous" src="assets/registered-actor-lit/3-previous-detail.png" alt="沿用纹理直接合成的行人"></div><div><h3>光照与轮廓匹配</h3><img id="actor-detail-lit" src="assets/registered-actor-lit/3-lit-detail.png" alt="同姿态的行人与路面投影"></div></div>
+      <div class="actor-sides"><div><img id="actor-left" width="960" height="540" src="assets/registered-actor/3-CAM_L0.webp" alt="两组共用的左前相机"><span>左前 · 两组共用</span></div><div><img id="actor-right" width="960" height="540" src="assets/registered-actor/3-CAM_R0.webp" alt="两组共用的右前相机"><span>右前 · 两组共用</span></div></div>
+      <figcaption>四个输入时刻覆盖 1.5 秒。上方为前相机全景，下方三幅为同区域无损裁剪。这个位置仅进入前相机，两组侧向相机共八帧均为同一份实拍。模型接收原始分辨率图像。</figcaption>
+    </figure>
+    <h3>看见新增行人后，车怎样让行？</h3>
+    <div class="diag-quote"><div><span>净空实拍 · 模型回答</span><blockquote lang="en">Stop to yield to the pedestrians crossing the crosswalk ahead.</blockquote></div><div><span>两种行人合成 · 模型回答相同</span><blockquote lang="en">Yield to the pedestrian crossing the road ahead.</blockquote></div></div>
+    <table id="actor-response"><caption>同一场景三个配对种子的实测范围，车身由 PDM 跟踪</caption><thead><tr><th scope="col">车辆行为</th><th scope="col">净空实拍</th><th scope="col">上一版合成</th><th scope="col">光照匹配</th></tr></thead><tbody>
+      <tr><th scope="row">4 秒沿路线前进</th><td>8.57–8.71 m</td><td>10.05–10.23 m</td><td>9.58–9.71 m</td></tr>
+      <tr><th scope="row">3.5–4 秒最高车速</th><td>0.74–0.82 m/s</td><td>1.43–1.58 m/s</td><td>1.24–1.31 m/s</td></tr>
+      <tr><th scope="row">末帧车头距入口</th><td>4.25–4.39 m</td><td>2.74–2.92 m</td><td>3.25–3.39 m</td></tr>
+      <tr><th scope="row">车身进入横道</th><td>0/3</td><td>0/3</td><td>0/3</td></tr>
+    </tbody></table>
+    <p class="actor-result">同一个行人换成光照匹配版后，三个种子的车分别比上一版少走 0.47、0.58、0.50 m。与真实净空图相比，仍多走了 0.97–1.07 m。两种合成条件都没有预测达到 0.2 m/s 的停稳阈值。逐项核对模型输入，各组仅图像像素发生变化。<a href="evidence/lit-actor-results.json">九次配对推理与逐帧轨迹 ↗</a></p>
+    <p class="diag-fine">该输入用于检验相同运动历史下模型对画面变化的响应。地面高度用附近行人的实测足点估计，光影按局部地面建模。当前结果覆盖一个横道与一种行人素材。判定真实接触和闭环让行还需要场景深度、行人未来轨迹与交互环境。<a href="evidence/lit-actor-geometry.json">光照取样、几何与四帧像素校验</a></p>
+    <details class="actor-method"><summary>怎样进一步接近实拍与真实交互？</summary>
+      <p>背景有多视角和相机位姿时，可以重建整段道路，分别建模静态背景与运动对象，按自车的新位置重新渲染各路相机。这样才有条件处理车身前景遮住行人、不同视角显露背景，以及车辆转向后的新视野。HUGSIM 展示了这种闭环重渲染；接入这段 nuPlan 横道还需重建本地场景并增加可控的行人运动。<a href="https://xdimlab.github.io/HUGSIM/">HUGSIM 项目与演示</a></p>
+      <p>对当前固定视角，还可以从多相机估计环境光，用重光照的素材和地面阴影进一步对齐外观。ChatSim 展示了多相机光照估计和资产插入。评估行人的真实感时，可以让盲评者比较同距离实拍人物与合成人物的轮廓、贴地感和跨帧闪烁，再单独检查遮挡边缘。<a href="https://openaccess.thecvf.com/content/CVPR2024/html/Wei_Editable_Scene_Simulation_for_Autonomous_Driving_via_Collaborative_LLM-Agents_CVPR_2024_paper.html">ChatSim 论文</a></p>
+    </details>
+    <p class="diag-fine">行人素材为 Renderpeople 的 Nathan Animated 003。使用其纹理、骨架和动画合成各帧。<a href="https://sketchfab.com/3d-models/nathan-animated-003-walking-3d-man-143a2b1ea5eb4385ae90a73657aca3bc">原始作品</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · <a href="evidence/registered-actor-geometry.json">逐帧位置与图像校验</a></p>
+  </section>
+  <footer><a href="model-response.html">继续看动作说明和车辆轨迹的对照 ↗</a></footer>
+</main></body></html>

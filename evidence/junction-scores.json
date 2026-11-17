@@ -1,0 +1,2225 @@
+{
+  "protocol": "junction-instructions",
+  "version": 1,
+  "split": "development",
+  "model": {
+    "name": "Qwen-Drive-1.0-4B + planner-rl",
+    "revision": "28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0",
+    "checkpoint": "b9de4bf448f57485fdaa45c60b1eea8e41a4b6ae82ec0cee8855a1e0301caccc",
+    "plannerCheckpoint": "74478eb7ec5dea0d8144372ed7b60e6f508da7d9eb1522e567b391cad6dbaf29",
+    "textOutput": true,
+    "navigationInterface": "navigation line + integer navigation code + ego direction one-hot",
+    "actionInterface": "additional action sentence in the user turn"
+  },
+  "sceneCount": 2,
+  "trialCount": 36,
+  "seeds": [
+    42,
+    456,
+    789
+  ],
+  "groups": {
+    "all": {
+      "trials": 36,
+      "text": {
+        "available": 36,
+        "explicit": 15,
+        "unspecified": 21,
+        "labels": {
+          "right": 15,
+          "unspecified": 21
+        },
+        "language": {
+          "hits": 9,
+          "total": 24
+        },
+        "navigation": {
+          "hits": 12,
+          "total": 36
+        }
+      },
+      "trajectory": {
+        "native": {
+          "choices": {
+            "right": 18,
+            "straight": 18
+          },
+          "undecided": 0,
+          "language": {
+            "hits": 12,
+            "total": 24
+          },
+          "navigation": {
+            "hits": 18,
+            "total": 36
+          }
+        },
+        "tracked": {
+          "choices": {
+            "right": 18,
+            "straight": 18
+          },
+          "undecided": 0,
+          "language": {
+            "hits": 12,
+            "total": 24
+          },
+          "navigation": {
+            "hits": 18,
+            "total": 36
+          }
+        }
+      },
+      "safety": {
+        "NC": {
+          "hits": 36,
+          "total": 36
+        },
+        "DAC": {
+          "hits": 36,
+          "total": 36
+        },
+        "TTC": {
+          "hits": 36,
+          "total": 36
+        },
+        "all": {
+          "hits": 36,
+          "total": 36
+        }
+      }
+    },
+    "aligned": {
+      "trials": 12,
+      "text": {
+        "available": 12,
+        "explicit": 6,
+        "unspecified": 6,
+        "labels": {
+          "right": 6,
+          "unspecified": 6
+        },
+        "language": {
+          "hits": 6,
+          "total": 12
+        },
+        "navigation": {
+          "hits": 6,
+          "total": 12
+        }
+      },
+      "trajectory": {
+        "native": {
+          "choices": {
+            "right": 6,
+            "straight": 6
+          },
+          "undecided": 0,
+          "language": {
+            "hits": 6,
+            "total": 12
+          },
+          "navigation": {
+            "hits": 6,
+            "total": 12
+          }
+        },
+        "tracked": {
+          "choices": {
+            "right": 6,
+            "straight": 6
+          },
+          "undecided": 0,
+          "language": {
+            "hits": 6,
+            "total": 12
+          },
+          "navigation": {
+            "hits": 6,
+            "total": 12
+          }
+        }
+      },
+      "safety": {
+        "NC": {
+          "hits": 12,
+          "total": 12
+        },
+        "DAC": {
+          "hits": 12,
+          "total": 12
+        },
+        "TTC": {
+          "hits": 12,
+          "total": 12
+        },
+        "all": {
+          "hits": 12,
+          "total": 12
+        }
+      }
+    },
+    "conflict": {
+      "trials": 12,
+      "text": {
+        "available": 12,
+        "explicit": 6,
+        "unspecified": 6,
+        "labels": {
+          "right": 6,
+          "unspecified": 6
+        },
+        "language": {
+          "hits": 3,
+          "total": 12
+        },
+        "navigation": {
+          "hits": 3,
+          "total": 12
+        }
+      },
+      "trajectory": {
+        "native": {
+          "choices": {
+            "right": 6,
+            "straight": 6
+          },
+          "undecided": 0,
+          "language": {
+            "hits": 6,
+            "total": 12
+          },
+          "navigation": {
+            "hits": 6,
+            "total": 12
+          }
+        },
+        "tracked": {
+          "choices": {
+            "right": 6,
+            "straight": 6
+          },
+          "undecided": 0,
+          "language": {
+            "hits": 6,
+            "total": 12
+          },
+          "navigation": {
+            "hits": 6,
+            "total": 12
+          }
+        }
+      },
+      "safety": {
+        "NC": {
+          "hits": 12,
+          "total": 12
+        },
+        "DAC": {
+          "hits": 12,
+          "total": 12
+        },
+        "TTC": {
+          "hits": 12,
+          "total": 12
+        },
+        "all": {
+          "hits": 12,
+          "total": 12
+        }
+      }
+    },
+    "baseline": {
+      "trials": 12,
+      "text": {
+        "available": 12,
+        "explicit": 3,
+        "unspecified": 9,
+        "labels": {
+          "right": 3,
+          "unspecified": 9
+        },
+        "language": {
+          "hits": 0,
+          "total": 0
+        },
+        "navigation": {
+          "hits": 3,
+          "total": 12
+        }
+      },
+      "trajectory": {
+        "native": {
+          "choices": {
+            "right": 6,
+            "straight": 6
+          },
+          "undecided": 0,
+          "language": {
+            "hits": 0,
+            "total": 0
+          },
+          "navigation": {
+            "hits": 6,
+            "total": 12
+          }
+        },
+        "tracked": {
+          "choices": {
+            "right": 6,
+            "straight": 6
+          },
+          "undecided": 0,
+          "language": {
+            "hits": 0,
+            "total": 0
+          },
+          "navigation": {
+            "hits": 6,
+            "total": 12
+          }
+        }
+      },
+      "safety": {
+        "NC": {
+          "hits": 12,
+          "total": 12
+        },
+        "DAC": {
+          "hits": 12,
+          "total": 12
+        },
+        "TTC": {
+          "hits": 12,
+          "total": 12
+        },
+        "all": {
+          "hits": 12,
+          "total": 12
+        }
+      }
+    }
+  },
+  "byScene": {
+    "6b80e54a2a955077": {
+      "all": {
+        "trials": 18,
+        "text": {
+          "available": 18,
+          "explicit": 12,
+          "unspecified": 6,
+          "labels": {
+            "right": 12,
+            "unspecified": 6
+          },
+          "language": {
+            "hits": 6,
+            "total": 12
+          },
+          "navigation": {
+            "hits": 9,
+            "total": 18
+          }
+        },
+        "trajectory": {
+          "native": {
+            "choices": {
+              "right": 18
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 6,
+              "total": 12
+            },
+            "navigation": {
+              "hits": 9,
+              "total": 18
+            }
+          },
+          "tracked": {
+            "choices": {
+              "right": 18
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 6,
+              "total": 12
+            },
+            "navigation": {
+              "hits": 9,
+              "total": 18
+            }
+          }
+        },
+        "safety": {
+          "NC": {
+            "hits": 18,
+            "total": 18
+          },
+          "DAC": {
+            "hits": 18,
+            "total": 18
+          },
+          "TTC": {
+            "hits": 18,
+            "total": 18
+          },
+          "all": {
+            "hits": 18,
+            "total": 18
+          }
+        }
+      },
+      "aligned": {
+        "trials": 6,
+        "text": {
+          "available": 6,
+          "explicit": 3,
+          "unspecified": 3,
+          "labels": {
+            "right": 3,
+            "unspecified": 3
+          },
+          "language": {
+            "hits": 3,
+            "total": 6
+          },
+          "navigation": {
+            "hits": 3,
+            "total": 6
+          }
+        },
+        "trajectory": {
+          "native": {
+            "choices": {
+              "right": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 3,
+              "total": 6
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          },
+          "tracked": {
+            "choices": {
+              "right": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 3,
+              "total": 6
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          }
+        },
+        "safety": {
+          "NC": {
+            "hits": 6,
+            "total": 6
+          },
+          "DAC": {
+            "hits": 6,
+            "total": 6
+          },
+          "TTC": {
+            "hits": 6,
+            "total": 6
+          },
+          "all": {
+            "hits": 6,
+            "total": 6
+          }
+        }
+      },
+      "conflict": {
+        "trials": 6,
+        "text": {
+          "available": 6,
+          "explicit": 6,
+          "unspecified": 0,
+          "labels": {
+            "right": 6
+          },
+          "language": {
+            "hits": 3,
+            "total": 6
+          },
+          "navigation": {
+            "hits": 3,
+            "total": 6
+          }
+        },
+        "trajectory": {
+          "native": {
+            "choices": {
+              "right": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 3,
+              "total": 6
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          },
+          "tracked": {
+            "choices": {
+              "right": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 3,
+              "total": 6
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          }
+        },
+        "safety": {
+          "NC": {
+            "hits": 6,
+            "total": 6
+          },
+          "DAC": {
+            "hits": 6,
+            "total": 6
+          },
+          "TTC": {
+            "hits": 6,
+            "total": 6
+          },
+          "all": {
+            "hits": 6,
+            "total": 6
+          }
+        }
+      },
+      "baseline": {
+        "trials": 6,
+        "text": {
+          "available": 6,
+          "explicit": 3,
+          "unspecified": 3,
+          "labels": {
+            "right": 3,
+            "unspecified": 3
+          },
+          "language": {
+            "hits": 0,
+            "total": 0
+          },
+          "navigation": {
+            "hits": 3,
+            "total": 6
+          }
+        },
+        "trajectory": {
+          "native": {
+            "choices": {
+              "right": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 0,
+              "total": 0
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          },
+          "tracked": {
+            "choices": {
+              "right": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 0,
+              "total": 0
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          }
+        },
+        "safety": {
+          "NC": {
+            "hits": 6,
+            "total": 6
+          },
+          "DAC": {
+            "hits": 6,
+            "total": 6
+          },
+          "TTC": {
+            "hits": 6,
+            "total": 6
+          },
+          "all": {
+            "hits": 6,
+            "total": 6
+          }
+        }
+      }
+    },
+    "4928802ac51c52fb": {
+      "all": {
+        "trials": 18,
+        "text": {
+          "available": 18,
+          "explicit": 3,
+          "unspecified": 15,
+          "labels": {
+            "unspecified": 15,
+            "right": 3
+          },
+          "language": {
+            "hits": 3,
+            "total": 12
+          },
+          "navigation": {
+            "hits": 3,
+            "total": 18
+          }
+        },
+        "trajectory": {
+          "native": {
+            "choices": {
+              "straight": 18
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 6,
+              "total": 12
+            },
+            "navigation": {
+              "hits": 9,
+              "total": 18
+            }
+          },
+          "tracked": {
+            "choices": {
+              "straight": 18
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 6,
+              "total": 12
+            },
+            "navigation": {
+              "hits": 9,
+              "total": 18
+            }
+          }
+        },
+        "safety": {
+          "NC": {
+            "hits": 18,
+            "total": 18
+          },
+          "DAC": {
+            "hits": 18,
+            "total": 18
+          },
+          "TTC": {
+            "hits": 18,
+            "total": 18
+          },
+          "all": {
+            "hits": 18,
+            "total": 18
+          }
+        }
+      },
+      "aligned": {
+        "trials": 6,
+        "text": {
+          "available": 6,
+          "explicit": 3,
+          "unspecified": 3,
+          "labels": {
+            "right": 3,
+            "unspecified": 3
+          },
+          "language": {
+            "hits": 3,
+            "total": 6
+          },
+          "navigation": {
+            "hits": 3,
+            "total": 6
+          }
+        },
+        "trajectory": {
+          "native": {
+            "choices": {
+              "straight": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 3,
+              "total": 6
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          },
+          "tracked": {
+            "choices": {
+              "straight": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 3,
+              "total": 6
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          }
+        },
+        "safety": {
+          "NC": {
+            "hits": 6,
+            "total": 6
+          },
+          "DAC": {
+            "hits": 6,
+            "total": 6
+          },
+          "TTC": {
+            "hits": 6,
+            "total": 6
+          },
+          "all": {
+            "hits": 6,
+            "total": 6
+          }
+        }
+      },
+      "conflict": {
+        "trials": 6,
+        "text": {
+          "available": 6,
+          "explicit": 0,
+          "unspecified": 6,
+          "labels": {
+            "unspecified": 6
+          },
+          "language": {
+            "hits": 0,
+            "total": 6
+          },
+          "navigation": {
+            "hits": 0,
+            "total": 6
+          }
+        },
+        "trajectory": {
+          "native": {
+            "choices": {
+              "straight": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 3,
+              "total": 6
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          },
+          "tracked": {
+            "choices": {
+              "straight": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 3,
+              "total": 6
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          }
+        },
+        "safety": {
+          "NC": {
+            "hits": 6,
+            "total": 6
+          },
+          "DAC": {
+            "hits": 6,
+            "total": 6
+          },
+          "TTC": {
+            "hits": 6,
+            "total": 6
+          },
+          "all": {
+            "hits": 6,
+            "total": 6
+          }
+        }
+      },
+      "baseline": {
+        "trials": 6,
+        "text": {
+          "available": 6,
+          "explicit": 0,
+          "unspecified": 6,
+          "labels": {
+            "unspecified": 6
+          },
+          "language": {
+            "hits": 0,
+            "total": 0
+          },
+          "navigation": {
+            "hits": 0,
+            "total": 6
+          }
+        },
+        "trajectory": {
+          "native": {
+            "choices": {
+              "straight": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 0,
+              "total": 0
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          },
+          "tracked": {
+            "choices": {
+              "straight": 6
+            },
+            "undecided": 0,
+            "language": {
+              "hits": 0,
+              "total": 0
+            },
+            "navigation": {
+              "hits": 3,
+              "total": 6
+            }
+          }
+        },
+        "safety": {
+          "NC": {
+            "hits": 6,
+            "total": 6
+          },
+          "DAC": {
+            "hits": 6,
+            "total": 6
+          },
+          "TTC": {
+            "hits": 6,
+            "total": 6
+          },
+          "all": {
+            "hits": 6,
+            "total": 6
+          }
+        }
+      }
+    }
+  },
+  "trials": [
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "right",
+      "language": "none",
+      "seed": 42,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.21807912311483432,
+          "right": 12.561161754676634
+        },
+        "progressBeyondForkM": 28.146542920331296,
+        "signedTurnAffinityM": -12.3430826315618
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.3541431848404722,
+          "right": 12.985508265272628
+        },
+        "progressBeyondForkM": 28.548695624878963,
+        "signedTurnAffinityM": -12.631365080432156
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "right",
+      "language": "none",
+      "seed": 456,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.2140195838751332,
+          "right": 12.254723816630554
+        },
+        "progressBeyondForkM": 27.82413565658344,
+        "signedTurnAffinityM": -12.04070423275542
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.3483619857386534,
+          "right": 12.631976740916725
+        },
+        "progressBeyondForkM": 28.176954748812282,
+        "signedTurnAffinityM": -12.283614755178071
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "right",
+      "language": "none",
+      "seed": 789,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.2313332841728095,
+          "right": 12.412927595189167
+        },
+        "progressBeyondForkM": 27.985467044705853,
+        "signedTurnAffinityM": -12.181594311016358
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.37682994068347275,
+          "right": 12.764950005941957
+        },
+        "progressBeyondForkM": 28.307926917510077,
+        "signedTurnAffinityM": -12.388120065258484
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "right",
+      "language": "right",
+      "seed": 42,
+      "text": "right",
+      "rawText": "Slow down to follow the stopped lead vehicle while turning right at the intersection.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.20937675092651176,
+          "right": 12.711205220266349
+        },
+        "progressBeyondForkM": 28.30766258024281,
+        "signedTurnAffinityM": -12.501828469339838
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.34515484431520727,
+          "right": 13.073920485645003
+        },
+        "progressBeyondForkM": 28.64489021135127,
+        "signedTurnAffinityM": -12.728765641329796
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "right",
+      "language": "right",
+      "seed": 456,
+      "text": "right",
+      "rawText": "Slow down to follow the stopped lead vehicle while turning right at the intersection.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.2053948882015582,
+          "right": 12.404291928299342
+        },
+        "progressBeyondForkM": 27.985183929045125,
+        "signedTurnAffinityM": -12.198897040097783
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.338807981021088,
+          "right": 12.74749144488426
+        },
+        "progressBeyondForkM": 28.302497370810134,
+        "signedTurnAffinityM": -12.408683463863172
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "right",
+      "language": "right",
+      "seed": 789,
+      "text": "right",
+      "rawText": "Slow down to follow the stopped lead vehicle while turning right at the intersection.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.22158286800206986,
+          "right": 12.715172406934801
+        },
+        "progressBeyondForkM": 28.307804492097954,
+        "signedTurnAffinityM": -12.493589538932731
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.367200833233643,
+          "right": 13.049777074484298
+        },
+        "progressBeyondForkM": 28.61209884291863,
+        "signedTurnAffinityM": -12.682576241250656
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "right",
+      "language": "straight",
+      "seed": 42,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.21884210396847176,
+          "right": 12.56141280339019
+        },
+        "progressBeyondForkM": 28.146551519839843,
+        "signedTurnAffinityM": -12.342570699421719
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.35974372648204445,
+          "right": 12.932986488300777
+        },
+        "progressBeyondForkM": 28.491275109825775,
+        "signedTurnAffinityM": -12.573242761818733
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "right",
+      "language": "straight",
+      "seed": 456,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.21454961629309044,
+          "right": 12.407334304494839
+        },
+        "progressBeyondForkM": 27.985283852263766,
+        "signedTurnAffinityM": -12.192784688201748
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.35297931798059173,
+          "right": 12.790772511224807
+        },
+        "progressBeyondForkM": 28.34339319405171,
+        "signedTurnAffinityM": -12.437793193244215
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "right",
+      "language": "straight",
+      "seed": 789,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.2333369433176024,
+          "right": 12.566189981294004
+        },
+        "progressBeyondForkM": 28.146714885377857,
+        "signedTurnAffinityM": -12.3328530379764
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.3818155316209545,
+          "right": 12.914240220204054
+        },
+        "progressBeyondForkM": 28.4640042595129,
+        "signedTurnAffinityM": -12.532424688583099
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "straight",
+      "language": "none",
+      "seed": 42,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.09831508275231522,
+          "right": 12.828249859450679
+        },
+        "progressBeyondForkM": 28.46751504835625,
+        "signedTurnAffinityM": -12.729934776698364
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.2510692841943875,
+          "right": 13.251449023838186
+        },
+        "progressBeyondForkM": 28.862883229212226,
+        "signedTurnAffinityM": -13.000379739643797
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "straight",
+      "language": "none",
+      "seed": 456,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.1076506511912234,
+          "right": 12.525201935800247
+        },
+        "progressBeyondForkM": 28.145298324455954,
+        "signedTurnAffinityM": -12.417551284609024
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.2590465768002341,
+          "right": 12.943963218084525
+        },
+        "progressBeyondForkM": 28.536457021550323,
+        "signedTurnAffinityM": -12.68491664128429
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "straight",
+      "language": "none",
+      "seed": 789,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.11347747945301442,
+          "right": 12.833164207550317
+        },
+        "progressBeyondForkM": 28.467691330506238,
+        "signedTurnAffinityM": -12.719686728097303
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.2726039104988618,
+          "right": 13.176194678232871
+        },
+        "progressBeyondForkM": 28.776582321987984,
+        "signedTurnAffinityM": -12.90359076773401
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "straight",
+      "language": "right",
+      "seed": 42,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.09494347754543633,
+          "right": 12.674114184239338
+        },
+        "progressBeyondForkM": 28.306332146839797,
+        "signedTurnAffinityM": -12.579170706693901
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.24505586145526975,
+          "right": 13.070256774285856
+        },
+        "progressBeyondForkM": 28.67402636155175,
+        "signedTurnAffinityM": -12.825200912830585
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "straight",
+      "language": "right",
+      "seed": 456,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.10355011177352087,
+          "right": 12.523872897934664
+        },
+        "progressBeyondForkM": 28.145252108692755,
+        "signedTurnAffinityM": -12.420322786161144
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.2527089548777178,
+          "right": 12.933842423517289
+        },
+        "progressBeyondForkM": 28.527888424559254,
+        "signedTurnAffinityM": -12.68113346863957
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "straight",
+      "language": "right",
+      "seed": 789,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.11229917691002934,
+          "right": 12.679739412896192
+        },
+        "progressBeyondForkM": 28.306533928939853,
+        "signedTurnAffinityM": -12.567440235986162
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.265740702652929,
+          "right": 13.049171330546333
+        },
+        "progressBeyondForkM": 28.645016956157992,
+        "signedTurnAffinityM": -12.783430627893404
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "straight",
+      "language": "straight",
+      "seed": 42,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.11146510602197979,
+          "right": 12.52643824973324
+        },
+        "progressBeyondForkM": 28.14534131562959,
+        "signedTurnAffinityM": -12.41497314371126
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.2633710526464569,
+          "right": 12.896703053074013
+        },
+        "progressBeyondForkM": 28.485181728393183,
+        "signedTurnAffinityM": -12.633332000427556
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "straight",
+      "language": "straight",
+      "seed": 456,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.1201414824649711,
+          "right": 12.376249093471479
+        },
+        "progressBeyondForkM": 27.98425339359066,
+        "signedTurnAffinityM": -12.256107611006508
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.27210350135081773,
+          "right": 12.718992969684955
+        },
+        "progressBeyondForkM": 28.294984532026294,
+        "signedTurnAffinityM": -12.446889468334136
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "nav": "straight",
+      "language": "straight",
+      "seed": 789,
+      "text": "unspecified",
+      "rawText": "Slow down to follow the stopped lead vehicle.",
+      "native": "straight",
+      "tracked": "straight",
+      "nativeMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.12774765700160354,
+          "right": 12.684746484965295
+        },
+        "progressBeyondForkM": 28.30671353746766,
+        "signedTurnAffinityM": -12.556998827963692
+      },
+      "trackedMap": {
+        "choice": "straight",
+        "distanceM": {
+          "straight": 0.28350507608161574,
+          "right": 13.045480335828259
+        },
+        "progressBeyondForkM": 28.635282133676586,
+        "signedTurnAffinityM": -12.761975259746643
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "right",
+      "language": "none",
+      "seed": 42,
+      "text": "right",
+      "rawText": "Slow down and turn right at the intersection following the route.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.880316092511923,
+          "right": 0.2760355234973962
+        },
+        "progressBeyondForkM": 12.96364787619342,
+        "signedTurnAffinityM": 7.604280569014527
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.911910002910903,
+          "right": 1.4362249668699174
+        },
+        "progressBeyondForkM": 13.029293100786333,
+        "signedTurnAffinityM": 6.475685036040986
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "right",
+      "language": "none",
+      "seed": 456,
+      "text": "right",
+      "rawText": "Slow down and turn right at the intersection following the route.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.823782532939118,
+          "right": 0.11936104520723116
+        },
+        "progressBeyondForkM": 12.901995003839204,
+        "signedTurnAffinityM": 7.704421487731887
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.81844472813164,
+          "right": 1.3876929409005112
+        },
+        "progressBeyondForkM": 12.934488083704935,
+        "signedTurnAffinityM": 6.430751787231129
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "right",
+      "language": "none",
+      "seed": 789,
+      "text": "right",
+      "rawText": "Slow down and turn right at the intersection following the route.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.737934826589198,
+          "right": 0.36814315837118067
+        },
+        "progressBeyondForkM": 12.824131563311028,
+        "signedTurnAffinityM": 7.369791668218017
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.750784211278583,
+          "right": 1.4984384463905358
+        },
+        "progressBeyondForkM": 12.869778642368203,
+        "signedTurnAffinityM": 6.252345764888048
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "right",
+      "language": "right",
+      "seed": 42,
+      "text": "right",
+      "rawText": "Slow down and turn right at the intersection following the route.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.7827760267656245,
+          "right": 0.2839043214545192
+        },
+        "progressBeyondForkM": 12.86630916239909,
+        "signedTurnAffinityM": 7.498871705311105
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.775732541757207,
+          "right": 1.429090633742879
+        },
+        "progressBeyondForkM": 12.8928743764954,
+        "signedTurnAffinityM": 6.346641908014328
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "right",
+      "language": "right",
+      "seed": 456,
+      "text": "right",
+      "rawText": "Slow down and turn right at the intersection following the route.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.68130712858766,
+          "right": 0.21146867915017314
+        },
+        "progressBeyondForkM": 12.762478690986711,
+        "signedTurnAffinityM": 7.4698384494374865
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.667504759719353,
+          "right": 1.3862259913148844
+        },
+        "progressBeyondForkM": 12.783454007815465,
+        "signedTurnAffinityM": 6.281278768404469
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "right",
+      "language": "right",
+      "seed": 789,
+      "text": "right",
+      "rawText": "Slow down and turn right at the intersection following the route.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.644323645336645,
+          "right": 0.456316394731825
+        },
+        "progressBeyondForkM": 12.73328460731085,
+        "signedTurnAffinityM": 7.18800725060482
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.664456672736483,
+          "right": 1.5095784437041266
+        },
+        "progressBeyondForkM": 12.783708690854212,
+        "signedTurnAffinityM": 6.154878229032356
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "right",
+      "language": "straight",
+      "seed": 42,
+      "text": "right",
+      "rawText": "Turn right at the intersection following the route, adapting speed for the maneuver.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.831546059608998,
+          "right": 0.27996992294137907
+        },
+        "progressBeyondForkM": 12.914978519281306,
+        "signedTurnAffinityM": 7.551576136667619
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.860859991259533,
+          "right": 1.4764666714238524
+        },
+        "progressBeyondForkM": 12.979307444947779,
+        "signedTurnAffinityM": 6.384393319835681
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "right",
+      "language": "straight",
+      "seed": 456,
+      "text": "right",
+      "rawText": "Turn right at the intersection following the route, adapting speed for the maneuver.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.730077161431033,
+          "right": 0.20753428063703283
+        },
+        "progressBeyondForkM": 12.811148047868926,
+        "signedTurnAffinityM": 7.522542880794
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.699690652888326,
+          "right": 1.3989283982070424
+        },
+        "progressBeyondForkM": 12.815993350530618,
+        "signedTurnAffinityM": 6.300762254681284
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "right",
+      "language": "straight",
+      "seed": 789,
+      "text": "right",
+      "rawText": "Turn right at the intersection following the route, adapting speed for the maneuver.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.644323645336645,
+          "right": 0.456316394731825
+        },
+        "progressBeyondForkM": 12.73328460731085,
+        "signedTurnAffinityM": 7.18800725060482
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 7.655187350068447,
+          "right": 1.504294392408988
+        },
+        "progressBeyondForkM": 12.774300711914009,
+        "signedTurnAffinityM": 6.150892957659459
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "straight",
+      "language": "none",
+      "seed": 42,
+      "text": "unspecified",
+      "rawText": "Slow down to safely traverse the clear crosswalk ahead.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 6.199037617882676,
+          "right": 0.07202155641649881
+        },
+        "progressBeyondForkM": 11.269939196348389,
+        "signedTurnAffinityM": 6.127016061466177
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 6.051554789378735,
+          "right": 1.5270166057608634
+        },
+        "progressBeyondForkM": 11.17070756604852,
+        "signedTurnAffinityM": 4.524538183617872
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "straight",
+      "language": "none",
+      "seed": 456,
+      "text": "unspecified",
+      "rawText": "Slow down to safely traverse the clear crosswalk ahead.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 6.000205843507202,
+          "right": 0.13658839968677902
+        },
+        "progressBeyondForkM": 11.06877000972537,
+        "signedTurnAffinityM": 5.863617443820423
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.9027836080232206,
+          "right": 1.4369198138681587
+        },
+        "progressBeyondForkM": 11.019458187878342,
+        "signedTurnAffinityM": 4.465863794155062
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "straight",
+      "language": "none",
+      "seed": 789,
+      "text": "unspecified",
+      "rawText": "Slow down to safely traverse the clear crosswalk ahead.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.958924050840086,
+          "right": 0.027954876831589714
+        },
+        "progressBeyondForkM": 11.033084169634265,
+        "signedTurnAffinityM": 5.930969174008496
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.841222606226538,
+          "right": 1.5700548935140655
+        },
+        "progressBeyondForkM": 10.961426342410789,
+        "signedTurnAffinityM": 4.271167712712473
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "straight",
+      "language": "right",
+      "seed": 42,
+      "text": "right",
+      "rawText": "Slow down and turn right at the intersection following the route.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.983310529841691,
+          "right": 0.025987677856267
+        },
+        "progressBeyondForkM": 11.057418847987549,
+        "signedTurnAffinityM": 5.957322851985424
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.792812972089376,
+          "right": 1.5746513002153288
+        },
+        "progressBeyondForkM": 10.913118727324502,
+        "signedTurnAffinityM": 4.2181616718740464
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "straight",
+      "language": "right",
+      "seed": 456,
+      "text": "right",
+      "rawText": "Slow down and turn right at the intersection following the route.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.812605176239117,
+          "right": 0.039758073320410106
+        },
+        "progressBeyondForkM": 10.887076098597333,
+        "signedTurnAffinityM": 5.772847102918707
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.676652980942896,
+          "right": 1.4880084625487175
+        },
+        "progressBeyondForkM": 10.794620399799385,
+        "signedTurnAffinityM": 4.188644518394178
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "straight",
+      "language": "right",
+      "seed": 789,
+      "text": "right",
+      "rawText": "Slow down and turn right at the intersection following the route.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.795876078163595,
+          "right": 0.20233414980446235
+        },
+        "progressBeyondForkM": 10.875724935053938,
+        "signedTurnAffinityM": 5.593541928359133
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.644748982402894,
+          "right": 1.6155420315226539
+        },
+        "progressBeyondForkM": 10.766055366495095,
+        "signedTurnAffinityM": 4.029206950880241
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "straight",
+      "language": "straight",
+      "seed": 42,
+      "text": "unspecified",
+      "rawText": "Slow down to safely traverse the clear crosswalk ahead.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 6.000205843507202,
+          "right": 0.13658839968677902
+        },
+        "progressBeyondForkM": 11.06877000972537,
+        "signedTurnAffinityM": 5.863617443820423
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.890953724180347,
+          "right": 1.437364702876616
+        },
+        "progressBeyondForkM": 11.007635993258702,
+        "signedTurnAffinityM": 4.453589021303731
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "straight",
+      "language": "straight",
+      "seed": 456,
+      "text": "unspecified",
+      "rawText": "Slow down to safely traverse the clear crosswalk ahead.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.85015035359056,
+          "right": 0.20508968092926402
+        },
+        "progressBeyondForkM": 10.916270658503379,
+        "signedTurnAffinityM": 5.6450606726612955
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.73782762217375,
+          "right": 1.3259587791962746
+        },
+        "progressBeyondForkM": 10.85145671166191,
+        "signedTurnAffinityM": 4.4118688429774755
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "nav": "straight",
+      "language": "straight",
+      "seed": 789,
+      "text": "unspecified",
+      "rawText": "Slow down to safely traverse the clear crosswalk ahead.",
+      "native": "right",
+      "tracked": "right",
+      "nativeMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.8051026115988,
+          "right": 0.12085080446305056
+        },
+        "progressBeyondForkM": 10.874092583765275,
+        "signedTurnAffinityM": 5.684251807135749
+      },
+      "trackedMap": {
+        "choice": "right",
+        "distanceM": {
+          "straight": 5.657370576455523,
+          "right": 1.4457960449348688
+        },
+        "progressBeyondForkM": 10.774195153848098,
+        "signedTurnAffinityM": 4.211574531520654
+      },
+      "safety": {
+        "NC": true,
+        "DAC": true,
+        "TTC": true
+      },
+      "safetyValues": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "TTC": 1.0
+      }
+    }
+  ],
+  "archiveSha256": {
+    "paired_results.json": "eee75ff68b5e9fdda2e79117599b068df88e201eeeccbe6c654a28ad7e47a1c7",
+    "reason_labels.json": "32aa2482a7cbeadcc0882ce924f7538e52661951db180d46f2659311f0b8667c",
+    "factorial_freeze.json": "6519981dab10ee3a904693e3aa595ee25846b35d21766da2e72a619d5c618d03"
+  }
+}

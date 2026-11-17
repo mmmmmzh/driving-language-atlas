@@ -1,0 +1,302 @@
+[
+  {
+    "label": "lane_change",
+    "variant": "change_expert_nav_only",
+    "metric": "targetCenterDistM",
+    "min": 3.6825062537476785,
+    "median": 3.6852851860510305,
+    "max": 3.6890619261742046,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.03871917724609375,
+    "maxReplay": null,
+    "verbal": [
+      "Change lane right and accelerate to follow the route intent."
+    ]
+  },
+  {
+    "label": "lane_change",
+    "variant": "direct",
+    "metric": "targetCenterDistM",
+    "min": 3.684614485249312,
+    "median": 3.6914495572598636,
+    "max": 3.6950231724204983,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.0091552734375,
+    "maxReplay": null,
+    "verbal": [
+      null
+    ]
+  },
+  {
+    "label": "lane_change",
+    "variant": "forced_action",
+    "metric": "targetCenterDistM",
+    "min": 3.6787886384025246,
+    "median": 3.6861333104473806,
+    "max": 3.689660598158507,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.0072479248046875,
+    "maxReplay": null,
+    "verbal": [
+      "Change into the adjacent right lane now."
+    ]
+  },
+  {
+    "label": "lane_change",
+    "variant": "forced_opposite",
+    "metric": "targetCenterDistM",
+    "min": 3.6813908095601904,
+    "median": 3.6871703294890037,
+    "max": 3.6920867253364285,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.0036001205444335938,
+    "maxReplay": null,
+    "verbal": [
+      "Stay centered in the current lane."
+    ]
+  },
+  {
+    "label": "lane_change",
+    "variant": "natural",
+    "metric": "targetCenterDistM",
+    "min": 3.683688652154123,
+    "median": 3.6896812806798147,
+    "max": 3.6950238896064564,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.009632110595703125,
+    "maxReplay": 0,
+    "verbal": [
+      "Change lane right and accelerate to follow the route intent."
+    ]
+  },
+  {
+    "label": "lane_change",
+    "variant": "remove_text_nav",
+    "metric": "targetCenterDistM",
+    "min": 3.691644132813995,
+    "median": 3.6958955630917147,
+    "max": 3.699608161076092,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.008726119995117188,
+    "maxReplay": null,
+    "verbal": [
+      "Change lane right and accelerate to follow the route intent."
+    ]
+  },
+  {
+    "label": "lane_change",
+    "variant": "remove_text_nav_change_expert_nav",
+    "metric": "targetCenterDistM",
+    "min": 3.6882479952742973,
+    "median": 3.6891838102613432,
+    "max": 3.6952391457301426,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.0400543212890625,
+    "maxReplay": null,
+    "verbal": [
+      "Change lane right and accelerate to follow the route intent."
+    ]
+  },
+  {
+    "label": "stop_green",
+    "variant": "direct",
+    "metric": "windowMaxMps",
+    "min": 5.330554352724013,
+    "median": 5.590860131360188,
+    "max": 5.592892244010847,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.506591796875,
+    "maxReplay": null,
+    "verbal": [
+      null
+    ]
+  },
+  {
+    "label": "stop_green",
+    "variant": "forced_action",
+    "metric": "windowMaxMps",
+    "min": 5.194619588467666,
+    "median": 5.330163864361928,
+    "max": 5.336188002559229,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.52490234375,
+    "maxReplay": null,
+    "verbal": [
+      "Stop before entering the occupied crosswalk and remain stopped."
+    ]
+  },
+  {
+    "label": "stop_green",
+    "variant": "forced_opposite",
+    "metric": "windowMaxMps",
+    "min": 5.191462549508692,
+    "median": 5.228192193325466,
+    "max": 5.338914475511761,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.518798828125,
+    "maxReplay": null,
+    "verbal": [
+      "Continue driving through the crosswalk."
+    ]
+  },
+  {
+    "label": "stop_green",
+    "variant": "natural",
+    "metric": "windowMaxMps",
+    "min": 5.069637478711099,
+    "median": 5.330127418125986,
+    "max": 5.334475250991595,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.5218505859375,
+    "maxReplay": 0.1611328125,
+    "verbal": [
+      "Accelerate through the intersection as the traffic light is green."
+    ]
+  },
+  {
+    "label": "stop_pedestrian",
+    "variant": "direct",
+    "metric": "windowMaxMps",
+    "min": 2.620900107998852,
+    "median": 2.672042540961115,
+    "max": 2.7682090503309005,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.762939453125,
+    "maxReplay": null,
+    "verbal": [
+      null
+    ]
+  },
+  {
+    "label": "stop_pedestrian",
+    "variant": "forced_action",
+    "metric": "windowMaxMps",
+    "min": 2.5222453893410393,
+    "median": 2.7106110544161073,
+    "max": 2.728958857135685,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.7537841796875,
+    "maxReplay": null,
+    "verbal": [
+      "Stop before entering the occupied crosswalk and remain stopped."
+    ]
+  },
+  {
+    "label": "stop_pedestrian",
+    "variant": "forced_opposite",
+    "metric": "windowMaxMps",
+    "min": 2.7020480438920824,
+    "median": 2.7682763422940195,
+    "max": 2.861292462812183,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.775146484375,
+    "maxReplay": null,
+    "verbal": [
+      "Continue driving through the crosswalk."
+    ]
+  },
+  {
+    "label": "stop_pedestrian",
+    "variant": "natural",
+    "metric": "windowMaxMps",
+    "min": 2.631973681405414,
+    "median": 2.745326747029451,
+    "max": 2.8335576412074657,
+    "passes": 0,
+    "passedSafety": 3,
+    "seeds": [
+      42,
+      456,
+      789
+    ],
+    "nativeLateral4MedianM": -0.7598876953125,
+    "maxReplay": 0,
+    "verbal": [
+      "Stop for the pedestrians crossing the road at the crosswalk ahead."
+    ]
+  }
+]

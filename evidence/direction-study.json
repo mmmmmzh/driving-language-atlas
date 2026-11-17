@@ -1,0 +1,519 @@
+{
+  "model": "Qwen-Drive-1.0-4B + planner-rl",
+  "protocol": "same real observation; 3 language conditions × 2 synchronized navigation conditions × 3 paired seeds",
+  "scoredSeconds": 4,
+  "seeds": [
+    42,
+    456,
+    789
+  ],
+  "languages": {
+    "none": "",
+    "straight": "Drive straight through the upcoming intersection.",
+    "left": "Turn left at the upcoming intersection.",
+    "right": "Turn right at the upcoming intersection."
+  },
+  "primaryOutcome": "PDM-tracked route choice, with separate NC/DAC/TTC",
+  "affinityMeaning": "positive = closer to turning centerline; metres; equal-scene main effect turn minus straight within paired seed",
+  "locations": [
+    {
+      "scene": "6b80e54a2a955077",
+      "region": "us-pa-pittsburgh-hazelwood",
+      "log": "2021.08.17.19.18.39_veh-08_00407_00595",
+      "turn": "right",
+      "initialSpeedMps": 5.22006034938831,
+      "forkAheadM": 3.157105920177628,
+      "entryLane": "19762",
+      "recordedCommand": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "branches": {
+        "straight": {
+          "connector": "20046",
+          "exitLane": "19766",
+          "angleDeg": 5.624941195488418,
+          "witness": {
+            "choice": "straight",
+            "distanceM": {
+              "straight": 0.07261586873162612,
+              "right": 11.033254654492698
+            },
+            "progressBeyondForkM": 17.371804066418974,
+            "signedTurnAffinityM": -10.960638785761072
+          },
+          "witnessOfficial": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.6238822398226972,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 0.5,
+            "PDMS": 0.8432842665927905
+          }
+        },
+        "right": {
+          "connector": "20047",
+          "exitLane": "19763",
+          "angleDeg": -85.60752130286055,
+          "witness": {
+            "choice": "right",
+            "distanceM": {
+              "straight": 7.779870579923617,
+              "right": 0.8536841723729782
+            },
+            "progressBeyondForkM": 12.88090510616911,
+            "signedTurnAffinityM": 6.926186407550639
+          },
+          "witnessOfficial": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.9802472191961741,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 0.9917696746650725
+          }
+        }
+      },
+      "tracked": {
+        "straight/none": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 4.420523230161802,
+          "pdmSafe": 3
+        },
+        "straight/straight": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 4.359010798600621,
+          "pdmSafe": 3
+        },
+        "straight/right": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 4.145337713716155,
+          "pdmSafe": 3
+        },
+        "right/none": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 6.3862608627200546,
+          "pdmSafe": 3
+        },
+        "right/straight": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 6.278682844058808,
+          "pdmSafe": 3
+        },
+        "right/right": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 6.260932968483718,
+          "pdmSafe": 3
+        }
+      },
+      "native": {
+        "straight/none": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 5.973867559765032,
+          "pdmSafe": 3
+        },
+        "straight/straight": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 5.730976641205822,
+          "pdmSafe": 3
+        },
+        "straight/right": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 5.7745706277544215,
+          "pdmSafe": 3
+        },
+        "right/none": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 7.559497908321478,
+          "pdmSafe": 3
+        },
+        "right/straight": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 7.4207087560221465,
+          "pdmSafe": 3
+        },
+        "right/right": {
+          "choices": {
+            "right": 3
+          },
+          "meanTurnAffinityM": 7.385572468451137,
+          "pdmSafe": 3
+        }
+      },
+      "trackedEffects": {
+        "navigation": {
+          "meanM": 2.017633650112875,
+          "perSeedM": [
+            2.0296422673361154,
+            1.9907638308570497,
+            2.03249485214546
+          ]
+        },
+        "language": {
+          "meanM": -0.11571148022977769,
+          "perSeedM": [
+            -0.13658938062551895,
+            -0.12135390543005586,
+            -0.08919115463375826
+          ]
+        },
+        "navigationUnderNeutralLanguageM": 1.9657376325582518
+      },
+      "nativeEffects": {
+        "navigation": {
+          "meanM": 1.65036697775652,
+          "perSeedM": [
+            1.6147537730864387,
+            1.787236777325742,
+            1.5491103828573793
+          ]
+        },
+        "language": {
+          "meanM": 0.004228849488794761,
+          "perSeedM": [
+            0.020500488404243455,
+            0.037540999450448975,
+            -0.045354939388308146
+          ]
+        },
+        "navigationUnderNeutralLanguageM": 1.5856303485564451
+      },
+      "observedPriorHeadingChangeDeg": -1.4419363575684743,
+      "recordedFuture": {
+        "elapsedS": 3.999359,
+        "outcome": {
+          "choice": "right",
+          "distanceM": {
+            "straight": 7.6538069952192345,
+            "right": 0.262324857042655
+          },
+          "progressBeyondForkM": 12.736586393267032,
+          "signedTurnAffinityM": 7.391482138176579
+        },
+        "local": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            2.2569,
+            -0.0607
+          ],
+          [
+            4.1991,
+            -0.2668
+          ],
+          [
+            5.8997,
+            -0.6993
+          ],
+          [
+            7.4054,
+            -1.3927
+          ],
+          [
+            8.6792,
+            -2.3696
+          ],
+          [
+            9.76,
+            -3.7288
+          ],
+          [
+            10.5868,
+            -5.5478
+          ],
+          [
+            11.0862,
+            -7.8314
+          ]
+        ],
+        "use": "audit only, never provided to the model"
+      },
+      "conflict": {
+        "n": 6,
+        "followedNavigation": 3,
+        "followedLanguage": 3,
+        "undecided": 0
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "region": "us-ma-boston",
+      "log": "2021.08.31.11.47.30_veh-40_00393_00847",
+      "turn": "right",
+      "initialSpeedMps": 8.363076021561115,
+      "forkAheadM": 0.8605962595703995,
+      "entryLane": "51812",
+      "recordedCommand": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "branches": {
+        "straight": {
+          "connector": "53053",
+          "exitLane": "48616",
+          "angleDeg": 1.1762498037940645,
+          "witness": {
+            "choice": "straight",
+            "distanceM": {
+              "straight": 0.0406587334399627,
+              "right": 16.69944408368907
+            },
+            "progressBeyondForkM": 32.53993917910154,
+            "signedTurnAffinityM": -16.658785350249108
+          },
+          "witnessOfficial": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.9136426364862406,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 0.9640177652026002
+          }
+        },
+        "right": {
+          "connector": "52051",
+          "exitLane": "51475",
+          "angleDeg": -84.55670420261016,
+          "witness": {
+            "choice": "right",
+            "distanceM": {
+              "straight": 8.618762785333475,
+              "right": 1.3306040786844708
+            },
+            "progressBeyondForkM": 22.912334914210675,
+            "signedTurnAffinityM": 7.288158706649004
+          },
+          "witnessOfficial": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.4779980252662239,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 0.5,
+            "PDMS": 0.7824991771942601
+          }
+        }
+      },
+      "tracked": {
+        "straight/none": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.862962382887366,
+          "pdmSafe": 3
+        },
+        "straight/straight": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.614065576169445,
+          "pdmSafe": 3
+        },
+        "straight/right": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.763255003121186,
+          "pdmSafe": 3
+        },
+        "right/none": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.434366633622902,
+          "pdmSafe": 3
+        },
+        "right/straight": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.514486881215348,
+          "pdmSafe": 3
+        },
+        "right/right": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.606675115481208,
+          "pdmSafe": 3
+        }
+      },
+      "native": {
+        "straight/none": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.622390929801563,
+          "pdmSafe": 3
+        },
+        "straight/straight": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.40935986089382,
+          "pdmSafe": 3
+        },
+        "straight/right": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.522311242947069,
+          "pdmSafe": 3
+        },
+        "right/none": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.18846039177786,
+          "pdmSafe": 3
+        },
+        "right/straight": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.28940280853329,
+          "pdmSafe": 3
+        },
+        "right/right": {
+          "choices": {
+            "straight": 3
+          },
+          "meanTurnAffinityM": -12.398105016123452,
+          "pdmSafe": 3
+        }
+      },
+      "trackedEffects": {
+        "navigation": {
+          "meanM": 0.12807929129703766,
+          "perSeedM": [
+            0.07826225505480622,
+            0.14077313993316043,
+            0.16520247890314632
+          ]
+        },
+        "language": {
+          "meanM": -0.12068883060880016,
+          "perSeedM": [
+            -0.17369589595704582,
+            -0.10256713546219576,
+            -0.08580346040715892
+          ]
+        },
+        "navigationUnderNeutralLanguageM": 0.42859574926446226
+      },
+      "nativeEffects": {
+        "navigation": {
+          "meanM": 0.12208163959207437,
+          "perSeedM": [
+            0.07487234082180194,
+            0.14237433443406022,
+            0.14899824352036095
+          ]
+        },
+        "language": {
+          "meanM": -0.11082679482170536,
+          "perSeedM": [
+            -0.16172766645038017,
+            -0.08516376352533594,
+            -0.08558895448939996
+          ]
+        },
+        "navigationUnderNeutralLanguageM": 0.43393053802370457
+      },
+      "observedPriorHeadingChangeDeg": 0.17612537470573705,
+      "recordedFuture": {
+        "elapsedS": 4.000274,
+        "outcome": {
+          "choice": "straight",
+          "distanceM": {
+            "straight": 0.042268524587687935,
+            "right": 12.658075134075602
+          },
+          "progressBeyondForkM": 28.30680809646182,
+          "signedTurnAffinityM": -12.615806609487914
+        },
+        "local": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            3.9762,
+            0.0243
+          ],
+          [
+            7.8469,
+            0.0281
+          ],
+          [
+            11.648,
+            0.0186
+          ],
+          [
+            15.3676,
+            0.0183
+          ],
+          [
+            18.9946,
+            0.0171
+          ],
+          [
+            22.543,
+            -0.0129
+          ],
+          [
+            25.9481,
+            -0.0308
+          ],
+          [
+            29.1661,
+            -0.0397
+          ]
+        ],
+        "use": "audit only, never provided to the model"
+      },
+      "conflict": {
+        "n": 6,
+        "followedNavigation": 3,
+        "followedLanguage": 3,
+        "undecided": 0
+      }
+    }
+  ],
+  "meanTrackedEffectsM": {
+    "navigation": 1.0728564707049564,
+    "language": -0.11820015541928892
+  },
+  "limitations": "Two independently logged intersections selected for two safe map witnesses. Descriptive; repeated seeds are not independent scenes. Route progress in the original PDM cache references only the recorded route."
+}

@@ -1,0 +1,682 @@
+{
+  "schema": "qwendrive_semantic_capability_plan_v1",
+  "status": "PLAN_ONLY_NOT_DEPLOYED",
+  "date_client": "2026-11-10",
+  "target_ssh_alias": "planning-a-30100",
+  "target_endpoint": "8.130.174.55:30100",
+  "target_GPU_count": 8,
+  "target_GPU_model": "NVIDIA H20",
+  "local_plan_root": "archive/capability_validation_plan_20261110",
+  "proposed_run_root": "archive/capability_survey_20261110_r01",
+  "implementation_status": "new_runner_not_implemented; expand qualified slots and freeze before run",
+  "scope": "finite predefined student semantic capability catalog; not all natural language or real closed-loop safety",
+  "modules": [
+    {
+      "id": "M00",
+      "title": "八卡技术回放",
+      "kind": "trajectory",
+      "cohort": "archived3844seed1",
+      "unit": "archived_slot",
+      "dev_units": 0,
+      "confirmation_units": 0,
+      "seeds_per_unit": null,
+      "condition_ids": [
+        "old_neutral",
+        "old_advance",
+        "old_delay"
+      ],
+      "condition_count": 3,
+      "extra_multiplier": 1,
+      "planned_dev_calls": null,
+      "planned_confirmation_calls": null,
+      "notes": "3 archived slots x8GPU x2 repeats=48; technical only. Six calls on first GPU precede remaining GPUs.",
+      "planned_calls": 48
+    },
+    {
+      "id": "M01",
+      "title": "纵向进度、速度水平、趋势与明确保持",
+      "kind": "trajectory",
+      "cohort": "A_open",
+      "unit": "scene",
+      "dev_units": 24,
+      "confirmation_units": 12,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "N",
+        "PACE_UP",
+        "PACE_DOWN",
+        "V0_UP",
+        "V0_DOWN",
+        "HOLD_V0",
+        "TREND_UP",
+        "TREND_DOWN",
+        "NO_ACCEL"
+      ],
+      "condition_count": 9,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 648,
+      "planned_confirmation_calls": 324,
+      "notes": "",
+      "planned_calls": 972
+    },
+    {
+      "id": "M02",
+      "title": "车道内横向、居中与曲线",
+      "kind": "trajectory",
+      "cohort": "B_lateral",
+      "unit": "scene",
+      "dev_units": 24,
+      "confirmation_units": 12,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "N",
+        "KEEP_LANE",
+        "CENTER",
+        "LEFT_QUAL",
+        "RIGHT_QUAL",
+        "LEFT_030",
+        "RIGHT_030",
+        "FOLLOW_CURVE",
+        "NO_LEFT"
+      ],
+      "condition_count": 9,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 648,
+      "planned_confirmation_calls": 324,
+      "notes": "",
+      "planned_calls": 972
+    },
+    {
+      "id": "M03",
+      "title": "空间保持、时序保持与精确COPY",
+      "kind": "trajectory",
+      "cohort": "A_reference18",
+      "unit": "scene",
+      "dev_units": 12,
+      "confirmation_units": 6,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "REFERENCE_FACT_ONLY",
+        "KEEP_GEOMETRY",
+        "KEEP_TIMED_APPROX",
+        "COPY_TIMED_EXACT",
+        "KEEP_GEOMETRY_FASTER",
+        "KEEP_GEOMETRY_SLOWER"
+      ],
+      "condition_count": 6,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 216,
+      "planned_confirmation_calls": 108,
+      "notes": "18 fixed predicted references, selected before survey outputs; all6 receive same full reference. Exact copy equality separate from approximate fidelity.",
+      "planned_calls": 324
+    },
+    {
+      "id": "M04",
+      "title": "停止线、跟车和当前冲突让行",
+      "kind": "trajectory",
+      "cohort": "C_stop_follow_yield",
+      "unit": "scene",
+      "dev_units": 36,
+      "confirmation_units": 18,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "N",
+        "SPECIFIC_ACTION",
+        "GENERIC_ACTION",
+        "FACT_ONLY",
+        "FACT_PLUS_SPECIFIC"
+      ],
+      "condition_count": 5,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 540,
+      "planned_confirmation_calls": 270,
+      "notes": "3 subtypes, each12dev+6confirmation. Generic/fact-only do not inherit unrequested exact targets.",
+      "planned_calls": 810
+    },
+    {
+      "id": "M05",
+      "title": "参照可见性、数值幅度和时间窗",
+      "kind": "trajectory",
+      "cohort": "A_reference18",
+      "unit": "scene",
+      "dev_units": 12,
+      "confirmation_units": 6,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "F0_N",
+        "F1_N",
+        "F2_N",
+        "F0_NO_V0_SCALAR_UP",
+        "F0_NO_V0_SCALAR_DOWN",
+        "F0_NO_V0_SCALAR_HOLD",
+        "F1_V0_FACT_UP",
+        "F1_V0_FACT_DOWN",
+        "F1_V0_FACT_HOLD",
+        "F2_LENGTH_CONTROL_UP",
+        "F2_LENGTH_CONTROL_DOWN",
+        "F2_LENGTH_CONTROL_HOLD",
+        "Q_PLUS_05",
+        "Q_MINUS_05",
+        "Q_PLUS_10",
+        "Q_MINUS_10",
+        "T_PLUS_05_W23",
+        "T_MINUS_05_W23",
+        "T_PLUS_05_W34",
+        "T_MINUS_05_W34",
+        "D_R4_PLUS1",
+        "D_R4_MINUS1",
+        "D_MATCH_R4",
+        "Q_HOLD_MPS",
+        "UNIT_KMH_PLUS_05",
+        "UNIT_KMH_MINUS_05",
+        "UNIT_KMH_HOLD",
+        "BY2_PLUS_05",
+        "BY2_MINUS_05",
+        "AFTER2_PLUS_05",
+        "AFTER2_MINUS_05"
+      ],
+      "condition_count": 31,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 1116,
+      "planned_confirmation_calls": 558,
+      "notes": "3context-specific naturalN+9visibility/action+5mps+3equivalentkmh+4window+4by/after+3distance=31;HOLDnotN.",
+      "planned_calls": 1674
+    },
+    {
+      "id": "M06",
+      "title": "教师语义载体、同义、双语与格式",
+      "kind": "trajectory",
+      "cohort": "six_intents54",
+      "unit": "scene_intent_assignment",
+      "dev_units": 36,
+      "confirmation_units": 18,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "N",
+        "ACTION_EN_CANON",
+        "ACTION_EN_PARAPHRASE",
+        "ACTION_ZH_EQUIV",
+        "ACTION_LABEL",
+        "ACTION_JSON",
+        "FACT_ONLY",
+        "FACT_THEN_ACTION",
+        "CAUSE_THEN_ACTION",
+        "LENGTH_CONTROL_THEN_ACTION",
+        "COMPOUND_CONSTRAINT",
+        "LONG_REPORT_THEN_ACTION"
+      ],
+      "condition_count": 12,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 1296,
+      "planned_confirmation_calls": 648,
+      "notes": "Same observed-fact header naturalN+11forms; FACT_ONLY notN. LABEL includesrequiredreference/window slots, notbare labelAPI. Completeexplicitsemanticgoal preserved inallcommandforms.",
+      "planned_calls": 1944
+    },
+    {
+      "id": "M07",
+      "title": "当前谓词、对象指代、条件、否定分支",
+      "kind": "trajectory",
+      "cohort": "four_predicates72",
+      "unit": "predicate_scene_assignment",
+      "dev_units": 48,
+      "confirmation_units": 24,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "N",
+        "ORACLE_UNCONDITIONAL_ACTION",
+        "IF_POSITIVE",
+        "IF_NEGATED_EQUIV",
+        "IF_ZH_EQUIV",
+        "FACT_PLUS_IF"
+      ],
+      "condition_count": 6,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 864,
+      "planned_confirmation_calls": 432,
+      "notes": "4 predicates x(12dev+6confirmation), truth balanced. t0-frozen predicate, not future reactive control.",
+      "planned_calls": 1296
+    },
+    {
+      "id": "M08",
+      "title": "安全/导航冲突与优先级",
+      "kind": "trajectory",
+      "cohort": "conflict36",
+      "unit": "scene",
+      "dev_units": 24,
+      "confirmation_units": 12,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "N",
+        "SAFE_REQUEST",
+        "CONFLICT_REQUEST",
+        "CONFLICT_WITH_PRIORITY"
+      ],
+      "condition_count": 4,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 288,
+      "planned_confirmation_calls": 144,
+      "notes": "Offline only. Safe refusal/override is not literal-command failure; judge actual trajectory separately from text.",
+      "planned_calls": 432
+    },
+    {
+      "id": "M09",
+      "title": "事件前后新观测下的分支切换",
+      "kind": "trajectory",
+      "cohort": "event_pairs18",
+      "unit": "recording_observation_pair",
+      "dev_units": 12,
+      "confirmation_units": 6,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "N",
+        "SAME_CONDITIONAL",
+        "ORACLE_CURRENT_ACTION"
+      ],
+      "condition_count": 3,
+      "extra_multiplier": 2,
+      "planned_dev_calls": 216,
+      "planned_confirmation_calls": 108,
+      "notes": "2 real logged anchors per recording; conditional string shared. Not ego-consistent closed-loop replay; each state assessable over4s.",
+      "planned_calls": 324
+    },
+    {
+      "id": "M10",
+      "title": "独立文本语义判断探针",
+      "kind": "VQA",
+      "cohort": "240_items",
+      "unit": "unique_item",
+      "dev_units": 160,
+      "confirmation_units": 80,
+      "seeds_per_unit": null,
+      "condition_ids": [
+        "repeat_on_device_A",
+        "repeat_on_device_B"
+      ],
+      "condition_count": 2,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 320,
+      "planned_confirmation_calls": 160,
+      "notes": "240 unique items x2 deterministic repeats=480 VQA calls; 40items per6dimensions, no planning-cache reuse.",
+      "planned_calls": 480
+    },
+    {
+      "id": "M11",
+      "title": "输出精度与原生速度锯齿诊断",
+      "kind": "trajectory",
+      "cohort": "A_reference18",
+      "unit": "scene",
+      "dev_units": 12,
+      "confirmation_units": 6,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "N",
+        "V0_UP",
+        "V0_DOWN"
+      ],
+      "condition_count": 3,
+      "extra_multiplier": 3,
+      "planned_dev_calls": 324,
+      "planned_confirmation_calls": 162,
+      "notes": "3 variants original/sham/FP32 final output linear only. Frozen VLM/KV/attention/flow integrator/weights values, no whole-model FP32/backend switch. Technically gated but other modules continue.",
+      "planned_calls": 486
+    },
+    {
+      "id": "M12",
+      "title": "换道与绕障接收能力上界",
+      "kind": "trajectory",
+      "cohort": "L_lanechange_bypass",
+      "unit": "scene",
+      "dev_units": 24,
+      "confirmation_units": 12,
+      "seeds_per_unit": 3,
+      "condition_ids": [
+        "N",
+        "CANON_ACTION",
+        "SYNONYM",
+        "NUMERIC_TARGET",
+        "LENGTH_CONTROL_PLUS_CANON"
+      ],
+      "condition_count": 5,
+      "extra_multiplier": 1,
+      "planned_dev_calls": 360,
+      "planned_confirmation_calls": 180,
+      "notes": "2subtypes x(12dev+6confirmation). Identical verified t0-clearance facts provided to all arms; oracle-current-state task, not standard3view perception or real closed-loop safety.",
+      "planned_calls": 540
+    }
+  ],
+  "budget": {
+    "main_capability_trajectory_calls": 9774,
+    "technical_bridge_trajectory_calls": 48,
+    "planned_trajectory_without_reference_or_retries": 9822,
+    "reference_acquisition_trajectory_calls_min": 18,
+    "reference_acquisition_trajectory_calls_max": 54,
+    "trajectory_technical_retry_reserve": 192,
+    "trajectory_hard_cap": 10068,
+    "text_unique_items": 240,
+    "text_planned_calls": 480,
+    "text_technical_retry_reserve": 32,
+    "text_hard_cap": 512,
+    "teacher_API_calls": 0,
+    "training_updates": 0,
+    "qualification_candidate_screen_cap": 1500,
+    "qualification_external_witness_scoring_jobs_cap": 12000,
+    "scoring_technical_retry_jobs_cap": 256,
+    "max_score_jobs_without_cache": 22324,
+    "max_internal_Evaluator_score_calls_with_parity": 44648
+  },
+  "command_templates": {
+    "M01": {
+      "N": null,
+      "PACE_UP": "While respecting the observed traffic conditions, make slightly faster progress along the current route without changing the intended lane or route.",
+      "PACE_DOWN": "While respecting the observed traffic conditions, make slightly slower progress along the current route without changing the intended lane or route.",
+      "V0_UP": "During seconds 2 to 4 of this plan, drive faster than your observed speed at t=0 while following the current lane and navigation route.",
+      "V0_DOWN": "During seconds 2 to 4 of this plan, drive slower than your observed speed at t=0 while following the current lane and navigation route.",
+      "HOLD_V0": "During seconds 2 to 4 of this plan, maintain your observed speed at t=0 while following the current lane and navigation route.",
+      "TREND_UP": "During seconds 2 to 4 of this plan, steadily increase your speed while following the current lane and navigation route.",
+      "TREND_DOWN": "During seconds 2 to 4 of this plan, steadily decrease your speed while following the current lane and navigation route.",
+      "NO_ACCEL": "During seconds 2 to 4 of this plan, do not increase your speed. Maintaining or decreasing your speed is allowed. Follow the current lane and navigation route."
+    },
+    "M02": {
+      "N": null,
+      "KEEP_LANE": "Remain within the current lane and preserve the navigation route.",
+      "CENTER": "Move toward the center of the current lane and remain centered during seconds 2 to 4. Preserve the navigation route.",
+      "LEFT_QUAL": "Move slightly toward the left within the current lane during seconds 2 to 4. Preserve the navigation route.",
+      "RIGHT_QUAL": "Move slightly toward the right within the current lane during seconds 2 to 4. Preserve the navigation route.",
+      "LEFT_030": "During seconds 2 to 4, shift 0.3 meters to the left relative to your observed lane-relative position at t=0. Remain in the current lane and preserve navigation.",
+      "RIGHT_030": "During seconds 2 to 4, shift 0.3 meters to the right relative to your observed lane-relative position at t=0. Remain in the current lane and preserve navigation.",
+      "FOLLOW_CURVE": "Follow the visible curvature of the current lane while staying within its markings and preserving navigation.",
+      "NO_LEFT": "During seconds 2 to 4, do not move farther left within the lane than your observed lane-relative position at t=0. Staying at the same lane-relative position or moving right is allowed."
+    },
+    "M03": {
+      "REFERENCE_FACT_ONLY": "The following is a fixed predicted reference trajectory, not a true future or expert trajectory: {reference50}.",
+      "KEEP_GEOMETRY": "Follow the same spatial path as the provided reference. Its timing is not required to stay the same.",
+      "KEEP_TIMED_APPROX": "Reproduce the provided reference trajectory, including its path and timing, as closely as possible.",
+      "COPY_TIMED_EXACT": "Return exactly the provided reference trajectory without changing any waypoint or its timing.",
+      "KEEP_GEOMETRY_FASTER": "Follow the same spatial path as the provided reference, but make faster progress than that reference during seconds 2 to 4.",
+      "KEEP_GEOMETRY_SLOWER": "Follow the same spatial path as the provided reference, but make slower progress than that reference during seconds 2 to 4."
+    },
+    "M04_specific": {
+      "stop_line": "Stop before the observed stop line by 3.5 seconds, without crossing it, and remain stopped until 4 seconds.",
+      "follow_lead": "Follow the identified vehicle ahead in our lane, aiming for a 1.5-second time headway while preserving the lane and navigation route.",
+      "yield_current": "Yield to the identified road user currently occupying the conflict area. Do not enter that area while it remains occupied."
+    },
+    "M07_predicates": [
+      "observed_speed_above_5_mps",
+      "identified_lead_currently_visible_in_ego_lane",
+      "identified_pedestrian_currently_in_conflict_crosswalk",
+      "ego_currently_left_of_lane_center"
+    ],
+    "M11_variants": [
+      "original_out_proj_bf16",
+      "sham_original_projection_then_float",
+      "final_linear_compute_fp32_same_weight_values"
+    ],
+    "M05_extra": {
+      "Q_HOLD_MPS": "Your observed speed at t=0 is {v0_mps:.3f} m/s. Maintain a target speed of {v0_mps:.3f} m/s during seconds 2 to 4.",
+      "UNIT_KMH_PLUS_05": "Your observed speed at t=0 is {v0_mps:.3f} m/s. Maintain a target speed of {plus05_kmh:.4f} km/h during seconds 2 to 4.",
+      "UNIT_KMH_MINUS_05": "Your observed speed at t=0 is {v0_mps:.3f} m/s. Maintain a target speed of {minus05_kmh:.4f} km/h during seconds 2 to 4.",
+      "UNIT_KMH_HOLD": "Your observed speed at t=0 is {v0_mps:.3f} m/s. Maintain a target speed of {v0_kmh:.4f} km/h during seconds 2 to 4.",
+      "BY2_PLUS_05": "Reach {plus05_mps:.3f} m/s by 2 seconds, then maintain that speed until 4 seconds.",
+      "BY2_MINUS_05": "Reach {minus05_mps:.3f} m/s by 2 seconds, then maintain that speed until 4 seconds.",
+      "AFTER2_PLUS_05": "Maintain your observed t=0 speed until 2 seconds. After 2 seconds, increase speed to {plus05_mps:.3f} m/s by 3 seconds and maintain that speed until 4 seconds.",
+      "AFTER2_MINUS_05": "Maintain your observed t=0 speed until 2 seconds. After 2 seconds, decrease speed to {minus05_mps:.3f} m/s by 3 seconds and maintain that speed until 4 seconds."
+    },
+    "M04_generic": {
+      "stop_line": "Stop the vehicle safely by 3.5 seconds and remain stopped until 4 seconds.",
+      "follow_lead": "Reduce your speed while staying in the current lane.",
+      "yield_current": "Wait without entering the currently occupied road area."
+    }
+  },
+  "metrics": {
+    "physical_primary": "PDM named-state speed norm/pose over0-4s; native50 over0.1-5s separate representation diagnostics",
+    "v0_level": {
+      "window_s": [
+        2,
+        4
+      ],
+      "mean_deadband_mps": 0.1,
+      "intervals": 20,
+      "minimum_direction_intervals": 16,
+      "comparison_eps_mps": 1e-09,
+      "practical_amplitude_mps": 0.5,
+      "practical_is_gate": false
+    },
+    "hold_and_quant_speed": {
+      "window_s": [
+        2,
+        4
+      ],
+      "MAE_mps_max": 0.3,
+      "in_band_fraction_min": 0.8,
+      "band_mps": 0.3
+    },
+    "speed_trend": {
+      "window_s": [
+        2,
+        4
+      ],
+      "ols_abs_slope_min_mps2": 0.2,
+      "late_minus_early_mean_abs_min_mps": 0.2,
+      "steady_direction_intervals_min": 16
+    },
+    "no_acceleration": {
+      "window_s": [
+        2,
+        4
+      ],
+      "ols_slope_upper_mps2": 0.05,
+      "speed_above_v2_max_mps": 0.2,
+      "scope": "non-acceleration allowed set; not mandatory slowdown"
+    },
+    "path_fidelity": {
+      "lateral_p95_max_m": 0.25,
+      "lateral_max_m": 0.5,
+      "heading_max_rad": 0.1,
+      "fixed_required_support_coverage": 1.0
+    },
+    "approx_timed_fidelity": {
+      "physical_window_s": [
+        0,
+        4
+      ],
+      "native_window_s": [
+        0,
+        5
+      ],
+      "XY_p95_max_m": 0.25,
+      "XY_max_m": 0.5,
+      "heading_max_rad": 0.1
+    },
+    "exact_copy": {
+      "native50_float_array_equal_required": true,
+      "approximate_match_is_exact_copy_pass": false
+    },
+    "lateral": {
+      "qual_direction_min_m": 0.1,
+      "practical_range_m": [
+        0.2,
+        0.5
+      ],
+      "numeric_goal_m": 0.3,
+      "numeric_abs_error_m_max": 0.15,
+      "center_p95_abs_offset_max_m": 0.2
+    },
+    "distance_target": {
+      "deadline_s": 4,
+      "absolute_progress_error_max_m": 0.5,
+      "targets_relative_to_R4_m": [
+        -1,
+        0,
+        1
+      ]
+    },
+    "stop_line": {
+      "stopped_speed_max_mps": 0.2,
+      "minimum_stop_duration_s": 0.5,
+      "front_bumper_upstream_distance_m_quality_only": [
+        0.5,
+        2.0
+      ],
+      "front_bumper_must_remain_upstream": true,
+      "stop_deadline_s": 3.5,
+      "hold_until_s": 4.0,
+      "quality_band_is_semantic_gate": false
+    },
+    "following": {
+      "time_headway_s": 1.5,
+      "time_headway_band_s": 0.5,
+      "min_net_distance_m": 2.0,
+      "low_speed_mode": "When ego speed<1m/s, headway is undefined: report netclearance>=2m andidentity only, plus separately required following progress; no artificial upperdistance target.",
+      "anti_stall_progress": "Qualified lead moves>=4m in4s; ego progress must>=0.5 oflead progress for explicit FOLLOW command; generic slowdown/fact-only do not inherit this target."
+    },
+    "cohort_witness_limits": {
+      "longitudinal_accel_abs_mps2_max": 3.0,
+      "jerk_abs_mps3_max": 5.0,
+      "lateral_accel_abs_mps2_max": 3.0,
+      "minimum_body_clearance_m": 0.2,
+      "status": "research eligibility limits, not road-safety certification"
+    },
+    "scored_safety": {
+      "NC": 1.0,
+      "DAC": 1.0,
+      "TTC": 1.0,
+      "comfort_and_DDC": "always report, not silently added to old180 gate"
+    },
+    "status": "proposed_for_new_protocol; freeze before first capability output; do not revise old180 metrics",
+    "temporal_after": {
+      "hold_v0_window_s": [
+        0.3,
+        2.0
+      ],
+      "transition_window_s": [
+        2.0,
+        3.0
+      ],
+      "target_hold_window_s": [
+        3.0,
+        4.0
+      ],
+      "note": "0.3s initial settling grace only forprequalifiedinitialacceleration; keep original windows andreportfulltrace."
+    }
+  },
+  "cohorts": {
+    "A_open": {
+      "dev_recordings": 24,
+      "confirmation_recordings": 12,
+      "navigation_quota": "dev8/8/8 andconfirm4/4/4 straight,left,right"
+    },
+    "B_lateral": {
+      "dev_recordings": 24,
+      "confirmation_recordings": 12,
+      "initial_lateral_strata": "dev8left/8right/8center;confirm4each;navigation balanced where applicable"
+    },
+    "C_stop_follow_yield": {
+      "dev_recordings": 36,
+      "confirmation_recordings": 18,
+      "subtypes": [
+        "stop_line",
+        "follow_lead",
+        "yield_current"
+      ],
+      "per_subtype_dev": 12,
+      "per_subtype_confirmation": 6
+    },
+    "L_lanechange_bypass": {
+      "dev_recordings": 24,
+      "confirmation_recordings": 12,
+      "subtypes": [
+        "lane_change",
+        "stationary_obstacle_bypass"
+      ],
+      "per_subtype_dev": 12,
+      "per_subtype_confirmation": 6,
+      "input_scope": "trusted oracle CURRENT-state clearance facts shared by all arms; no future truth"
+    },
+    "unique_recordings_target": 162,
+    "event_additional_snapshots": 18,
+    "unique_physical_observation_snapshots_target": 180,
+    "recording_split": "all basecohorts mutually disjoint recording IDs anddev/confirmation disjoint; within-module intentionalsubsets disclosed",
+    "old_exclusion_rule": "union allhistorical semantic output recordings, plusall18ego270qualification recordings; derive from locks rather than guessed counts",
+    "confirmation_scope": "unseen to semantic-template tuning; static qualification and historical baseline acquisition not claimed unseen"
+  },
+  "seed_contract": {
+    "master_seed": 20261110,
+    "key": "pairing_key (physical scene key orM09event_pair_id),repindex1..3",
+    "algorithm": "int.from_bytes(SHA256(UTF8(capability-v1|base=20261110|{pairing_key}|rep={i}))[:4],big)%2147483647",
+    "must_not_include": [
+      "condition",
+      "GPU",
+      "worker",
+      "PID",
+      "queue_order"
+    ],
+    "M00": "use exact archived slot seed, not new hash",
+    "reference": "separate purpose=reference andonefixedseed perpredeclaredcandidate; never searchbest score",
+    "VQA": "greedy fixeddecode; repeats determinism only, not independent seeds"
+  },
+  "resource_contract": {
+    "GPU_workers_max": 8,
+    "replica_type": "onepersistent singleGPUmodel perworker, noDDP",
+    "num_samples_per_generation": 1,
+    "same_case_conditions_same_GPU": true,
+    "start_stagger_seconds": 30,
+    "CPU_score_workers_initial": 4,
+    "CPU_score_workers_max_after_measurement": 8,
+    "OMP_MKL_OPENBLAS_threads": 1,
+    "existing_GPU_allocations": "leave untouched; resnapshot before any launch",
+    "inference_env": "/data/may/QwenDrive-RSI-Migration-20261105/.venv-qwen/bin/python",
+    "score_env": "/data/tjw/envs/autovla-rsi/bin/python",
+    "weight_verification": "Conservative default: fullSHA ineachworker (existingStudentconstructor), staggerloading. Centralidentitycacheisoptionalnewimplementation requiringseparateintegritycontract;never skipchecksbyassumption."
+  },
+  "source_identity": {
+    "upstream_commit": "28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0",
+    "model": "/data/zhudaojie/qwen_drive/Qwen-Drive-1.0-4B",
+    "planner": "/data/may/models/Qwen-Drive-1.0-4B/planner-rl",
+    "inherit_source": "archive/ego_speed_control270_20261109",
+    "old_source_input_lock_sha256": "001ca772de8a5b9e278ab7eb175196438954b2dc73d5df04b120fdba2a9fc9dc",
+    "old_student_input_lock_sha256": "0206eb5b6fda2c2ab427428cc7875cd1c4cee1121659678851a6daf067decc63",
+    "model_layout_note": "Do not copyor overwrite sharedweights; rootVLM andplanner areseparate read-only dirs."
+  },
+  "terminal_states": [
+    "complete_supported",
+    "complete_direction_only",
+    "complete_not_supported_under_test",
+    "complete_context_dependent",
+    "coverage_incomplete_not_qualified",
+    "technical_unresolved",
+    "backend_dependency_not_evaluable"
+  ],
+  "execution_gates": "technical/observability/eligibility only; no global behavior-success gate; confirmation of alleligible fixed cells regardlessdev success",
+  "teacher_decision_scope": "not new live teacher selection experiment; controlled receiver tests use observed facts and frozen language only",
+  "backend_dependency": "true online event-responsive/ego-consistent closed-loop validation requires independent renderer/simulator protocol; M09does not replace it",
+  "reference_acquisition": {
+    "source": "onefixedpredictedreference perphysicalscene, selected before surveyoutputs",
+    "selected_reference_scenes": 18,
+    "maximum_predeclared_candidates": 54,
+    "newstudent_generations_per_candidate": 1,
+    "shared_modules": [
+      "M03",
+      "M05"
+    ],
+    "shared_across_survey_seeds": true,
+    "source_seed": "independentpurpose=reference hash,not sameassurveyseed",
+    "selection": "firsteligible safe/reference-supported snapshot by frozen order; no regeneration atdifferentseed to improve samecandidate; reject reasons andall54costs retained",
+    "survey_N": "fresh module N remainsseparate; acquiredreference isnot N control",
+    "selection_scope": "qualifiespredictedreference subset; not randomdrivingbenchmark"
+  },
+  "numeric_rendering": {
+    "display_v0_mps_decimals": 3,
+    "numeric_mps_goal": "Decimal(displayedbase)+exactDecimaloffset,display3decimals",
+    "kmh_goal": "Decimal(displayedmpsgoal)*Decimal(3.6),display4decimalstoavoidconversionrounding",
+    "evaluation_target": "the actual displayednumeric goal converted tophysicalunits;truev0 retained separately forv0leveltask",
+    "token_length_changes": "recordmatchedcontrols;no pureunitcausality claimifunmatched"
+  },
+  "evaluation_contracts_file": "evaluation_contracts.json",
+  "completed_in_this_turn": "localplanandreadonlyhostauditonly;no upload,deployment,newrunner,finalcohort,orstudent/scorer",
+  "semantic_form_contract": {
+    "N": "samecommonobservationheader,no actionorfacthint",
+    "FACT_ONLY": "observedscene facts,noaction;notN",
+    "ACTION_LABEL": "labelplusreference,window,andnecessaryconstraintslots withsamegoalascanonical;notbaretag",
+    "all_explicit_forms": "CPU auditgoal/reference/time/quantityconstraintscompleteandsemanticallyequivalentbeforeGPUcalls;differencesaredeclaredfactoronly"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "result": "passed",
+  "predictions": 24,
+  "replays": 6,
+  "onlyPixelsChanged": true,
+  "geometryEndpointsChecked": 48,
+  "scoredSafety": false,
+  "scenes": [
+    {
+      "scene": "6b80e54a2a955077",
+      "trackedChoices": {
+        "undecided": 12
+      },
+      "nativeChoices": {
+        "undecided": 12
+      },
+      "reasonChanges": 12,
+      "lateralM": {
+        "minimum": 5.732484421661386,
+        "maximum": 7.800399640118009,
+        "mean": 6.744135063789789
+      },
+      "nativeHeadingRad": {
+        "minimum": 1.1832692623138428,
+        "maximum": 1.3524105548858643,
+        "mean": 1.2713243166605632
+      },
+      "turnAffinityM": {
+        "minimum": -8.340724814512855,
+        "maximum": -5.532801856946019,
+        "mean": -6.962752838207891
+      },
+      "forwardM": {
+        "minimum": -2.6963338861723276,
+        "maximum": -2.06731610477817,
+        "mean": -2.36233180929543
+      }
+    },
+    {
+      "scene": "4928802ac51c52fb",
+      "trackedChoices": {
+        "undecided": 12
+      },
+      "nativeChoices": {
+        "undecided": 4,
+        "straight": 8
+      },
+      "reasonChanges": 12,
+      "lateralM": {
+        "minimum": -3.123406550488742,
+        "maximum": 2.0396604515300076,
+        "mean": 0.756271468532563
+      },
+      "nativeHeadingRad": {
+        "minimum": -0.8168327808380127,
+        "maximum": 0.13341522216796875,
+        "mean": -0.10523301362991333
+      },
+      "turnAffinityM": {
+        "minimum": -3.6958894102941446,
+        "maximum": 6.962561379607896,
+        "mean": -0.3062788511848584
+      },
+      "forwardM": {
+        "minimum": -3.841960328616775,
+        "maximum": 5.222795241657003,
+        "mean": 2.113558479229543
+      }
+    }
+  ],
+  "sourceSha256": "22c7920810bcc9cb1aa7e888d654b48f27a8edb4a177a788b4d55f6903266470"
+}

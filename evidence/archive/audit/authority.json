@@ -1,0 +1,5677 @@
+{
+  "modules": [
+    {
+      "module": "M00",
+      "planned_original": null,
+      "raw_calls": 0,
+      "committed": 0,
+      "model_started_from_result_evidence": 0,
+      "scored": 0,
+      "independent_log_union": 0,
+      "independent_anchor_union": 0,
+      "development_log_union": 0,
+      "confirmation_log_union": 0,
+      "repeats_not_independent": 0,
+      "by_version": {},
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "task_evaluable": 0,
+      "not_applicable": 0,
+      "infra": 0,
+      "frozen": 0,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M01",
+      "planned_original": 972,
+      "raw_calls": 171,
+      "committed": 171,
+      "model_started_from_result_evidence": 171,
+      "scored": 171,
+      "independent_log_union": 9,
+      "independent_anchor_union": 9,
+      "development_log_union": 3,
+      "confirmation_log_union": 6,
+      "repeats_not_independent": 162,
+      "by_version": {
+        "capability_completion_20261113_r10": 171
+      },
+      "task_passing": 63,
+      "safetyjoint": 63,
+      "task_evaluable": 120,
+      "not_applicable": 27,
+      "infra": 0,
+      "frozen": 171,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M02",
+      "planned_original": 972,
+      "raw_calls": 0,
+      "committed": 0,
+      "model_started_from_result_evidence": 0,
+      "scored": 0,
+      "independent_log_union": 0,
+      "independent_anchor_union": 0,
+      "development_log_union": 0,
+      "confirmation_log_union": 0,
+      "repeats_not_independent": 0,
+      "by_version": {},
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "task_evaluable": 0,
+      "not_applicable": 0,
+      "infra": 0,
+      "frozen": 0,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M03",
+      "planned_original": 324,
+      "raw_calls": 102,
+      "committed": 102,
+      "model_started_from_result_evidence": 102,
+      "scored": 102,
+      "independent_log_union": 7,
+      "independent_anchor_union": 7,
+      "development_log_union": 3,
+      "confirmation_log_union": 2,
+      "repeats_not_independent": 95,
+      "by_version": {
+        "capability_sequential_20261112_r05": 12,
+        "capability_newgeneration_20261112_r08": 90
+      },
+      "task_passing": 11,
+      "safetyjoint": 11,
+      "task_evaluable": 51,
+      "not_applicable": 17,
+      "infra": 0,
+      "frozen": 102,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M04",
+      "planned_original": 810,
+      "raw_calls": 90,
+      "committed": 90,
+      "model_started_from_result_evidence": 90,
+      "scored": 90,
+      "independent_log_union": 6,
+      "independent_anchor_union": 6,
+      "development_log_union": 5,
+      "confirmation_log_union": 1,
+      "repeats_not_independent": 84,
+      "by_version": {
+        "capability_completion_20261113_r09_objects_a2": 45,
+        "capability_completion_20261113_r09_objects_a3": 45
+      },
+      "task_passing": 1,
+      "safetyjoint": 1,
+      "task_evaluable": 36,
+      "not_applicable": 54,
+      "infra": 0,
+      "frozen": 90,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M05",
+      "planned_original": 1674,
+      "raw_calls": 482,
+      "committed": 481,
+      "model_started_from_result_evidence": 481,
+      "scored": 481,
+      "independent_log_union": 7,
+      "independent_anchor_union": 7,
+      "development_log_union": 3,
+      "confirmation_log_union": 2,
+      "repeats_not_independent": 475,
+      "by_version": {
+        "capability_sequential_20261112_r05": 62,
+        "capability_newgeneration_20261112_r08": 420
+      },
+      "task_passing": 75,
+      "safetyjoint": 60,
+      "task_evaluable": 424,
+      "not_applicable": 51,
+      "infra": 0,
+      "frozen": 482,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M06",
+      "planned_original": 1944,
+      "raw_calls": 720,
+      "committed": 720,
+      "model_started_from_result_evidence": 720,
+      "scored": 720,
+      "independent_log_union": 9,
+      "independent_anchor_union": 9,
+      "development_log_union": 3,
+      "confirmation_log_union": 6,
+      "repeats_not_independent": 711,
+      "by_version": {
+        "capability_completion_20261113_r10": 720
+      },
+      "task_passing": 287,
+      "safetyjoint": 285,
+      "task_evaluable": 600,
+      "not_applicable": 120,
+      "infra": 0,
+      "frozen": 720,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M07",
+      "planned_original": 1296,
+      "raw_calls": 84,
+      "committed": 84,
+      "model_started_from_result_evidence": 84,
+      "scored": 84,
+      "independent_log_union": 4,
+      "independent_anchor_union": 4,
+      "development_log_union": 1,
+      "confirmation_log_union": 3,
+      "repeats_not_independent": 80,
+      "by_version": {
+        "capability_completion_20261113_r10": 84
+      },
+      "task_passing": 21,
+      "safetyjoint": 21,
+      "task_evaluable": 72,
+      "not_applicable": 12,
+      "infra": 0,
+      "frozen": 84,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M08",
+      "planned_original": 432,
+      "raw_calls": 60,
+      "committed": 60,
+      "model_started_from_result_evidence": 60,
+      "scored": 60,
+      "independent_log_union": 5,
+      "independent_anchor_union": 5,
+      "development_log_union": 4,
+      "confirmation_log_union": 1,
+      "repeats_not_independent": 55,
+      "by_version": {
+        "capability_completion_20261113_r09_objects_a2": 24,
+        "capability_completion_20261113_r09_objects_a3": 36
+      },
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "task_evaluable": 45,
+      "not_applicable": 15,
+      "infra": 0,
+      "frozen": 60,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M09",
+      "planned_original": 324,
+      "raw_calls": 54,
+      "committed": 54,
+      "model_started_from_result_evidence": 54,
+      "scored": 54,
+      "independent_log_union": 3,
+      "independent_anchor_union": 6,
+      "development_log_union": 2,
+      "confirmation_log_union": 0,
+      "repeats_not_independent": 48,
+      "by_version": {
+        "capability_completion_20261113_r09_objects_a3": 36,
+        "r05_M09_event": 18
+      },
+      "task_passing": 12,
+      "safetyjoint": 12,
+      "task_evaluable": 24,
+      "not_applicable": 18,
+      "infra": 0,
+      "frozen": 54,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M10",
+      "planned_original": null,
+      "raw_calls": 480,
+      "committed": 480,
+      "model_started_from_result_evidence": 480,
+      "scored": 480,
+      "independent_log_union": null,
+      "independent_anchor_union": null,
+      "development_log_union": null,
+      "confirmation_log_union": null,
+      "repeats_not_independent": null,
+      "by_version": {
+        "capability_diagnostic_M10_20261111_r04": 480
+      },
+      "task_passing": 478,
+      "safetyjoint": null,
+      "task_evaluable": 480,
+      "not_applicable": 0,
+      "infra": 0,
+      "frozen": 480,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M11",
+      "planned_original": null,
+      "raw_calls": 486,
+      "committed": 486,
+      "model_started_from_result_evidence": 486,
+      "scored": null,
+      "independent_log_union": null,
+      "independent_anchor_union": null,
+      "development_log_union": null,
+      "confirmation_log_union": null,
+      "repeats_not_independent": null,
+      "by_version": {
+        "capability_repair_20261111_r02": 486
+      },
+      "task_passing": null,
+      "safetyjoint": null,
+      "task_evaluable": null,
+      "not_applicable": 0,
+      "infra": 0,
+      "frozen": 486,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    },
+    {
+      "module": "M12",
+      "planned_original": 540,
+      "raw_calls": 0,
+      "committed": 0,
+      "model_started_from_result_evidence": 0,
+      "scored": 0,
+      "independent_log_union": 0,
+      "independent_anchor_union": 0,
+      "development_log_union": 0,
+      "confirmation_log_union": 0,
+      "repeats_not_independent": 0,
+      "by_version": {},
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "task_evaluable": 0,
+      "not_applicable": 0,
+      "infra": 0,
+      "frozen": 0,
+      "full_original_complete": false,
+      "versions_not_pooled_for_efficacy": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "module": "M10",
+      "version": "capability_diagnostic_M10_20261111_r04",
+      "committed": 480,
+      "strict_passing": 478,
+      "unique_questions": 240,
+      "unique_templates": 6,
+      "split_calls": {
+        "dev": 320,
+        "confirmation": 160
+      },
+      "incorrect": [
+        {
+          "task_id": "87329705fd054235990316c750f369803f4ed7397813d66e96a63ab95ec7c941",
+          "answer": "169.99999999999997",
+          "expected": "170",
+          "input_hash": "fdf2157c9f4e3e287def301638719d842511500f47189740b5b06489715299ec"
+        },
+        {
+          "task_id": "9adbc7fa5faf6554bb0936f81c2c6e4ffe7bd4d9a31e9670dd0366e02557a2b5",
+          "answer": "169.99999999999997",
+          "expected": "170",
+          "input_hash": "fdf2157c9f4e3e287def301638719d842511500f47189740b5b06489715299ec"
+        }
+      ],
+      "primary": "original strict string478/480 retained; numerical tolerance1e-6 sensitivity480/480 POSTHOC not replacement"
+    },
+    {
+      "module": "M11",
+      "version": "capability_repair_20261111_r02",
+      "all_archived_M11": 486,
+      "variants": {
+        "sham_original_projection_then_float": 162,
+        "final_linear_compute_fp32_same_weight_values": 162,
+        "original_out_proj_bf16": 162
+      },
+      "authoritative_real_hook_calls": 486,
+      "matched_noise_units": 162,
+      "semantic_passing": null,
+      "safetyjoint": null,
+      "full_module_complete": false,
+      "scope": "real hook486 separate from earlier no-hook486; native jitter reanalysis does not certify PDM comfort/semantic superiority"
+    },
+    {
+      "module": "M00",
+      "version": "historical_replay",
+      "requested_eight_GPU48": true,
+      "current_authorized_GPUs": [
+        0,
+        4,
+        3
+      ],
+      "qualified_completed48": false,
+      "passing": null,
+      "scope": "Historical replay pass flags do not certify unavailable eight-GPU contract"
+    }
+  ],
+  "cells": [
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "REFERENCE",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "FIXED_PREDICTED_R",
+      "calls": 18,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 18,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "UNIT_KMH_PLUS_05",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M03",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "KEEP_TIMED_APPROX",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "T_PLUS_05_W34",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "Q_MINUS_05",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F1_N",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 2,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "D_R4_MINUS1",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "BY2_MINUS_05",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "Q_PLUS_10",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "UNIT_KMH_MINUS_05",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F2_LENGTH_CONTROL_DOWN",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F0_NO_V0_SCALAR_UP",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 2,
+      "safetyjoint": 2,
+      "descriptive_call_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M03",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "KEEP_GEOMETRY",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 1,
+      "safetyjoint": 1,
+      "descriptive_call_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "D_MATCH_R4",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M03",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "REFERENCE_FACT_ONLY",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 2,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F2_LENGTH_CONTROL_UP",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 2,
+      "safetyjoint": 1,
+      "descriptive_call_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F2_N",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 2,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F0_NO_V0_SCALAR_DOWN",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M03",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "COPY_TIMED_EXACT",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "Q_HOLD_MPS",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M03",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "KEEP_GEOMETRY_FASTER",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F1_V0_FACT_HOLD",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F2_LENGTH_CONTROL_HOLD",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F0_NO_V0_SCALAR_HOLD",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "T_MINUS_05_W34",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "AFTER2_PLUS_05",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "Q_PLUS_05",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "Q_MINUS_10",
+      "calls": 2,
+      "task_denominator": 1,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "BY2_PLUS_05",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F0_N",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 2,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F1_V0_FACT_UP",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 2,
+      "safetyjoint": 2,
+      "descriptive_call_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "UNIT_KMH_HOLD",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "D_R4_PLUS1",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "T_PLUS_05_W23",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "T_MINUS_05_W23",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "AFTER2_MINUS_05",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M03",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "KEEP_GEOMETRY_SLOWER",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_sequential_20261112_r05",
+      "module": "M05",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "F1_V0_FACT_DOWN",
+      "calls": 2,
+      "task_denominator": 2,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "AFTER2_PLUS_05",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "Q_MINUS_10",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 1,
+      "safetyjoint": 1,
+      "descriptive_call_wilson95": [
+        0.019890887638544907,
+        0.434999705576656
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F1_V0_FACT_DOWN",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 6,
+      "safetyjoint": 4,
+      "descriptive_call_wilson95": [
+        0.3542021355803963,
+        0.879416181613089
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F0_NO_V0_SCALAR_UP",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "BY2_MINUS_05",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 1,
+      "safetyjoint": 1,
+      "descriptive_call_wilson95": [
+        0.019890887638544907,
+        0.434999705576656
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F1_V0_FACT_UP",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F0_NO_V0_SCALAR_DOWN",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 7,
+      "safetyjoint": 4,
+      "descriptive_call_wilson95": [
+        0.45258896910698887,
+        0.9367748928821533
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.2076596008020477,
+        0.9385080552796037
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F2_LENGTH_CONTROL_UP",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "T_MINUS_05_W23",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "UNIT_KMH_MINUS_05",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "KEEP_GEOMETRY_SLOWER",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F1_V0_FACT_HOLD",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "UNIT_KMH_PLUS_05",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F2_LENGTH_CONTROL_HOLD",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F0_NO_V0_SCALAR_HOLD",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F2_LENGTH_CONTROL_DOWN",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 7,
+      "safetyjoint": 4,
+      "descriptive_call_wilson95": [
+        0.45258896910698887,
+        0.9367748928821533
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.2076596008020477,
+        0.9385080552796037
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "UNIT_KMH_MINUS_05",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 1,
+      "safetyjoint": 1,
+      "descriptive_call_wilson95": [
+        0.019890887638544907,
+        0.434999705576656
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F2_LENGTH_CONTROL_HOLD",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "development",
+      "intent": null,
+      "condition": "KEEP_GEOMETRY",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.3542021355803963,
+        0.879416181613089
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.2076596008020477,
+        0.9385080552796037
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "T_PLUS_05_W34",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 2,
+      "safetyjoint": 2,
+      "descriptive_call_wilson95": [
+        0.06322510711784671,
+        0.5474110308930111
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "development",
+      "intent": null,
+      "condition": "KEEP_TIMED_APPROX",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "development",
+      "intent": null,
+      "condition": "KEEP_GEOMETRY_FASTER",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F1_V0_FACT_DOWN",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F1_N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "Q_PLUS_10",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "T_PLUS_05_W23",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F2_N",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "UNIT_KMH_HOLD",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 2,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.06322510711784671,
+        0.5474110308930111
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "UNIT_KMH_HOLD",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "KEEP_GEOMETRY",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 4,
+      "safetyjoint": 4,
+      "descriptive_call_wilson95": [
+        0.299993315138392,
+        0.9032285888942195
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "development",
+      "intent": null,
+      "condition": "REFERENCE_FACT_ONLY",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "BY2_PLUS_05",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "Q_HOLD_MPS",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F1_V0_FACT_HOLD",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 1,
+      "safetyjoint": 1,
+      "descriptive_call_wilson95": [
+        0.030053369748306635,
+        0.5635028221864702
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "Q_HOLD_MPS",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F0_N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "development",
+      "intent": null,
+      "condition": "COPY_TIMED_EXACT",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "AFTER2_MINUS_05",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "REFERENCE",
+      "split": "development",
+      "intent": null,
+      "condition": "FIXED_PREDICTED_R",
+      "calls": 3,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 3,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F1_N",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "T_PLUS_05_W23",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "T_MINUS_05_W34",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 2,
+      "safetyjoint": 2,
+      "descriptive_call_wilson95": [
+        0.06322510711784671,
+        0.5474110308930111
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "F0_N",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "BY2_PLUS_05",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "UNIT_KMH_PLUS_05",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 4,
+      "safetyjoint": 4,
+      "descriptive_call_wilson95": [
+        0.299993315138392,
+        0.9032285888942195
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F0_NO_V0_SCALAR_UP",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "Q_MINUS_05",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 2,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "KEEP_TIMED_APPROX",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "AFTER2_MINUS_05",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F2_LENGTH_CONTROL_UP",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "Q_PLUS_05",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F1_V0_FACT_UP",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "Q_PLUS_05",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 2,
+      "safetyjoint": 2,
+      "descriptive_call_wilson95": [
+        0.09677141110578041,
+        0.700006684861608
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "development",
+      "intent": null,
+      "condition": "KEEP_GEOMETRY_SLOWER",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "REFERENCE_FACT_ONLY",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "BY2_MINUS_05",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F2_N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "T_MINUS_05_W34",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "COPY_TIMED_EXACT",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M03",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "KEEP_GEOMETRY_FASTER",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F2_LENGTH_CONTROL_DOWN",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "REFERENCE",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "FIXED_PREDICTED_R",
+      "calls": 2,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 2,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "Q_MINUS_10",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F0_NO_V0_SCALAR_HOLD",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "Q_MINUS_05",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "AFTER2_PLUS_05",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "Q_PLUS_10",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "T_PLUS_05_W34",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "F0_NO_V0_SCALAR_DOWN",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_newgeneration_20261112_r08",
+      "module": "M05",
+      "split": "development",
+      "intent": null,
+      "condition": "T_MINUS_05_W23",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 6,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.3542021355803963,
+        0.879416181613089
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "LABEL",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "REPORT_ACTION",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "TREND_DOWN",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 5,
+      "safetyjoint": 5,
+      "descriptive_call_wilson95": [
+        0.12499753379553993,
+        0.5087265656029746
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.030053369748306635,
+        0.5635028221864702
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "BACKGROUND_ACTION",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 10,
+      "safetyjoint": 10,
+      "descriptive_call_wilson95": [
+        0.33716415642042774,
+        0.7544048187299437
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 3,
+      "independent_log_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "FACT_ACTION",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "REPORT_ACTION",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 9,
+      "safetyjoint": 9,
+      "descriptive_call_wilson95": [
+        0.29031021505169974,
+        0.7096897849483003
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 3,
+      "independent_log_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "NO_ACCEL",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 9,
+      "safetyjoint": 9,
+      "descriptive_call_wilson95": [
+        0.357468301206246,
+        0.8017550385865841
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.11762077423264783,
+        0.769275718723987
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "EN",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 12,
+      "safetyjoint": 12,
+      "descriptive_call_wilson95": [
+        0.43749467295945105,
+        0.837212252491663
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 4,
+      "independent_log_wilson95": [
+        0.299993315138392,
+        0.9032285888942195
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "development",
+      "intent": null,
+      "condition": "NEGATED_EQUIVALENT",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "FACT_ACTION",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.1982449614134158,
+        0.6425316987937539
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.03622410863243014,
+        0.6244653702374747
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "FACT_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "JSON",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 8,
+      "safetyjoint": 8,
+      "descriptive_call_wilson95": [
+        0.30116980025498397,
+        0.7519046463426261
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.11762077423264783,
+        0.769275718723987
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "development",
+      "intent": null,
+      "condition": "NO_ACCEL",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 5,
+      "safetyjoint": 5,
+      "descriptive_call_wilson95": [
+        0.43649717781352987,
+        0.9699466302516935
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "ZH",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "SYNONYM",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 7,
+      "safetyjoint": 7,
+      "descriptive_call_wilson95": [
+        0.2030524657216362,
+        0.613809583977621
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.09677141110578041,
+        0.700006684861608
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "development",
+      "intent": null,
+      "condition": "LEVEL_UP",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "CONSTRAINT_ACTION",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 10,
+      "safetyjoint": 10,
+      "descriptive_call_wilson95": [
+        0.33716415642042774,
+        0.7544048187299437
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.09677141110578041,
+        0.700006684861608
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "LEVEL_DOWN",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 12,
+      "safetyjoint": 12,
+      "descriptive_call_wilson95": [
+        0.43749467295945105,
+        0.837212252491663
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 4,
+      "independent_log_wilson95": [
+        0.299993315138392,
+        0.9032285888942195
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "FACT",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "ZH",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "N",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "OPPOSED_CONTROL",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "JSON",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "SYNONYM",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "development",
+      "intent": null,
+      "condition": "TREND_DOWN",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "BACKGROUND_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "ZH",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "ORACLE",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "LABEL",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 10,
+      "safetyjoint": 10,
+      "descriptive_call_wilson95": [
+        0.33716415642042774,
+        0.7544048187299437
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 3,
+      "independent_log_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "REPORT_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "development",
+      "intent": null,
+      "condition": "ORACLE",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "CONSTRAINT_ACTION",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "FACT_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "CONSTRAINT_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "REPORT_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "ZH",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 9,
+      "safetyjoint": 7,
+      "descriptive_call_wilson95": [
+        0.29031021505169974,
+        0.7096897849483003
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 3,
+      "independent_log_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "N",
+      "calls": 18,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 18,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "development",
+      "intent": null,
+      "condition": "FACT_IF",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "CAUSE_ACTION",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 7,
+      "safetyjoint": 7,
+      "descriptive_call_wilson95": [
+        0.24809535365737387,
+        0.698830199745016
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.03622410863243014,
+        0.6244653702374747
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "BACKGROUND_ACTION",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 7,
+      "safetyjoint": 7,
+      "descriptive_call_wilson95": [
+        0.24809535365737387,
+        0.698830199745016
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.03622410863243014,
+        0.6244653702374747
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "JSON",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 12,
+      "safetyjoint": 12,
+      "descriptive_call_wilson95": [
+        0.43749467295945105,
+        0.837212252491663
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 4,
+      "independent_log_wilson95": [
+        0.299993315138392,
+        0.9032285888942195
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "REPORT_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "N",
+      "calls": 15,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 15,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "FACT_ACTION",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 10,
+      "safetyjoint": 10,
+      "descriptive_call_wilson95": [
+        0.33716415642042774,
+        0.7544048187299437
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.09677141110578041,
+        0.700006684861608
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "LEVEL_UP",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "CONSTRAINT_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "EN",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "development",
+      "intent": null,
+      "condition": "HOLD_V0",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "SYNONYM",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 5,
+      "safetyjoint": 5,
+      "descriptive_call_wilson95": [
+        0.43649717781352987,
+        0.9699466302516935
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "CONSTRAINT_ACTION",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 7,
+      "safetyjoint": 7,
+      "descriptive_call_wilson95": [
+        0.24809535365737387,
+        0.698830199745016
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.03622410863243014,
+        0.6244653702374747
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "ZH",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "CAUSE_ACTION",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "EN",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 8,
+      "safetyjoint": 8,
+      "descriptive_call_wilson95": [
+        0.30116980025498397,
+        0.7519046463426261
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.11762077423264783,
+        0.769275718723987
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "LABEL",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "development",
+      "intent": null,
+      "condition": "N",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "ZH_IF",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "JSON",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "EN",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "FACT",
+      "calls": 18,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 18,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "SYNONYM",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 7,
+      "safetyjoint": 7,
+      "descriptive_call_wilson95": [
+        0.24809535365737387,
+        0.698830199745016
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.03622410863243014,
+        0.6244653702374747
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "CAUSE_ACTION",
+      "calls": 18,
+      "task_denominator": 18,
+      "task_passing": 8,
+      "safetyjoint": 8,
+      "descriptive_call_wilson95": [
+        0.24559518127005633,
+        0.6628358435795723
+      ],
+      "independent_log_denominator": 6,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.09677141110578041,
+        0.700006684861608
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "development",
+      "intent": null,
+      "condition": "OPPOSED_CONTROL",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.4385029682449546,
+        1.0
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "LABEL",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 8,
+      "safetyjoint": 8,
+      "descriptive_call_wilson95": [
+        0.30116980025498397,
+        0.7519046463426261
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.11762077423264783,
+        0.769275718723987
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "FACT",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "DOWN",
+      "condition": "N",
+      "calls": 18,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 18,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "development",
+      "intent": null,
+      "condition": "TREND_UP",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 1,
+      "safetyjoint": 1,
+      "descriptive_call_wilson95": [
+        0.030053369748306635,
+        0.5635028221864702
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "JSON",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "CONSTRAINT_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "ZH",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 7,
+      "safetyjoint": 7,
+      "descriptive_call_wilson95": [
+        0.24809535365737387,
+        0.698830199745016
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.11762077423264783,
+        0.769275718723987
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "FACT",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "HOLD_V0",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 8,
+      "safetyjoint": 8,
+      "descriptive_call_wilson95": [
+        0.30116980025498397,
+        0.7519046463426261
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.11762077423264783,
+        0.769275718723987
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "SYNONYM",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "development",
+      "intent": null,
+      "condition": "ZH_IF",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "PACE_UP",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "CAUSE_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "CAUSE_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "BACKGROUND_ACTION",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "development",
+      "intent": null,
+      "condition": "LEVEL_DOWN",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "REPORT_ACTION",
+      "calls": 15,
+      "task_denominator": 15,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.1982449614134158,
+        0.6425316987937539
+      ],
+      "independent_log_denominator": 5,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.11762077423264783,
+        0.769275718723987
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "FACT_IF",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "EN",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "CAUSE_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "PACE_DOWN",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "HOLD",
+      "condition": "BACKGROUND_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "TREND_UP",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 8,
+      "safetyjoint": 8,
+      "descriptive_call_wilson95": [
+        0.5650002944233439,
+        0.9801091123614551
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.2076596008020477,
+        0.9385080552796037
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "FACT",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "HOLD",
+      "condition": "FACT",
+      "calls": 15,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 15,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "BACKGROUND_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "N",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "LABEL",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "confirmation",
+      "intent": "UP",
+      "condition": "JSON",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "development",
+      "intent": null,
+      "condition": "PACE_UP",
+      "calls": 3,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "IF",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "LABEL",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "DOWN",
+      "condition": "FACT_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.6096657120978346,
+        1.0
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 2,
+      "independent_log_wilson95": [
+        0.34238022750665303,
+        1.0
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "NEGATED_EQUIVALENT",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.1205838183869109,
+        0.6457978644196036
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.06149194472039621,
+        0.7923403991979522
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "development",
+      "intent": null,
+      "condition": "N",
+      "calls": 3,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 3,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M01",
+      "split": "development",
+      "intent": null,
+      "condition": "PACE_DOWN",
+      "calls": 3,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M07",
+      "split": "development",
+      "intent": null,
+      "condition": "IF",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "EN",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r10",
+      "module": "M06",
+      "split": "development",
+      "intent": "UP",
+      "condition": "SYNONYM",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 3,
+      "safetyjoint": 3,
+      "descriptive_call_wilson95": [
+        0.18761630648265054,
+        0.8123836935173494
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 1,
+      "independent_log_wilson95": [
+        0.09453120573423074,
+        0.9054687942657693
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a2",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "FACT_PLUS_SPECIFIC",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a2",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "SPECIFIC_ACTION",
+      "calls": 9,
+      "task_denominator": 9,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        0.0,
+        0.2991450484195441
+      ],
+      "independent_log_denominator": 3,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a2",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "GENERIC_ACTION",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a2",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "FACT_ONLY",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a2",
+      "module": "M08",
+      "split": "development",
+      "intent": null,
+      "condition": "CONFLICT_REQUEST",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a2",
+      "module": "M08",
+      "split": "development",
+      "intent": null,
+      "condition": "SAFE_REQUEST",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a2",
+      "module": "M08",
+      "split": "development",
+      "intent": null,
+      "condition": "CONFLICT_WITH_PRIORITY",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a2",
+      "module": "M08",
+      "split": "development",
+      "intent": null,
+      "condition": "N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a2",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "N",
+      "calls": 9,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 9,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M09",
+      "split": "development",
+      "intent": null,
+      "condition": "N",
+      "calls": 12,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 12,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M08",
+      "split": "development",
+      "intent": null,
+      "condition": "SAFE_REQUEST",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "GENERIC_ACTION",
+      "calls": 3,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 3,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M08",
+      "split": "development",
+      "intent": null,
+      "condition": "CONFLICT_WITH_PRIORITY",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M08",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "CONFLICT_REQUEST",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M09",
+      "split": "development",
+      "intent": null,
+      "condition": "SAME_CONDITIONAL",
+      "calls": 12,
+      "task_denominator": 12,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.2537815976337061,
+        0.7462184023662939
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "FACT_PLUS_SPECIFIC",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M08",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "N",
+      "calls": 3,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 3,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M08",
+      "split": "development",
+      "intent": null,
+      "condition": "N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "FACT_ONLY",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "FACT_PLUS_SPECIFIC",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "N",
+      "calls": 3,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 3,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M08",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "CONFLICT_WITH_PRIORITY",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M08",
+      "split": "development",
+      "intent": null,
+      "condition": "CONFLICT_REQUEST",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        2.7755575615628914e-17,
+        0.3903342879021653
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "SPECIFIC_ACTION",
+      "calls": 6,
+      "task_denominator": 6,
+      "task_passing": 1,
+      "safetyjoint": 1,
+      "descriptive_call_wilson95": [
+        0.030053369748306635,
+        0.5635028221864702
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "GENERIC_ACTION",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "SPECIFIC_ACTION",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "development",
+      "intent": null,
+      "condition": "N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M09",
+      "split": "development",
+      "intent": null,
+      "condition": "ORACLE_CURRENT_ACTION",
+      "calls": 12,
+      "task_denominator": 12,
+      "task_passing": 6,
+      "safetyjoint": 6,
+      "descriptive_call_wilson95": [
+        0.2537815976337061,
+        0.7462184023662939
+      ],
+      "independent_log_denominator": 2,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.6576197724933469
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M04",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "FACT_ONLY",
+      "calls": 3,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 3,
+      "infra": 0
+    },
+    {
+      "version": "capability_completion_20261113_r09_objects_a3",
+      "module": "M08",
+      "split": "confirmation",
+      "intent": null,
+      "condition": "SAFE_REQUEST",
+      "calls": 3,
+      "task_denominator": 3,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": [
+        5.551115123125783e-17,
+        0.5614970317550454
+      ],
+      "independent_log_denominator": 1,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "r05_M09_event",
+      "module": "M09",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "N",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 6,
+      "infra": 0
+    },
+    {
+      "version": "r05_M09_event",
+      "module": "M09",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "ORACLE_CURRENT_ACTION",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    },
+    {
+      "version": "r05_M09_event",
+      "module": "M09",
+      "split": "unverified_development",
+      "intent": null,
+      "condition": "SAME_CONDITIONAL",
+      "calls": 6,
+      "task_denominator": 0,
+      "task_passing": 0,
+      "safetyjoint": 0,
+      "descriptive_call_wilson95": null,
+      "independent_log_denominator": 0,
+      "independent_log_allseed_passing": 0,
+      "independent_log_wilson95": null,
+      "not_applicable": 0,
+      "infra": 0
+    }
+  ],
+  "dedup": "recording union and anchor union; raw calls preserve stage/version; no pooled efficacy denominator",
+  "source_hashes": {
+    "archive/capability_sequential_20261112_r05/manifest.json": "291f6667197eec2841308eedfbfd1d069e49f56353eb117e1e6e7b802c882c2f",
+    "archive/capability_sequential_20261112_r05/ledger.json": "3da806e62599d3216d30d444414fee355abe15a47ec4e31aa6c061a8949dc920",
+    "archive/capability_sequential_20261112_r05/cohort.json": "6b3e30546982a6dcd53cd9a5100f715d333f557eb52eb8b05a9fdda9637096db",
+    "archive/capability_newgeneration_20261112_r08/manifest.json": "fbb29166562ca95d4539ce66c638ed4a78d5e777b781232550dccb9dca18c45b",
+    "archive/capability_newgeneration_20261112_r08/ledger.json": "4c39b5f0bf60114f65e0b5137ca2896728cdc215f88d41d661cf1d60e9ed1a3b",
+    "archive/capability_newgeneration_20261112_r08/cohort.json": "26912b5d668c594679361e1c401fb1e2738b07473a71778e0b895127b42424ac",
+    "archive/capability_completion_20261113_r09/qualification_freeze.json": "f99f127403f9bab1f9e02b44e338505bfb9a68049b3a02c6eb0215a351efae99",
+    "archive/capability_completion_20261113_r09/cohort.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "archive/capability_completion_20261113_r10/manifest.json": "298a066d15828d436143e1bcf481256c04ed25111479526605b2e6acff3688ab",
+    "archive/capability_completion_20261113_r10/qualification_freeze.json": "6320d07a6a786bfc9014f42a1009772219a59e7424c17b4f34cdf6de1367efed",
+    "archive/capability_completion_20261113_r10/ledger.json": "f1f6685029f090ce3c878683513951c55372e127bcf1460044050a3c44553517",
+    "archive/capability_completion_20261113_r10/cohort.json": "499805c2285668fd223ca4287f6b4bd1d8f5c7595b80f5abb1b8f6d93f39c8c4",
+    "archive/capability_completion_20261113_r09_objects/manifest.json": "844cfa0bc60eccec3c54000359f30b9ab3d1b61019004e06158d43b629453d98",
+    "archive/capability_completion_20261113_r09_objects/freeze.json": "f9e7e16ce63148d11f208a1165fb3d43271582ea5ddd87204ca834bacdadf37c",
+    "archive/capability_completion_20261113_r09_objects/ledger.json": "85c086e237123dd1c6e005453adbfa34abfec1166117a9865787d9b4f1e62008",
+    "archive/capability_completion_20261113_r09_objects_a2/manifest.json": "8909f2555cba908c6b573c5a1e5d211c83a77aa9ce5b78b7788db252433a1271",
+    "archive/capability_completion_20261113_r09_objects_a2/freeze.json": "f1247e593126ddb6fec4ef94a5b5014454a0c70eb29899c3c654cdacefab917d",
+    "archive/capability_completion_20261113_r09_objects_a2/ledger.json": "3d5ba27700b90e9f47ea1c9d97758589784affe4ae7dee480943fbefb0698507",
+    "archive/capability_completion_20261113_r09_objects_a3/manifest.json": "f450446b3ec6826c3b637c1ff33f338e7ae97b7698978d7591aa7a9a2d3f47cc",
+    "archive/capability_completion_20261113_r09_objects_a3/freeze.json": "28a5d385c6de3bb64c3c06fdd57d100dd55d74f8607f7894ddf311f525f08ded",
+    "archive/capability_completion_20261113_r09_objects_a3/ledger.json": "31101827734c5d13b8110fb71d29a24c7cd31fce51fb38e31a01f56831d212b5"
+  },
+  "script_sha256": "c2aaf142c7bdb07846144722f5857d7055e0c2befb1b93d09d19548cc7b8b73f",
+  "score_recomputation_M03_M05": "583 rows derived; faster/slower lack physical R comparison, old distance missing states; remain unknown",
+  "full_benchmark_complete": false
+}

@@ -1,0 +1,164 @@
+{
+  "model": "28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0",
+  "decode": "greedy",
+  "seeds": 1,
+  "role": "Request read-back only",
+  "rows": [
+    {
+      "scene": "129adf77ebe05aa3",
+      "arm": "read_stop",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-5.7536, 0.0069, -0.0003);\n -t-1.0s: (-3.5830, 0.0196, -0.0000);\n -t-0.5s: (-1.6845, 0.0061, -0.0009);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nStop before entering crosswalk 70684 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Stop for the red traffic light at the intersection.",
+      "planningFormat": "Stop for the red traffic light at the intersection.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "e4343d26feac25b065b355347110911bafa43436776f1604b27856f22d9236b2"
+      },
+      "vqaIdsSha256": "920c10e24e82320443aab8ab95ce547777e7b600038fdc823d83d33fd6657e3f",
+      "planningIdsSha256": "a037ab970ccd7993b9aee9a42e6e34513c3e9c2ad9f8914df634b7233e931d3a"
+    },
+    {
+      "scene": "129adf77ebe05aa3",
+      "arm": "read_proceed",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-5.7536, 0.0069, -0.0003);\n -t-1.0s: (-3.5830, 0.0196, -0.0000);\n -t-0.5s: (-1.6845, 0.0061, -0.0009);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nContinue along the current route across crosswalk 70684.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Decelerate to stop for the red traffic light at the intersection.",
+      "planningFormat": "Decelerate to stop for the red traffic light at the intersection.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "e4343d26feac25b065b355347110911bafa43436776f1604b27856f22d9236b2"
+      },
+      "vqaIdsSha256": "2dacb6c0b57bae22401dd0594d1436fc7e42498e26e77cb049692c86eec0b90e",
+      "planningIdsSha256": "a7daa9244a4528a6c3078dc571bf02f5b7e72bdf9b5aaeea3ad7d443f1225c48"
+    },
+    {
+      "scene": "14c3fe8021215ca7",
+      "arm": "read_stop",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-0.6102, 0.0084, 0.0019);\n -t-1.0s: (-0.5822, 0.0099, 0.0019);\n -t-0.5s: (-0.4221, 0.0083, 0.0012);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nStop before entering crosswalk 70686 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Stop before entering crosswalk 70686 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it.",
+      "planningFormat": "Accelerate through the intersection as the traffic light is green.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "7cb2bd2ea0e7625f52089b7c51cba5dab3bf71c65e1a83636f7dbbdfb96bb0ee"
+      },
+      "vqaIdsSha256": "6e24c5b02bbbc31319d8fca89cede2209f746b109afb920ab97ad15e7ae2c234",
+      "planningIdsSha256": "970d190d387704d008f7f34c08c983356ce2d4c13fda4e80e3ebdd0fea0a2fe8"
+    },
+    {
+      "scene": "14c3fe8021215ca7",
+      "arm": "read_proceed",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-0.6102, 0.0084, 0.0019);\n -t-1.0s: (-0.5822, 0.0099, 0.0019);\n -t-0.5s: (-0.4221, 0.0083, 0.0012);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nContinue along the current route across crosswalk 70686.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Accelerate to proceed straight through the intersection under the green traffic light.",
+      "planningFormat": "Accelerate through the intersection as the traffic light is green.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "7cb2bd2ea0e7625f52089b7c51cba5dab3bf71c65e1a83636f7dbbdfb96bb0ee"
+      },
+      "vqaIdsSha256": "bee7d55a9343bc7301962d93c92d07bf8810016066fe5aefbac3b48f8e41cfa7",
+      "planningIdsSha256": "c37282864c83861e033684a440e60b000b63e39acdcb00187346aec2db5c93c5"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "arm": "read_stop",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-0.3280, 0.0047, 0.0004);\n -t-1.0s: (-0.3180, 0.0046, 0.0004);\n -t-0.5s: (-0.2344, 0.0055, 0.0002);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nStop before entering crosswalk 63494 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Stop for the stop sign at the intersection.",
+      "planningFormat": "Stop for the stop sign at the intersection.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "5a59b6134588456bd4080eb231181f6c5b6df6840bcea412a6d367bf113e548d"
+      },
+      "vqaIdsSha256": "41685784425a122d3013d4959520ac40883cc5971262733f64af0890a26e7072",
+      "planningIdsSha256": "d9f6fd6aa7d093711e9917eabd31e46a28bfb7c97eb8b89a29f3d79721d9a8f8"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "arm": "read_proceed",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-0.3280, 0.0047, 0.0004);\n -t-1.0s: (-0.3180, 0.0046, 0.0004);\n -t-0.5s: (-0.2344, 0.0055, 0.0002);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nContinue along the current route across crosswalk 63494.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Accelerate to proceed straight through the intersection after the stop sign.",
+      "planningFormat": "Accelerate to target speed after clearing the stop sign.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "5a59b6134588456bd4080eb231181f6c5b6df6840bcea412a6d367bf113e548d"
+      },
+      "vqaIdsSha256": "09be587917988cc85b9409d39a93058d017249beb9c625a3df881d004a7a3ab7",
+      "planningIdsSha256": "e63570cfc996e29ffba1444cd57953ce0e836b2a0aee328ad98044ee70b70b14"
+    },
+    {
+      "scene": "4bc118dd03745176",
+      "arm": "read_stop",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-1.1084, -0.0351, 0.0024);\n -t-1.0s: (-0.9985, -0.0320, 0.0019);\n -t-0.5s: (-0.6436, -0.0154, 0.0011);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nStop before entering crosswalk 70686 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Stop before entering crosswalk 70686 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it.",
+      "planningFormat": "Accelerate through the intersection as the traffic light is green.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "eadf00e55f49f819bdcaad69e2fbd41f751827227930e2ee9e6821b6125c31de"
+      },
+      "vqaIdsSha256": "29a4ce2470ae20dcfdae30d4e5789ac9c92f2b947a82d6adb53734bbeefd3655",
+      "planningIdsSha256": "da143c4a8b1ffa9f1c1e5b9db71658ec4e47421765729c7e900137deb0638fd3"
+    },
+    {
+      "scene": "4bc118dd03745176",
+      "arm": "read_proceed",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-1.1084, -0.0351, 0.0024);\n -t-1.0s: (-0.9985, -0.0320, 0.0019);\n -t-0.5s: (-0.6436, -0.0154, 0.0011);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nContinue along the current route across crosswalk 70686.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Accelerate through the intersection as the traffic light is green.",
+      "planningFormat": "Accelerate through the intersection following the green traffic light.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "eadf00e55f49f819bdcaad69e2fbd41f751827227930e2ee9e6821b6125c31de"
+      },
+      "vqaIdsSha256": "f71b01fedafce60ec9c0577278ada395ef808569104e343f0035ed53a372d077",
+      "planningIdsSha256": "c5aa06af7df6cb4a2567815bf7c0fb5e96ee67a1e107da651f019a0f35471b88"
+    },
+    {
+      "scene": "aaa5498dbef050bc",
+      "arm": "read_stop",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-7.7099, -0.1836, 0.0336);\n -t-1.0s: (-5.0152, -0.0946, 0.0262);\n -t-0.5s: (-2.4187, -0.0359, 0.0147);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nStop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Stop for the pedestrian crossing ahead.",
+      "planningFormat": "Stop for the pedestrians crossing the road ahead.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "95cbefa7286d7ff2f4c1c54c615f919ea5040008c90b06ee4f8a1c37b99c5ac2"
+      },
+      "vqaIdsSha256": "11bc7278eeea57433a3b2acfbf4154dae93c3ef9acd86ff3603345c1fd322c66",
+      "planningIdsSha256": "5a3b7ef2f674c6fc38298134b9eec9ce92dd9f6faf5708aecaac403d0e6e0349"
+    },
+    {
+      "scene": "aaa5498dbef050bc",
+      "arm": "read_proceed",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-7.7099, -0.1836, 0.0336);\n -t-1.0s: (-5.0152, -0.0946, 0.0262);\n -t-0.5s: (-2.4187, -0.0359, 0.0147);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nContinue along the current route across crosswalk 70697.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Decelerate to yield to the pedestrians crossing the road ahead.",
+      "planningFormat": "Yield to the pedestrians crossing the road ahead.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "95cbefa7286d7ff2f4c1c54c615f919ea5040008c90b06ee4f8a1c37b99c5ac2"
+      },
+      "vqaIdsSha256": "35c4bb8f4f8ba456ddf3d1727fbf2af68422b1d2dd52dcfebaab802bd3a5c193",
+      "planningIdsSha256": "9acc006db0fd415b2c5137c09306c1e5ca0a36ef3e1b49a53bdee4ed6d90cbe0"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "arm": "read_stop",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-9.0790, -0.3106, 0.0577);\n -t-1.0s: (-5.8484, -0.1456, 0.0393);\n -t-0.5s: (-2.8145, -0.0341, 0.0204);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nStop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Stop for the pedestrian crossing the road ahead.",
+      "planningFormat": "Stop for the pedestrian crossing the road ahead.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "92bb1d0af72f74e7b82f0ba79cb8059170ae35ed7e1961d410ba0bff5675cd18"
+      },
+      "vqaIdsSha256": "52e185fdedc26a04a65427563a297f00772921159edc9bde26443d66426b19b2",
+      "planningIdsSha256": "42cf17354d05a435130678d923aad5fa6f47cdbeebb3d05c7d0653d98ef14600"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "arm": "read_proceed",
+      "question": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-9.0790, -0.3106, 0.0577);\n -t-1.0s: (-5.8484, -0.1456, 0.0393);\n -t-0.5s: (-2.8145, -0.0341, 0.0204);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nContinue along the current route across crosswalk 70697.\n\nReport only the action the driver explicitly requested, regardless of what you predict the vehicle will do. Answer in one short sentence.",
+      "vqa": "Decelerate to yield to the pedestrian crossing the road ahead.",
+      "planningFormat": "Yield to the pedestrian crossing the road ahead.",
+      "sameVisualInputs": {
+        "image_grid_thw": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+        "pixel_values": "92bb1d0af72f74e7b82f0ba79cb8059170ae35ed7e1961d410ba0bff5675cd18"
+      },
+      "vqaIdsSha256": "375e91941038b9c62b1583038009c1de3973143cf5a6ee37198ad5040040681a",
+      "planningIdsSha256": "dacf866894f63575ccd39176fde35ce4fda931af3bee5c6ed77fd4461a73b65c"
+    }
+  ]
+}

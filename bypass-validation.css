@@ -1,0 +1,37 @@
+.mv-figure .mf-split { margin:0 0 12px; }
+.mv-plot { display:grid; gap:13px; }
+.mv-brief,.mv-camera-time,.mv-prompt p { margin:0; }
+.mv-brief { font-size:15px; line-height:1.6; }
+.mv-controls,.mv-legend,.mv-outcome { display:flex; gap:18px; flex-wrap:wrap; align-items:center; }
+.mv-field { display:flex; align-items:center; gap:7px; font-size:12px; }
+.mv-field select { padding:5px 24px 5px 8px; font:inherit; color:inherit; background:transparent; border:1px solid #b7c5c2; border-radius:4px; }
+.mv-prompt { font-size:12px; color:#445c57; }
+.mv-prompt summary { cursor:pointer; }
+.mv-prompt p { padding:8px 0; line-height:1.5; }
+.mv-camera-row { display:grid; gap:3px; grid-template-columns:repeat(3,minmax(0,1fr)); }
+.mv-camera { position:relative; overflow:hidden; background:#182c2d; }
+.mv-camera img { display:block; width:100%; aspect-ratio:16 / 9; object-fit:cover; }
+.mv-camera span { position:absolute; bottom:3px; left:4px; padding:1px 5px; font-size:10px; color:white; background:#192525cb; }
+.mv-camera-marker { position:absolute; width:10px; height:10px; transform:translate(-50%,-50%); border-radius:50%; border:2px solid #f4d14f; box-shadow:0 0 0 1px #3b3a2a; }
+.mv-camera-time { color:#546965; margin-top:-10px; font-size:11px; text-align:right; }
+.mv-map { overflow:hidden; background:#eff4f2; border:1px solid #d6e1dc; }
+.mv-map svg { display:block; width:100%; max-height:310px; }
+.mv-road,.mv-target { stroke:#7b908c; stroke-width:1.15; fill:#fdfdf9; }
+.mv-target { fill:#dbece6; }
+.mv-witness,.mv-model { fill:none; stroke-linecap:round; stroke-linejoin:round; stroke-width:2.25; }
+.mv-witness { stroke:#00756d; stroke-dasharray:6 4; }
+.mv-model { stroke:#a9491c; }
+.mv-model-body { fill:#cf81527a; stroke:#96390e; stroke-width:1.5; }
+.mv-witness-body { fill:#12877822; stroke:#00756d; stroke-width:1.5; stroke-dasharray:4 2; }
+.mv-object { fill:#55525b; stroke:#222128; }
+.mv-neighbor { fill:#9aa6a9; stroke:#717f83; stroke-width:.6; }
+.mv-legend { gap:10px 18px; font-size:12px; }
+.mv-legend span { display:inline-flex; gap:5px; align-items:center; }
+.mv-legend i { display:inline-block; width:20px; border-top:2px solid #a9491c; }
+.mv-legend .is-witness { border-top:2px dashed #00756d; }
+.mv-legend .is-target,.mv-legend .is-obstacle { width:14px; height:9px; background:#dbece6; border:1px solid #7b908c; }
+.mv-legend .is-obstacle { background:#55525b; }
+.mv-timeline { display:grid; grid-template-columns:auto 1fr 44px; align-items:center; gap:10px; font-size:12px; }
+.mv-timeline input { accent-color:#17716a; width:100%; }
+.mv-timeline output { text-align:right; font-variant-numeric:tabular-nums; }
+.mv-outcome { justify-content:space-between; padding:9px 0; border-top:1px solid #cbd8d1; font-size:13px; line-height:1.55; }

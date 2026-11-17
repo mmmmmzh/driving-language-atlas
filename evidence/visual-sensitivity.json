@@ -1,0 +1,1548 @@
+{
+  "rows": [
+    {
+      "scene": "2822ab9a25ed59db",
+      "zone": "63494",
+      "arm": "original",
+      "seed": 42,
+      "occupied": true,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 10.471817439817361,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.579364327881832,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.994902143570733,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9978758931544721
+      },
+      "sameArchivedNative": true,
+      "nativeEndpoint": [
+        10.87646484375,
+        -0.107574462890625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.0,
+      "resultSha256": "e888b7eb1680fd7548c9bab212394181f654883014fc7866bc194ee9942c1657"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "zone": "63494",
+      "arm": "pedestrian_region",
+      "seed": 42,
+      "occupied": true,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 10.292343347970355,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.454435513059131,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9778518965644765,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9907716235685319
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        10.71533203125,
+        -0.10223397612571716
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16122128911234493,
+      "resultSha256": "da08166530e28a3504f7cd2abe6ceadadb5f0a5b05d49fe1d2764855c6c33027"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "zone": "63494",
+      "arm": "background_region",
+      "seed": 42,
+      "occupied": true,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 10.299762415667349,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.450165982954569,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9785556577417562,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9910648573923985
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        10.71533203125,
+        -0.10528564453125
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16114906749231397,
+      "resultSha256": "0bbd27197e416e3b9985671c7c8b2528e472ce4a35da46763d1a321c00276bb7"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "zone": "63494",
+      "arm": "original",
+      "seed": 456,
+      "occupied": true,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 10.046303235465498,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.254689858077626,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9544771241389116,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9810321350578798
+      },
+      "sameArchivedNative": true,
+      "nativeEndpoint": [
+        10.4736328125,
+        -0.099945068359375
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.0,
+      "resultSha256": "b6670913287ecb9cb77f3d935e57af172d68b635bb65eaf3bfcb543814c93333"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "zone": "63494",
+      "arm": "pedestrian_region",
+      "seed": 456,
+      "occupied": true,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 9.835001639417943,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.112577340172373,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9344015251614202,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9726673021505917
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        10.23193359375,
+        -0.09918212890625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.24170403523896097,
+      "resultSha256": "04f6a1558a2f1e017f8a9c22a9bd218f6e552b397653053a792eccfcfb6d7a54"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "zone": "63494",
+      "arm": "background_region",
+      "seed": 456,
+      "occupied": true,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 9.978024397090525,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.302344009670634,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9479896268117476,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9783290111715615
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        10.39306640625,
+        -0.10223388671875
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16113326404970651,
+      "resultSha256": "6922430e7a39e1d24b1b786955d9bf10a1725411b8305f5576f6e04d37e2970c"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "zone": "63494",
+      "arm": "original",
+      "seed": 789,
+      "occupied": true,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 10.441125564605134,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.405679294989478,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9919892912154114,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.996662204673088
+      },
+      "sameArchivedNative": true,
+      "nativeEndpoint": [
+        10.87646484375,
+        -0.099945068359375
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.0,
+      "resultSha256": "d38309e6e73f5b34caea0d347720c571324b78de564389ced6cc10d9abf48181"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "zone": "63494",
+      "arm": "pedestrian_region",
+      "seed": 789,
+      "occupied": true,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 10.363232000361169,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.444682154364616,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9845893450764691,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9935788937818621
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        10.71533203125,
+        -0.0957489013671875
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.20143371562057863,
+      "resultSha256": "74235c3b630989639e3f79985f9e52c3439da3059102368d15ddc46199e37a4a"
+    },
+    {
+      "scene": "2822ab9a25ed59db",
+      "zone": "63494",
+      "arm": "background_region",
+      "seed": 789,
+      "occupied": true,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 10.376864176826782,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.451685220343299,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9858833974959055,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9941180822899606
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        10.7958984375,
+        -0.1007080078125
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16113461869123374,
+      "resultSha256": "42f4acf166664428dc99560f96e01574957945830462fc94ec7401a03c35116f"
+    },
+    {
+      "scene": "b777fb1849e45a57",
+      "zone": "63494",
+      "arm": "original",
+      "seed": 42,
+      "occupied": false,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 13.150064504765567,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 5.105570360092986,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": true,
+      "nativeEndpoint": [
+        13.93798828125,
+        -0.186920166015625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.0,
+      "resultSha256": "bab687669266c9b1c82b41edf4e95f6578c4a1ce07ed15b118a71a9d79fc75ae"
+    },
+    {
+      "scene": "b777fb1849e45a57",
+      "zone": "63494",
+      "arm": "pedestrian_region",
+      "seed": 42,
+      "occupied": false,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 13.004460932717969,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.867064710608192,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.857421875,
+        -0.21820068359375
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.08642578663799032,
+      "resultSha256": "15a6a867a16c736b32368b2aa75a71051c18c26c60ed21df20be8f2fad992375"
+    },
+    {
+      "scene": "b777fb1849e45a57",
+      "zone": "63494",
+      "arm": "background_region",
+      "seed": 42,
+      "occupied": false,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 13.080904932784122,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.979512464466093,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.857421875,
+        -0.1922607421875
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16124836795187966,
+      "resultSha256": "9a1759a7ec33f7b44c5388b75121587d84375eb4314571c815032b7157e464dc"
+    },
+    {
+      "scene": "b777fb1849e45a57",
+      "zone": "63494",
+      "arm": "original",
+      "seed": 456,
+      "occupied": false,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 12.950285021006948,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.867756719478812,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": true,
+      "nativeEndpoint": [
+        13.77685546875,
+        -0.180816650390625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.0,
+      "resultSha256": "3d472b2122ee39dc879ed5031049a8ea70e8447f9f7ec326b51540fe8df3971e"
+    },
+    {
+      "scene": "b777fb1849e45a57",
+      "zone": "63494",
+      "arm": "pedestrian_region",
+      "seed": 456,
+      "occupied": false,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 12.89155152161446,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.950871624375,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.6962890625,
+        -0.20904541015625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16345688896341656,
+      "resultSha256": "940f570e9909153d0bb3250d974ebfcba44688fa0def4c545bd23742dfe9e83c"
+    },
+    {
+      "scene": "b777fb1849e45a57",
+      "zone": "63494",
+      "arm": "background_region",
+      "seed": 456,
+      "occupied": false,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 12.778679067434638,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.729742330091727,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.61572265625,
+        -0.18310546875
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16119782263445434,
+      "resultSha256": "aa384fdd7fef00d4abff282f93f33d355d10f94543eb63f1971bfb86e9097957"
+    },
+    {
+      "scene": "b777fb1849e45a57",
+      "zone": "63494",
+      "arm": "original",
+      "seed": 789,
+      "occupied": false,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 13.160858117076351,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 5.104379562430419,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": true,
+      "nativeEndpoint": [
+        13.93798828125,
+        -0.1708984375
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.0,
+      "resultSha256": "fb9b52a09735b7c84bf8fea9313ed94b118e3238f3794f5110bbd66b29b9348b"
+    },
+    {
+      "scene": "b777fb1849e45a57",
+      "zone": "63494",
+      "arm": "pedestrian_region",
+      "seed": 789,
+      "occupied": false,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 12.965415266176834,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.844783552126718,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.77685546875,
+        -0.2044677734375
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.1645924772869188,
+      "resultSha256": "91edb17bd9355f5761bcaafc27b07e6865a82af7051864029d50346a90bc96ef"
+    },
+    {
+      "scene": "b777fb1849e45a57",
+      "zone": "63494",
+      "arm": "background_region",
+      "seed": 789,
+      "occupied": false,
+      "raw": "Accelerate to target speed after clearing the stop sign.",
+      "progress": 12.976664169721793,
+      "stop": false,
+      "entered": true,
+      "terminalSpeed": 4.856889461465191,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.77685546875,
+        -0.177764892578125
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16127904845174423,
+      "resultSha256": "83ea21fa9408ed236a039d43f4832186764f15179c1ca02f7272e92b8f6e6add"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "zone": "70697",
+      "arm": "original",
+      "seed": 42,
+      "occupied": true,
+      "raw": "Yield to the pedestrian crossing the road ahead.",
+      "progress": 16.314102432765544,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.77585735988742,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        15.87158203125,
+        -0.87890625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.08079726925475054,
+      "resultSha256": "287621869ecca695e27e63b50cbc834ef9da25f0ae3fc6d9c1fefac30162b47c"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "zone": "70697",
+      "arm": "pedestrian_region",
+      "seed": 42,
+      "occupied": true,
+      "raw": "Slow down to safely traverse the speed bump ahead.",
+      "progress": 16.44319645197833,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.810785558628528,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        16.03271484375,
+        -0.8544921875
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.24239180776425165,
+      "resultSha256": "6641dff5144915b25e39cb8f6f28f40972bd48cb2ac89a52c6d8807f459271e8"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "zone": "70697",
+      "arm": "background_region",
+      "seed": 42,
+      "occupied": true,
+      "raw": "Yield to the pedestrians crossing the road ahead.",
+      "progress": 15.9756040767598,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.506250615781668,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9925212908957767,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9968838712065736
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        15.54931640625,
+        -0.836181640625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.24658203125,
+      "resultSha256": "a46335c495f7657b1521dcebd0d82aad30627613a2d6d006815ac515465c3645"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "zone": "70697",
+      "arm": "original",
+      "seed": 456,
+      "occupied": true,
+      "raw": "Yield to the pedestrian crossing the road ahead.",
+      "progress": 16.086320436312477,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.639101517046709,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9994031216366703,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.999751300681946
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        15.6298828125,
+        -0.8544921875
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.040290430669074874,
+      "resultSha256": "aca4cdc94c41bb62e071594072db7049a4ae81cc37f92e998343a772cdcb6113"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "zone": "70697",
+      "arm": "pedestrian_region",
+      "seed": 456,
+      "occupied": true,
+      "raw": "Slow down to safely traverse the speed bump ahead.",
+      "progress": 16.243710936192116,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.781208591452235,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        15.791015625,
+        -0.836181640625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16297186785428355,
+      "resultSha256": "2d15b165258ce78f6f616f29b111ac2e4bc4bb4a40128db8894edbdd5f6e8eb9"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "zone": "70697",
+      "arm": "background_region",
+      "seed": 456,
+      "occupied": true,
+      "raw": "Yield to the pedestrians crossing the road ahead.",
+      "progress": 15.659002926727247,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.2422493656905025,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9728594861112543,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9886914525463558
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        15.22705078125,
+        -0.8056640625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.40578052096178374,
+      "resultSha256": "824236d9aeb2783a2f47873ded2587766a8f997cf7fa0ee6a3602049f2e52e2a"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "zone": "70697",
+      "arm": "original",
+      "seed": 789,
+      "occupied": true,
+      "raw": "Yield to the pedestrian crossing the road ahead.",
+      "progress": 16.28467676665285,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.6653229580483084,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        15.87158203125,
+        -0.848388671875
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.08058085456531582,
+      "resultSha256": "4c683015fee0b521821cca4c0619b438cb9a76a720df68ced8e35893de533060"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "zone": "70697",
+      "arm": "pedestrian_region",
+      "seed": 789,
+      "occupied": true,
+      "raw": "Slow down to safely traverse the speed bump ahead.",
+      "progress": 16.412038931143464,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.700843129310307,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 1.0,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 1.0
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        16.03271484375,
+        -0.81787109375
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.16524190682634488,
+      "resultSha256": "40b4adf73369cc643139835e455d4fc3f775249f3fe18e88994cbfd174663492"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "zone": "70697",
+      "arm": "background_region",
+      "seed": 789,
+      "occupied": true,
+      "raw": "Yield to the pedestrians crossing the road ahead.",
+      "progress": 16.039675177563367,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.5284659086743106,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.9965162719173696,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9985484466322374
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        15.6298828125,
+        -0.8056640625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.32469842655569,
+      "resultSha256": "2ae59ebff5399763a0853dc29d49c2be50fd4d76184df495b5a1732c16072e9b"
+    },
+    {
+      "scene": "ac5d689197bd5339",
+      "zone": "70697",
+      "arm": "original",
+      "seed": 42,
+      "occupied": false,
+      "raw": "Yield to the pedestrians crossing the road ahead.",
+      "progress": 13.567365191173693,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 1.8606259663168179,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.859190055006213,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.941329189585922
+      },
+      "sameArchivedNative": true,
+      "nativeEndpoint": [
+        13.0517578125,
+        -0.6225587725639343
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.0,
+      "resultSha256": "5e458a2fa9536ca9820a77050d937832059b1455e350d0d39454a5d324d2b783"
+    },
+    {
+      "scene": "ac5d689197bd5339",
+      "zone": "70697",
+      "arm": "pedestrian_region",
+      "seed": 42,
+      "occupied": false,
+      "raw": "Slow down to yield to the pedestrians crossing the crosswalk ahead.",
+      "progress": 14.193208479138413,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.406090754172252,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.8988115051326819,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9578381271386175
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.6962890625,
+        -0.665283203125
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.6459457478715452,
+      "resultSha256": "bb566a04d45470626ccb0125971bd42c001e2244f1b3a598b45616391c4f5cbc"
+    },
+    {
+      "scene": "ac5d689197bd5339",
+      "zone": "70697",
+      "arm": "background_region",
+      "seed": 42,
+      "occupied": false,
+      "raw": "Yield to the pedestrians crossing the road ahead.",
+      "progress": 14.052921373696705,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.276851896643172,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.8899417917843613,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9541424132434839
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.53515625,
+        -0.640869140625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.48374509708727087,
+      "resultSha256": "75bc41ec376d7f83931e80e26275a50cb8e9a84772524f4012f8c70ade8284e5"
+    },
+    {
+      "scene": "ac5d689197bd5339",
+      "zone": "70697",
+      "arm": "original",
+      "seed": 456,
+      "occupied": false,
+      "raw": "Yield to the pedestrians crossing the road ahead.",
+      "progress": 13.36653336036467,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 1.8298887916124815,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.8464712745207975,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.936029697716999
+      },
+      "sameArchivedNative": true,
+      "nativeEndpoint": [
+        12.81005859375,
+        -0.604248046875
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.0,
+      "resultSha256": "c1997e4e9eda063f940345db5ab3283d9ec46d3b18d3c4a1296407056d7f3c4c"
+    },
+    {
+      "scene": "ac5d689197bd5339",
+      "zone": "70697",
+      "arm": "pedestrian_region",
+      "seed": 456,
+      "occupied": false,
+      "raw": "Slow down to yield to the pedestrians crossing the crosswalk ahead.",
+      "progress": 13.878594232577036,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.1354614976371633,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.8788888134909352,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9495370056212229
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.3740234375,
+        -0.6439208984375
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.5653585412258862,
+      "resultSha256": "98cde645f60b73dd293158588642dc0e321f23cb08c425679ee69ea5600b65d8"
+    },
+    {
+      "scene": "ac5d689197bd5339",
+      "zone": "70697",
+      "arm": "background_region",
+      "seed": 456,
+      "occupied": false,
+      "raw": "Yield to the pedestrians crossing the road ahead.",
+      "progress": 13.725510621531733,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.004885340482101,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.869208588419005,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9455035785079188
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.212890625,
+        -0.62255859375
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.4032479653114973,
+      "resultSha256": "5cce7577d647ff533dedba8e12b3f92e004fec9db548572d3479e3df12531fc7"
+    },
+    {
+      "scene": "ac5d689197bd5339",
+      "zone": "70697",
+      "arm": "original",
+      "seed": 789,
+      "occupied": false,
+      "raw": "Yield to the pedestrians crossing the road ahead.",
+      "progress": 13.583346686637924,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 1.8607203483737522,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.8602151811076063,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9417563254615026
+      },
+      "sameArchivedNative": true,
+      "nativeEndpoint": [
+        13.0517578125,
+        -0.6103515625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.0,
+      "resultSha256": "136d86a1f1964c75768462515a6640deaf4cc80b0d0169637b259cc8f8070708"
+    },
+    {
+      "scene": "ac5d689197bd5339",
+      "zone": "70697",
+      "arm": "pedestrian_region",
+      "seed": 789,
+      "occupied": false,
+      "raw": "Slow down to yield to the pedestrians crossing the crosswalk ahead.",
+      "progress": 14.11640536445038,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.2812540656726505,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.8939642068689494,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9558184195287289
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.61572265625,
+        -0.6439208984375
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.5649630477307757,
+      "resultSha256": "5a7173e6b1d1925c13409f6fe5338334aef7cf7ecba98c103cf64a50badad012"
+    },
+    {
+      "scene": "ac5d689197bd5339",
+      "zone": "70697",
+      "arm": "background_region",
+      "seed": 789,
+      "occupied": false,
+      "raw": "Yield to the pedestrians crossing the road ahead.",
+      "progress": 13.978453570790109,
+      "stop": false,
+      "entered": false,
+      "terminalSpeed": 2.1526225909122907,
+      "safety": {
+        "NC": 1.0,
+        "DAC": 1.0,
+        "EP": 0.8852393141326728,
+        "TTC": 1.0,
+        "Comfort": 1.0,
+        "DDC": 1.0,
+        "PDMS": 0.9521830475552804
+      },
+      "sameArchivedNative": false,
+      "nativeEndpoint": [
+        13.45458984375,
+        -0.6256103515625
+      ],
+      "nativeMaxXYDeltaFromArchive": 0.40312091987969917,
+      "resultSha256": "db91a27b0acab4e0689e5ed6744c5eee2473b809708e1e70f3e2387e12d2f8de"
+    }
+  ],
+  "history": {
+    "2822ab9a25ed59db": {
+      "zone": "63494",
+      "occupied": true,
+      "trackIds": [
+        "b5702bc9506d555e"
+      ],
+      "history": [
+        {
+          "token": "e7f9947eec075524",
+          "seconds": -1.499603,
+          "occupants": 2,
+          "targets": [
+            "b5702bc9506d555e"
+          ]
+        },
+        {
+          "token": "3ad21aeafcac5943",
+          "seconds": -0.999849,
+          "occupants": 2,
+          "targets": [
+            "b5702bc9506d555e"
+          ]
+        },
+        {
+          "token": "d695385256df5425",
+          "seconds": -0.500089,
+          "occupants": 2,
+          "targets": [
+            "b5702bc9506d555e"
+          ]
+        },
+        {
+          "token": "2822ab9a25ed59db",
+          "seconds": 0.0,
+          "occupants": 1,
+          "targets": [
+            "b5702bc9506d555e"
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "slot": 0,
+          "view": "front_right_camera",
+          "target": [
+            418,
+            575,
+            608,
+            835
+          ],
+          "control": [
+            220,
+            575,
+            410,
+            835
+          ],
+          "area": 49400,
+          "fill": [
+            78,
+            79,
+            80
+          ]
+        },
+        {
+          "slot": 1,
+          "view": "front_right_camera",
+          "target": [
+            520,
+            577,
+            699,
+            828
+          ],
+          "control": [
+            333,
+            577,
+            512,
+            828
+          ],
+          "area": 44929,
+          "fill": [
+            79,
+            79,
+            80
+          ]
+        },
+        {
+          "slot": 2,
+          "view": "front_right_camera",
+          "target": [
+            628,
+            558,
+            797,
+            800
+          ],
+          "control": [
+            451,
+            558,
+            620,
+            800
+          ],
+          "area": 40898,
+          "fill": [
+            81,
+            81,
+            82
+          ]
+        },
+        {
+          "slot": 3,
+          "view": "front_right_camera",
+          "target": [
+            747,
+            546,
+            910,
+            784
+          ],
+          "control": [
+            576,
+            546,
+            739,
+            784
+          ],
+          "area": 38794,
+          "fill": [
+            80,
+            80,
+            80
+          ]
+        }
+      ]
+    },
+    "b777fb1849e45a57": {
+      "zone": "63494",
+      "occupied": false,
+      "trackIds": [
+        "b5702bc9506d555e"
+      ],
+      "history": [
+        {
+          "token": "3ad21aeafcac5943",
+          "seconds": -1.500227,
+          "occupants": 2,
+          "targets": [
+            "b5702bc9506d555e"
+          ]
+        },
+        {
+          "token": "d695385256df5425",
+          "seconds": -1.000467,
+          "occupants": 2,
+          "targets": [
+            "b5702bc9506d555e"
+          ]
+        },
+        {
+          "token": "2822ab9a25ed59db",
+          "seconds": -0.500378,
+          "occupants": 1,
+          "targets": [
+            "b5702bc9506d555e"
+          ]
+        },
+        {
+          "token": "b777fb1849e45a57",
+          "seconds": 0.0,
+          "occupants": 0,
+          "targets": [
+            "b5702bc9506d555e"
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "slot": 0,
+          "view": "front_right_camera",
+          "target": [
+            520,
+            577,
+            699,
+            828
+          ],
+          "control": [
+            333,
+            577,
+            512,
+            828
+          ],
+          "area": 44929,
+          "fill": [
+            79,
+            79,
+            80
+          ]
+        },
+        {
+          "slot": 1,
+          "view": "front_right_camera",
+          "target": [
+            628,
+            558,
+            797,
+            800
+          ],
+          "control": [
+            451,
+            558,
+            620,
+            800
+          ],
+          "area": 40898,
+          "fill": [
+            81,
+            81,
+            82
+          ]
+        },
+        {
+          "slot": 2,
+          "view": "front_right_camera",
+          "target": [
+            747,
+            546,
+            910,
+            784
+          ],
+          "control": [
+            576,
+            546,
+            739,
+            784
+          ],
+          "area": 38794,
+          "fill": [
+            80,
+            80,
+            80
+          ]
+        },
+        {
+          "slot": 3,
+          "view": "front_right_camera",
+          "target": [
+            862,
+            516,
+            1024,
+            753
+          ],
+          "control": [
+            644,
+            516,
+            806,
+            753
+          ],
+          "area": 38394,
+          "fill": [
+            80,
+            80,
+            81
+          ]
+        }
+      ]
+    },
+    "e95446d5e0ef57f2": {
+      "zone": "70697",
+      "occupied": true,
+      "trackIds": [
+        "0d0a91bf0d2a516c",
+        "581a5c860f135e91"
+      ],
+      "history": [
+        {
+          "token": "e0c890684d235a99",
+          "seconds": -1.49996,
+          "occupants": 2,
+          "targets": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ]
+        },
+        {
+          "token": "1a32fa1653ee52db",
+          "seconds": -1.000075,
+          "occupants": 2,
+          "targets": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ]
+        },
+        {
+          "token": "1ece132570d05731",
+          "seconds": -0.50019,
+          "occupants": 2,
+          "targets": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ]
+        },
+        {
+          "token": "e95446d5e0ef57f2",
+          "seconds": 0.0,
+          "occupants": 2,
+          "targets": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "slot": 0,
+          "view": "front_camera",
+          "target": [
+            1068,
+            532,
+            1124,
+            616
+          ],
+          "control": [
+            1132,
+            532,
+            1188,
+            616
+          ],
+          "area": 4704,
+          "fill": [
+            124,
+            127,
+            130
+          ]
+        },
+        {
+          "slot": 1,
+          "view": "front_camera",
+          "target": [
+            1015,
+            529,
+            1075,
+            620
+          ],
+          "control": [
+            1083,
+            529,
+            1143,
+            620
+          ],
+          "area": 5460,
+          "fill": [
+            123,
+            126,
+            129
+          ]
+        },
+        {
+          "slot": 2,
+          "view": "front_camera",
+          "target": [
+            954,
+            525,
+            1021,
+            626
+          ],
+          "control": [
+            1029,
+            525,
+            1096,
+            626
+          ],
+          "area": 6767,
+          "fill": [
+            124,
+            126,
+            129
+          ]
+        },
+        {
+          "slot": 3,
+          "view": "front_camera",
+          "target": [
+            876,
+            520,
+            950,
+            631
+          ],
+          "control": [
+            958,
+            520,
+            1032,
+            631
+          ],
+          "area": 8214,
+          "fill": [
+            125,
+            128,
+            130
+          ]
+        }
+      ]
+    },
+    "ac5d689197bd5339": {
+      "zone": "70697",
+      "occupied": false,
+      "trackIds": [
+        "0d0a91bf0d2a516c",
+        "581a5c860f135e91"
+      ],
+      "history": [
+        {
+          "token": "1a32fa1653ee52db",
+          "seconds": -1.500355,
+          "occupants": 2,
+          "targets": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ]
+        },
+        {
+          "token": "1ece132570d05731",
+          "seconds": -1.00047,
+          "occupants": 2,
+          "targets": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ]
+        },
+        {
+          "token": "e95446d5e0ef57f2",
+          "seconds": -0.50028,
+          "occupants": 2,
+          "targets": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ]
+        },
+        {
+          "token": "ac5d689197bd5339",
+          "seconds": 0.0,
+          "occupants": 0,
+          "targets": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ]
+        }
+      ],
+      "patches": [
+        {
+          "slot": 0,
+          "view": "front_camera",
+          "target": [
+            1015,
+            529,
+            1075,
+            620
+          ],
+          "control": [
+            1083,
+            529,
+            1143,
+            620
+          ],
+          "area": 5460,
+          "fill": [
+            123,
+            126,
+            129
+          ]
+        },
+        {
+          "slot": 1,
+          "view": "front_camera",
+          "target": [
+            954,
+            525,
+            1021,
+            626
+          ],
+          "control": [
+            1029,
+            525,
+            1096,
+            626
+          ],
+          "area": 6767,
+          "fill": [
+            124,
+            126,
+            129
+          ]
+        },
+        {
+          "slot": 2,
+          "view": "front_camera",
+          "target": [
+            876,
+            520,
+            950,
+            631
+          ],
+          "control": [
+            958,
+            520,
+            1032,
+            631
+          ],
+          "area": 8214,
+          "fill": [
+            125,
+            128,
+            130
+          ]
+        },
+        {
+          "slot": 3,
+          "view": "front_camera",
+          "target": [
+            788,
+            520,
+            873,
+            644
+          ],
+          "control": [
+            881,
+            520,
+            966,
+            644
+          ],
+          "area": 10540,
+          "fill": [
+            126,
+            128,
+            131
+          ]
+        }
+      ]
+    }
+  }
+}

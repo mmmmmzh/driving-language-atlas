@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>什么影响车辆的决定 · Driving Language Atlas</title>
+  <link rel="stylesheet" href="atlas.css">
+  <link rel="stylesheet" href="model-response.css">
+  <link rel="stylesheet" href="model-influence.css">
+  <script defer src="model-influence-evidence.js"></script>
+  <script defer src="model-influence-study.js"></script>
+  <script defer src="model-influence-vision.js"></script>
+  <script defer src="stop-history-data.js"></script>
+  <script defer src="stop-history-study.js"></script>
+  <script defer src="model-influence.js"></script>
+</head>
+<body>
+<header class="diag-mast"><a href="index.html">Driving Language Atlas</a><a href="driving-inputs.html">输入对照 ↗</a></header>
+<main class="diag-page influence-page">
+  <header class="diag-lead">
+    <p>Qwen-Drive-1.0-4B　/　受控因素研究</p>
+    <h1>什么改变了<br>车辆的决定？</h1>
+    <p>同一段画面，换一句话、一个导航方向或一段运动历史，观察回答和车辆轨迹各自改变了多少。</p>
+    <p><a href="visual-factors.html">进一步拆开同场道路线索、前车、行人与画面运动历史 ↗</a></p>
+  </header>
+  <nav class="diag-nav" aria-label="研究章节"><a href="#paths">输入路径</a><a href="#history-experiment">历史与选路</a><a href="#vision-swap-experiment">相机画面</a><a href="#stop-history-section">历史与停车</a><a href="#scope">如何理解结果</a></nav>
+
+  <section id="paths">
+    <h2>同一个输入，会经过不同路径</h2>
+    <div class="influence-paths" aria-label="输入通过视觉语言模型和规划专家影响动作">
+      <div class="path-inputs">
+        <div><strong>相机画面</strong><span>三路视角 × 四个时刻<br>进入视觉语言模型</span></div>
+        <div><strong>语言指令</strong><span>希望车辆执行的动作<br>进入视觉语言模型</span></div>
+        <div><strong>导航</strong><span>文本进入语言模型<br>数值输入规划专家</span></div>
+        <div><strong>运动历史</strong><span>文本位姿进入语言模型<br>数值历史进入规划专家</span></div>
+      </div>
+      <div class="path-models">
+        <div class="path-vlm"><strong>视觉语言模型</strong><span>场景表示与动作说明</span></div>
+        <div class="path-arrow" aria-hidden="true">↓</div>
+        <div class="path-planner"><strong>规划专家</strong><span>读入场景表示、导航和车辆状态</span></div>
+      </div>
+      <div class="path-outputs">
+        <div><strong>回答</strong><span>它选择了什么动作</span></div>
+        <div><strong>轨迹与车身</strong><span>它是否执行，并满足约束</span></div>
+      </div>
+    </div>
+    <p>历史位姿既会写进文字，也有一份数值输入直接交给规划专家。本次把两条路径分别改动，再一起改动，检验哪条路径能影响车辆选路。导航的三个入口同步更新。</p>
+    <p class="diag-fine"><a href="https://github.com/QwenLM/Qwen-Drive-1.0/blob/28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0/docs/model.md">规划专家的条件输入</a> · <a href="https://github.com/QwenLM/Qwen-Drive-1.0/blob/28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0/src/qwen_drive/scene.py">场景处理器</a></p>
+  </section>
+
+  <section id="history-experiment">
+    <h2>把语言、导航和历史放在同一次实验里</h2>
+    <p>在已核验直行和右转均可行的两处路口，交叉切换行动指令、导航方向和历史条件。当前车的位置、朝向和速度保持对应时刻的值；三组采样噪声在每个条件下逐一配对。</p>
+    <div id="influence-experiment"></div>
+    <p class="diag-fine">替换运动历史与固定实拍会形成刻意的输入冲突。该干预检验模型内部通路对历史的响应，适用范围是这两个场景和所施加的历史幅度。<a href="evidence/model-influence-study.json">全部条件、输入和预测</a></p>
+  </section>
+
+  <section id="vision-swap-experiment"></section>
+  <section id="stop-history-section"></section>
+
+  <section id="other-inputs">
+    <details class="influence-older"><summary>展开此前的动作说明、画面与导航对照</summary>
+    <p>下面各组都用自己的同场基线。改变动作说明，看规划专家是否跟着变；改变画面中的行人，看预测是否让得更多。数值沿用各任务的实际判据。</p>
+    <div class="influence-controls">
+      <label>干预对象<select id="probe-kind"><option value="assistant">规划前的动作说明</option><option value="vision">画面里的行人</option><option value="navigation">语言与完整导航</option></select></label>
+      <label id="probe-scene-label">场景<select id="probe-scene"></select></label>
+      <label id="probe-seed-label">配对种子<select id="probe-seed"></select></label>
+    </div>
+    <div id="influence-probe" aria-live="polite"></div>
+    </details>
+  </section>
+
+  <section id="scope">
+    <h2>每次结论对应一个具体干预</h2>
+    <p>回答变化说明模型的文字决策受到了影响。轨迹变化要看位移、速度与选路，是否完成任务还要检查时间和车身约束。各场景先保留逐种子配对结果，再按场景汇总。</p>
+    <p>更改导航、模拟一段过去运动、增加一个行人，施加的幅度和语义都不同。页面分别呈现这些实验的效应。若要估计模型在驾驶中的总体依赖，还需扩大独立场景，并让历史、相机和交通状态一起构成可行的场景。</p>
+    <p class="diag-fine"><a href="evidence/model-influence-protocol.md">研究协议与归因范围</a> · <a href="index.html#junction-instructions">回到路口选路 benchmark</a></p>
+  </section>
+  <footer><a href="driving-inputs.html">继续看停车与视觉对照 ↗</a></footer>
+</main>
+</body>
+</html>

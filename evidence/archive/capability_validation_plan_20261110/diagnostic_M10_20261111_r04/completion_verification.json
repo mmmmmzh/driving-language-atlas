@@ -1,0 +1,155 @@
+{
+  "time": 1794411916.3329828,
+  "host": "gene-i-0jldevjdec1lkzqjlnwy-0",
+  "root": "archive/capability_diagnostic_M10_20261111_r04",
+  "campaign": "M10_bounded_nonthinking_r04",
+  "new_calls_reserved": 480,
+  "committed_receipts": 480,
+  "in_doubt": 0,
+  "remaining": 0,
+  "old_result_reuse": 0,
+  "prior_protocol_unchanged": true,
+  "distinct_uuid_pairs_verified": 240,
+  "overall": {
+    "denominator": 480,
+    "correct": 478,
+    "statuses": {
+      "complete": 480
+    },
+    "max_output_tokens": 24
+  },
+  "by_split": {
+    "dev": {
+      "denominator": 320,
+      "correct": 320,
+      "statuses": {
+        "complete": 320
+      },
+      "max_output_tokens": 9
+    },
+    "confirmation": {
+      "denominator": 160,
+      "correct": 158,
+      "statuses": {
+        "complete": 160
+      },
+      "max_output_tokens": 24
+    }
+  },
+  "by_gpu": {
+    "0": {
+      "denominator": 60,
+      "correct": 60,
+      "statuses": {
+        "complete": 60
+      },
+      "max_output_tokens": 9,
+      "uuid": "GPU-be22b5e1-d667-d12a-297b-0d1335928130"
+    },
+    "1": {
+      "denominator": 60,
+      "correct": 59,
+      "statuses": {
+        "complete": 60
+      },
+      "max_output_tokens": 24,
+      "uuid": "GPU-1a829360-6dca-e4f5-1f30-54423e64031d"
+    },
+    "2": {
+      "denominator": 60,
+      "correct": 60,
+      "statuses": {
+        "complete": 60
+      },
+      "max_output_tokens": 9,
+      "uuid": "GPU-b40fad19-a6a7-e11a-4d30-831ad0e6df0a"
+    },
+    "3": {
+      "denominator": 60,
+      "correct": 60,
+      "statuses": {
+        "complete": 60
+      },
+      "max_output_tokens": 9,
+      "uuid": "GPU-177ea59e-b477-5406-07a6-f97392c6a0ad"
+    },
+    "4": {
+      "denominator": 60,
+      "correct": 60,
+      "statuses": {
+        "complete": 60
+      },
+      "max_output_tokens": 9,
+      "uuid": "GPU-e8c1bdb5-cbbd-8515-f146-2a4fc362e120"
+    },
+    "5": {
+      "denominator": 60,
+      "correct": 59,
+      "statuses": {
+        "complete": 60
+      },
+      "max_output_tokens": 24,
+      "uuid": "GPU-5c40e3aa-3238-cc2a-a9cd-f97e76cfa282"
+    },
+    "6": {
+      "denominator": 60,
+      "correct": 60,
+      "statuses": {
+        "complete": 60
+      },
+      "max_output_tokens": 9,
+      "uuid": "GPU-fd0edd46-29b4-d881-cf48-14f3c687929d"
+    },
+    "7": {
+      "denominator": 60,
+      "correct": 60,
+      "statuses": {
+        "complete": 60
+      },
+      "max_output_tokens": 9,
+      "uuid": "GPU-a2ea3ea1-2a61-2f7d-b549-ba12e45e5166"
+    }
+  },
+  "processes": {
+    "controller": {
+      "pid": 2710043,
+      "exited": true
+    },
+    "gpu0": {
+      "pid": 2710229,
+      "exited": true
+    },
+    "gpu4": {
+      "pid": 2710840,
+      "exited": true
+    },
+    "gpu1": {
+      "pid": 2713084,
+      "exited": true
+    },
+    "gpu2": {
+      "pid": 2713722,
+      "exited": true
+    },
+    "gpu3": {
+      "pid": 2714544,
+      "exited": true
+    },
+    "gpu5": {
+      "pid": 2715591,
+      "exited": true
+    },
+    "gpu6": {
+      "pid": 2716582,
+      "exited": true
+    },
+    "gpu7": {
+      "pid": 2717610,
+      "exited": true
+    }
+  },
+  "manifest_sha256": "ecfa771ff162be1f0c426b01c932166d27959462c699dedc8036a5645604cc52",
+  "results_hash_root": "73bd39e0dee5a2168b13b82863fea57ae2ff9c2fadb3f3f5b0747a86e77bdd3d",
+  "verification": "480 input/task/decoding/result hashes and strict parser recomputation; 240 distinct-UUID pairs; all workers exit 0; controller exited",
+  "scope": "M10 diagnostic only, new protocol, no old result pooling; M03/M05/M09 blocked, M11/M00 untouched"
+}

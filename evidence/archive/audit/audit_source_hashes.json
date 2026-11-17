@@ -1,0 +1,23 @@
+{
+  "archive/capability_sequential_20261112_r05/manifest.json": "291f6667197eec2841308eedfbfd1d069e49f56353eb117e1e6e7b802c882c2f",
+  "archive/capability_sequential_20261112_r05/ledger.json": "3da806e62599d3216d30d444414fee355abe15a47ec4e31aa6c061a8949dc920",
+  "archive/capability_sequential_20261112_r05/cohort.json": "6b3e30546982a6dcd53cd9a5100f715d333f557eb52eb8b05a9fdda9637096db",
+  "archive/capability_newgeneration_20261112_r08/manifest.json": "fbb29166562ca95d4539ce66c638ed4a78d5e777b781232550dccb9dca18c45b",
+  "archive/capability_newgeneration_20261112_r08/ledger.json": "4c39b5f0bf60114f65e0b5137ca2896728cdc215f88d41d661cf1d60e9ed1a3b",
+  "archive/capability_newgeneration_20261112_r08/cohort.json": "26912b5d668c594679361e1c401fb1e2738b07473a71778e0b895127b42424ac",
+  "archive/capability_completion_20261113_r09/qualification_freeze.json": "f99f127403f9bab1f9e02b44e338505bfb9a68049b3a02c6eb0215a351efae99",
+  "archive/capability_completion_20261113_r09/cohort.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "archive/capability_completion_20261113_r10/manifest.json": "298a066d15828d436143e1bcf481256c04ed25111479526605b2e6acff3688ab",
+  "archive/capability_completion_20261113_r10/qualification_freeze.json": "6320d07a6a786bfc9014f42a1009772219a59e7424c17b4f34cdf6de1367efed",
+  "archive/capability_completion_20261113_r10/ledger.json": "f1f6685029f090ce3c878683513951c55372e127bcf1460044050a3c44553517",
+  "archive/capability_completion_20261113_r10/cohort.json": "499805c2285668fd223ca4287f6b4bd1d8f5c7595b80f5abb1b8f6d93f39c8c4",
+  "archive/capability_completion_20261113_r09_objects/manifest.json": "844cfa0bc60eccec3c54000359f30b9ab3d1b61019004e06158d43b629453d98",
+  "archive/capability_completion_20261113_r09_objects/freeze.json": "f9e7e16ce63148d11f208a1165fb3d43271582ea5ddd87204ca834bacdadf37c",
+  "archive/capability_completion_20261113_r09_objects/ledger.json": "85c086e237123dd1c6e005453adbfa34abfec1166117a9865787d9b4f1e62008",
+  "archive/capability_completion_20261113_r09_objects_a2/manifest.json": "8909f2555cba908c6b573c5a1e5d211c83a77aa9ce5b78b7788db252433a1271",
+  "archive/capability_completion_20261113_r09_objects_a2/freeze.json": "f1247e593126ddb6fec4ef94a5b5014454a0c70eb29899c3c654cdacefab917d",
+  "archive/capability_completion_20261113_r09_objects_a2/ledger.json": "3d5ba27700b90e9f47ea1c9d97758589784affe4ae7dee480943fbefb0698507",
+  "archive/capability_completion_20261113_r09_objects_a3/manifest.json": "f450446b3ec6826c3b637c1ff33f338e7ae97b7698978d7591aa7a9a2d3f47cc",
+  "archive/capability_completion_20261113_r09_objects_a3/freeze.json": "28a5d385c6de3bb64c3c06fdd57d100dd55d74f8607f7894ddf311f525f08ded",
+  "archive/capability_completion_20261113_r09_objects_a3/ledger.json": "31101827734c5d13b8110fb71d29a24c7cd31fce51fb38e31a01f56831d212b5"
+}

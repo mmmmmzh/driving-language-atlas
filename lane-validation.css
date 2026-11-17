@@ -1,0 +1,33 @@
+.lv-stage { padding: clamp(14px, 3vw, 28px); background: #edf2eb; border-block: 1px solid #ccd6cc; }
+.lv-controls { display: flex; gap: 12px 24px; flex-wrap: wrap; margin-bottom: 16px; }
+.lv-controls label { display: flex; align-items: center; gap: 9px; font-size: 12px; color: #485951; }
+.lv-controls select { color: #22372c; background: #f9faf5; border: 1px solid #a1b1a4; font: inherit; padding: 6px; }
+.lv-cameras { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2px; }
+.lv-cameras div { position: relative; min-width: 0; background: #182723; }
+.lv-cameras img { width: 100%; aspect-ratio: 16/9; display: block; object-fit: contain; }
+.lv-cameras span { position: absolute; bottom: 5px; left: 5px; color: #fff; background: #182723dc; padding: 2px 5px; font-size: 11px; }
+.lv-timeline { display: grid; align-items: center; grid-template-columns: auto minmax(0,1fr) auto; gap: 14px; margin: 12px 0; color: #40574c; font-size: 12px; font-variant-numeric: tabular-nums; }
+.lv-timeline strong { min-width: 68px; }
+.lv-timeline input { accent-color: #1c695c; width: 100%; }
+.lv-layout { display: grid; grid-template-columns: minmax(0,3.7fr) minmax(120px,1fr); gap: 18px; align-items: center; border-block: 1px solid #c9d6cb; padding: 8px 0; }
+.lv-chart svg { width: 100%; display: block; }
+.lv-chart text { fill: #4b5e52; font-size: 12px; font-variant-numeric: tabular-nums; }
+.lv-chart .lv-axis-title, .lv-chart .lv-window-title { font-size: 13px; font-weight: 600; }
+.lv-readings { display: grid; gap: 14px; }
+.lv-reading { margin: 0; padding: 2px 0 2px 10px; border-left: 3px solid var(--trace); }
+.lv-reading h4 { font-size: 13px; color: var(--trace); margin: 0; }
+.lv-reading strong { display:block; font-size: clamp(20px, 2.6vw, 28px); color: #25362b; font-variant-numeric: tabular-nums; }
+.lv-reading span { color: #4c6051; font-size: 12px; }
+.lv-reading small { display: block; color: #4c6051; font-size: 12px; font-variant-numeric: tabular-nums; }
+.lv-details { font-size: 13px; color: #32493b; }
+.lv-details summary { padding: 13px 0 0; cursor: pointer; }
+.lv-record { display:grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 11px 0; border-bottom: 1px solid #cbd6cc; }
+.lv-record p { margin: 0; color: #4c6051; grid-column: 1/-1; overflow-wrap: anywhere; }
+@media (max-width: 660px) {
+  .lv-layout { grid-template-columns: 1fr; gap: 0; }
+  .lv-readings { grid-template-columns: 1fr 1fr; margin: 5px 0 10px; }
+  .lv-chart text { font-size: 16px; }
+  .lv-controls { gap: 6px 12px; }
+  .lv-controls label { gap: 4px; }
+  .lv-timeline {gap: 7px;}
+}

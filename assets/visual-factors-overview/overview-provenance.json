@@ -1,0 +1,42 @@
+{
+  "claim": "Visual interventions produce heterogeneous open-loop trajectory sensitivity; the selected road/pedestrian responses do not exceed their background controls.",
+  "archetype": "image plate + quantitative evidence",
+  "backend": "Python / Matplotlib",
+  "scope": "Recorded map and actor positions with measured PDM ego tracking; not counterfactual-world closed-loop simulation.",
+  "selection": {
+    "seed": "Seed 42 fixed for every illustrative trajectory, without choosing the largest effect.",
+    "scenes": "Boston for road/lead/history shares scene context; e954 for pedestrians uses clearly visible targets. All observations and operations remain in factors[].observations[].operators[].",
+    "operation": "Gaussian low-pass for all three regional hero panels, repeat-current for the history panel; other operations remain in the full summaries.",
+    "pooling": "No across-factor pooled ranking: scene composition, edited area and operator differ."
+  },
+  "sourceCounts": {
+    "modelTrajectories": 129,
+    "originalTrajectories": 27,
+    "targetControlGroups": 21,
+    "uniqueScenes": 5,
+    "factorObservations": 10,
+    "nSeedsPerArm": 3
+  },
+  "representativeSeed": 42,
+  "inputs": {
+    "overview-data.json": "93bef7cba5e47e30c4924a7a357bf05f874b2a410fab904d9839fae348155356",
+    "figure-scenes.json": "1c7b834e61f7e9dfd56ce1c4c87a2f7313024554c5c40dd17173a1a9bbf88aec",
+    "road-geometry.json": "5bb44bbf370635398b47edb7d7ac47fcb0abbac2426d39ab34f915f57d54d557"
+  },
+  "statistics": "Companion: all 21 paired contrasts; 3 paired noise seeds per arm; arithmetic mean +/- sample SD, no significance tests.",
+  "images": "Full-frame source previews at identical scale; coloured contours only locate frozen edit regions. Temporal images repeat current actual input. No illustrative inpainting.",
+  "trajectory": "Main: PDM rear axle 0 to 4 seconds, same metre scale across panels. Companion: native first 40 samples at 0.1 to 4 seconds. No fitted or smoothed curves.",
+  "exports": [
+    "lead.png",
+    "overview-evidence.pdf",
+    "overview-evidence.png",
+    "overview-provenance.json",
+    "overview-source-data.json",
+    "overview.pdf",
+    "overview.png",
+    "overview.svg",
+    "pedestrian.png",
+    "road.png",
+    "visual-history.png"
+  ]
+}

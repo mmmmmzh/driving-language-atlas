@@ -1,0 +1,1966 @@
+{
+  "calls": 486,
+  "groups": 162,
+  "variants": {
+    "sham_original_projection_then_float": 162,
+    "final_linear_compute_fp32_same_weight_values": 162,
+    "original_out_proj_bf16": 162
+  },
+  "paired": [
+    {
+      "key": [
+        "0d39ed75799a50a2",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.11083030700683594,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.11083030700683594
+      }
+    },
+    {
+      "key": [
+        "0664a16b20b45494",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08951854705810547,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08951854705810547
+      }
+    },
+    {
+      "key": [
+        "0b10c61fbe415c5e",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08416557312011719,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08416557312011719
+      }
+    },
+    {
+      "key": [
+        "03873e9100c457fc",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08095359802246094,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08095359802246094
+      }
+    },
+    {
+      "key": [
+        "0d39ed75799a50a2",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.1952972412109375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.1952972412109375
+      }
+    },
+    {
+      "key": [
+        "07146df0e0b552ef",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05787014961242676,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05787014961242676
+      }
+    },
+    {
+      "key": [
+        "03873e9100c457fc",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08060359954833984,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08060359954833984
+      }
+    },
+    {
+      "key": [
+        "0664a16b20b45494",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09276866912841797,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09276866912841797
+      }
+    },
+    {
+      "key": [
+        "07146df0e0b552ef",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.03545069694519043,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.03545069694519043
+      }
+    },
+    {
+      "key": [
+        "03873e9100c457fc",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05490303039550781,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05490303039550781
+      }
+    },
+    {
+      "key": [
+        "04ca2c060d89540d",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.1512012481689453,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.1512012481689453
+      }
+    },
+    {
+      "key": [
+        "0b5936a2b73b5594",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.03016066551208496,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.03016066551208496
+      }
+    },
+    {
+      "key": [
+        "0726db69357f5639",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.37194061279296875,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.37194061279296875
+      }
+    },
+    {
+      "key": [
+        "04ca2c060d89540d",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.1465129852294922,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.1465129852294922
+      }
+    },
+    {
+      "key": [
+        "0cb16375ab0b5689",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2853889465332031,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2853889465332031
+      }
+    },
+    {
+      "key": [
+        "0b10c61fbe415c5e",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09517860412597656,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09517860412597656
+      }
+    },
+    {
+      "key": [
+        "03873e9100c457fc",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.07542991638183594,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.07542991638183594
+      }
+    },
+    {
+      "key": [
+        "0b5936a2b73b5594",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06918001174926758,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06918001174926758
+      }
+    },
+    {
+      "key": [
+        "006ed79c76ab5ecb",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.12128257751464844,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.12128257751464844
+      }
+    },
+    {
+      "key": [
+        "0cb16375ab0b5689",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.4245452880859375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.4245452880859375
+      }
+    },
+    {
+      "key": [
+        "0d39ed75799a50a2",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.1268177032470703,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.1268177032470703
+      }
+    },
+    {
+      "key": [
+        "052c68d6ac395a56",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06434011459350586,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06434011459350586
+      }
+    },
+    {
+      "key": [
+        "0cb7c884c3955b13",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.07607555389404297,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.07607555389404297
+      }
+    },
+    {
+      "key": [
+        "0b5936a2b73b5594",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.038756370544433594,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.038756370544433594
+      }
+    },
+    {
+      "key": [
+        "006ed79c76ab5ecb",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.11399459838867188,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.11399459838867188
+      }
+    },
+    {
+      "key": [
+        "0cb7c884c3955b13",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.10535335540771484,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.10535335540771484
+      }
+    },
+    {
+      "key": [
+        "0d39ed75799a50a2",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.11643218994140625,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.11643218994140625
+      }
+    },
+    {
+      "key": [
+        "052c68d6ac395a56",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08292198181152344,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08292198181152344
+      }
+    },
+    {
+      "key": [
+        "07146df0e0b552ef",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0421910285949707,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0421910285949707
+      }
+    },
+    {
+      "key": [
+        "0b5936a2b73b5594",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04239767789840698,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04239767789840698
+      }
+    },
+    {
+      "key": [
+        "0cd8467081b85b0c",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04954242706298828,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04954242706298828
+      }
+    },
+    {
+      "key": [
+        "03873e9100c457fc",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0785982608795166,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0785982608795166
+      }
+    },
+    {
+      "key": [
+        "0cb00744486c5ff1",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06462955474853516,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06462955474853516
+      }
+    },
+    {
+      "key": [
+        "03873e9100c457fc",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04852485656738281,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04852485656738281
+      }
+    },
+    {
+      "key": [
+        "06cd4fb42b4e5d1a",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2311553955078125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2311553955078125
+      }
+    },
+    {
+      "key": [
+        "052c68d6ac395a56",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0974130630493164,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0974130630493164
+      }
+    },
+    {
+      "key": [
+        "006ed79c76ab5ecb",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.1237030029296875,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.1237030029296875
+      }
+    },
+    {
+      "key": [
+        "0cd8467081b85b0c",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.044777870178222656,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.044777870178222656
+      }
+    },
+    {
+      "key": [
+        "0782ed815bde5e68",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09076786041259766,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09076786041259766
+      }
+    },
+    {
+      "key": [
+        "0782ed815bde5e68",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06790399551391602,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06790399551391602
+      }
+    },
+    {
+      "key": [
+        "0cb00744486c5ff1",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0749044418334961,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0749044418334961
+      }
+    },
+    {
+      "key": [
+        "0d39ed75799a50a2",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.14625167846679688,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.14625167846679688
+      }
+    },
+    {
+      "key": [
+        "03873e9100c457fc",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05244922637939453,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05244922637939453
+      }
+    },
+    {
+      "key": [
+        "0664a16b20b45494",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.11188125610351562,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.11188125610351562
+      }
+    },
+    {
+      "key": [
+        "07146df0e0b552ef",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.03882789611816406,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.03882789611816406
+      }
+    },
+    {
+      "key": [
+        "0cb00744486c5ff1",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04981040954589844,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04981040954589844
+      }
+    },
+    {
+      "key": [
+        "0b5936a2b73b5594",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.03981590270996094,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.03981590270996094
+      }
+    },
+    {
+      "key": [
+        "0664a16b20b45494",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.07784175872802734,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.07784175872802734
+      }
+    },
+    {
+      "key": [
+        "006ed79c76ab5ecb",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.13876914978027344,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.13876914978027344
+      }
+    },
+    {
+      "key": [
+        "00a2f603930a5d34",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.036260783672332764,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.036260783672332764
+      }
+    },
+    {
+      "key": [
+        "0664a16b20b45494",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09989547729492188,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09989547729492188
+      }
+    },
+    {
+      "key": [
+        "0cb16375ab0b5689",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.31842041015625,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.31842041015625
+      }
+    },
+    {
+      "key": [
+        "006ed79c76ab5ecb",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.10854339599609375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.10854339599609375
+      }
+    },
+    {
+      "key": [
+        "00a2f603930a5d34",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06877851486206055,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06877851486206055
+      }
+    },
+    {
+      "key": [
+        "052c68d6ac395a56",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0700674057006836,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0700674057006836
+      }
+    },
+    {
+      "key": [
+        "06cd4fb42b4e5d1a",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.4009971618652344,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.4009971618652344
+      }
+    },
+    {
+      "key": [
+        "06cd4fb42b4e5d1a",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.3242225646972656,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.3242225646972656
+      }
+    },
+    {
+      "key": [
+        "0cd8467081b85b0c",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05480813980102539,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05480813980102539
+      }
+    },
+    {
+      "key": [
+        "07146df0e0b552ef",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04570484161376953,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04570484161376953
+      }
+    },
+    {
+      "key": [
+        "0cd8467081b85b0c",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06880903244018555,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06880903244018555
+      }
+    },
+    {
+      "key": [
+        "0664a16b20b45494",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.13973236083984375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.13973236083984375
+      }
+    },
+    {
+      "key": [
+        "04ca2c060d89540d",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2509136199951172,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2509136199951172
+      }
+    },
+    {
+      "key": [
+        "07146df0e0b552ef",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05320119857788086,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05320119857788086
+      }
+    },
+    {
+      "key": [
+        "0cb7c884c3955b13",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09743022918701172,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09743022918701172
+      }
+    },
+    {
+      "key": [
+        "0bb733fc337a5f65",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.26677703857421875,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.26677703857421875
+      }
+    },
+    {
+      "key": [
+        "00a2f603930a5d34",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04870176315307617,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04870176315307617
+      }
+    },
+    {
+      "key": [
+        "0cb00744486c5ff1",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08571147918701172,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08571147918701172
+      }
+    },
+    {
+      "key": [
+        "0726db69357f5639",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.3680419921875,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.3680419921875
+      }
+    },
+    {
+      "key": [
+        "0b5936a2b73b5594",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.058681488037109375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.058681488037109375
+      }
+    },
+    {
+      "key": [
+        "052c68d6ac395a56",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.07420158386230469,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.07420158386230469
+      }
+    },
+    {
+      "key": [
+        "0cb00744486c5ff1",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0715169906616211,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0715169906616211
+      }
+    },
+    {
+      "key": [
+        "0bb733fc337a5f65",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.3116111755371094,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.3116111755371094
+      }
+    },
+    {
+      "key": [
+        "00a2f603930a5d34",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04881608486175537,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04881608486175537
+      }
+    },
+    {
+      "key": [
+        "0782ed815bde5e68",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04724407196044922,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04724407196044922
+      }
+    },
+    {
+      "key": [
+        "0b10c61fbe415c5e",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08506107330322266,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08506107330322266
+      }
+    },
+    {
+      "key": [
+        "0782ed815bde5e68",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.1034688949584961,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.1034688949584961
+      }
+    },
+    {
+      "key": [
+        "0cb00744486c5ff1",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0660104751586914,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0660104751586914
+      }
+    },
+    {
+      "key": [
+        "0bb733fc337a5f65",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.4394035339355469,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.4394035339355469
+      }
+    },
+    {
+      "key": [
+        "00a2f603930a5d34",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04419252276420593,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04419252276420593
+      }
+    },
+    {
+      "key": [
+        "0726db69357f5639",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.22608184814453125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.22608184814453125
+      }
+    },
+    {
+      "key": [
+        "0cb7c884c3955b13",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09868240356445312,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09868240356445312
+      }
+    },
+    {
+      "key": [
+        "0bb733fc337a5f65",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2867088317871094,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2867088317871094
+      }
+    },
+    {
+      "key": [
+        "0cb16375ab0b5689",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2710151672363281,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2710151672363281
+      }
+    },
+    {
+      "key": [
+        "0664a16b20b45494",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08398914337158203,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08398914337158203
+      }
+    },
+    {
+      "key": [
+        "03873e9100c457fc",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05635833740234375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05635833740234375
+      }
+    },
+    {
+      "key": [
+        "0cb7c884c3955b13",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.1133871078491211,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.1133871078491211
+      }
+    },
+    {
+      "key": [
+        "06cd4fb42b4e5d1a",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.26300048828125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.26300048828125
+      }
+    },
+    {
+      "key": [
+        "0cd8467081b85b0c",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04422187805175781,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04422187805175781
+      }
+    },
+    {
+      "key": [
+        "0b5936a2b73b5594",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0527193546295166,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0527193546295166
+      }
+    },
+    {
+      "key": [
+        "006ed79c76ab5ecb",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.19638442993164062,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.19638442993164062
+      }
+    },
+    {
+      "key": [
+        "0782ed815bde5e68",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.10094928741455078,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.10094928741455078
+      }
+    },
+    {
+      "key": [
+        "00a2f603930a5d34",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06589047610759735,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06589047610759735
+      }
+    },
+    {
+      "key": [
+        "0d39ed75799a50a2",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.16657447814941406,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.16657447814941406
+      }
+    },
+    {
+      "key": [
+        "06cd4fb42b4e5d1a",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2718658447265625,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2718658447265625
+      }
+    },
+    {
+      "key": [
+        "00a2f603930a5d34",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05990356206893921,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05990356206893921
+      }
+    },
+    {
+      "key": [
+        "0cd8467081b85b0c",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.051790714263916016,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.051790714263916016
+      }
+    },
+    {
+      "key": [
+        "0726db69357f5639",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.33728790283203125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.33728790283203125
+      }
+    },
+    {
+      "key": [
+        "0bb733fc337a5f65",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.33550262451171875,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.33550262451171875
+      }
+    },
+    {
+      "key": [
+        "0cb16375ab0b5689",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.3000030517578125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.3000030517578125
+      }
+    },
+    {
+      "key": [
+        "0d39ed75799a50a2",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.07996177673339844,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.07996177673339844
+      }
+    },
+    {
+      "key": [
+        "0726db69357f5639",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.3925361633300781,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.3925361633300781
+      }
+    },
+    {
+      "key": [
+        "0cb00744486c5ff1",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05140113830566406,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05140113830566406
+      }
+    },
+    {
+      "key": [
+        "052c68d6ac395a56",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.11964988708496094,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.11964988708496094
+      }
+    },
+    {
+      "key": [
+        "0cd8467081b85b0c",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05165529251098633,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05165529251098633
+      }
+    },
+    {
+      "key": [
+        "0bb733fc337a5f65",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.25733184814453125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.25733184814453125
+      }
+    },
+    {
+      "key": [
+        "0b5936a2b73b5594",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.041202545166015625,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.041202545166015625
+      }
+    },
+    {
+      "key": [
+        "0b10c61fbe415c5e",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06809806823730469,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06809806823730469
+      }
+    },
+    {
+      "key": [
+        "0782ed815bde5e68",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06087493896484375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06087493896484375
+      }
+    },
+    {
+      "key": [
+        "0726db69357f5639",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.3882179260253906,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.3882179260253906
+      }
+    },
+    {
+      "key": [
+        "0b10c61fbe415c5e",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.10203361511230469,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.10203361511230469
+      }
+    },
+    {
+      "key": [
+        "04ca2c060d89540d",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.1630706787109375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.1630706787109375
+      }
+    },
+    {
+      "key": [
+        "07146df0e0b552ef",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05332803726196289,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05332803726196289
+      }
+    },
+    {
+      "key": [
+        "04ca2c060d89540d",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2610054016113281,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2610054016113281
+      }
+    },
+    {
+      "key": [
+        "0782ed815bde5e68",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09925079345703125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09925079345703125
+      }
+    },
+    {
+      "key": [
+        "06cd4fb42b4e5d1a",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.20607757568359375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.20607757568359375
+      }
+    },
+    {
+      "key": [
+        "052c68d6ac395a56",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.13359546661376953,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.13359546661376953
+      }
+    },
+    {
+      "key": [
+        "0d39ed75799a50a2",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.11683464050292969,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.11683464050292969
+      }
+    },
+    {
+      "key": [
+        "04ca2c060d89540d",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2225017547607422,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2225017547607422
+      }
+    },
+    {
+      "key": [
+        "052c68d6ac395a56",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08261680603027344,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08261680603027344
+      }
+    },
+    {
+      "key": [
+        "0cb7c884c3955b13",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.07298088073730469,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.07298088073730469
+      }
+    },
+    {
+      "key": [
+        "07146df0e0b552ef",
+        "V0_UP",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05668497085571289,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05668497085571289
+      }
+    },
+    {
+      "key": [
+        "006ed79c76ab5ecb",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.16080856323242188,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.16080856323242188
+      }
+    },
+    {
+      "key": [
+        "04ca2c060d89540d",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.15964126586914062,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.15964126586914062
+      }
+    },
+    {
+      "key": [
+        "00a2f603930a5d34",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04618898034095764,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04618898034095764
+      }
+    },
+    {
+      "key": [
+        "0b10c61fbe415c5e",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08359813690185547,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08359813690185547
+      }
+    },
+    {
+      "key": [
+        "0bb733fc337a5f65",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.3191184997558594,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.3191184997558594
+      }
+    },
+    {
+      "key": [
+        "0cb16375ab0b5689",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2725067138671875,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2725067138671875
+      }
+    },
+    {
+      "key": [
+        "0b5936a2b73b5594",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.062406063079833984,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.062406063079833984
+      }
+    },
+    {
+      "key": [
+        "0726db69357f5639",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2927055358886719,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2927055358886719
+      }
+    },
+    {
+      "key": [
+        "0cb00744486c5ff1",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06674003601074219,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06674003601074219
+      }
+    },
+    {
+      "key": [
+        "0782ed815bde5e68",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08502197265625,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08502197265625
+      }
+    },
+    {
+      "key": [
+        "00a2f603930a5d34",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0518956184387207,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0518956184387207
+      }
+    },
+    {
+      "key": [
+        "0b10c61fbe415c5e",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09503555297851562,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09503555297851562
+      }
+    },
+    {
+      "key": [
+        "0782ed815bde5e68",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.07567596435546875,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.07567596435546875
+      }
+    },
+    {
+      "key": [
+        "0cb00744486c5ff1",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04365730285644531,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04365730285644531
+      }
+    },
+    {
+      "key": [
+        "0cb16375ab0b5689",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.40901947021484375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.40901947021484375
+      }
+    },
+    {
+      "key": [
+        "006ed79c76ab5ecb",
+        "V0_UP",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.16744613647460938,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.16744613647460938
+      }
+    },
+    {
+      "key": [
+        "0664a16b20b45494",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0808563232421875,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0808563232421875
+      }
+    },
+    {
+      "key": [
+        "006ed79c76ab5ecb",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.11329078674316406,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.11329078674316406
+      }
+    },
+    {
+      "key": [
+        "0cd8467081b85b0c",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04634284973144531,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04634284973144531
+      }
+    },
+    {
+      "key": [
+        "0726db69357f5639",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2831764221191406,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2831764221191406
+      }
+    },
+    {
+      "key": [
+        "06cd4fb42b4e5d1a",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.28780364990234375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.28780364990234375
+      }
+    },
+    {
+      "key": [
+        "03873e9100c457fc",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.05962800979614258,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.05962800979614258
+      }
+    },
+    {
+      "key": [
+        "0b10c61fbe415c5e",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.0831146240234375,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.0831146240234375
+      }
+    },
+    {
+      "key": [
+        "0726db69357f5639",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.29766845703125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.29766845703125
+      }
+    },
+    {
+      "key": [
+        "0b10c61fbe415c5e",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09090995788574219,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09090995788574219
+      }
+    },
+    {
+      "key": [
+        "06cd4fb42b4e5d1a",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.30146026611328125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.30146026611328125
+      }
+    },
+    {
+      "key": [
+        "06cd4fb42b4e5d1a",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.32941436767578125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.32941436767578125
+      }
+    },
+    {
+      "key": [
+        "0cd8467081b85b0c",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.06346368789672852,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.06346368789672852
+      }
+    },
+    {
+      "key": [
+        "0d39ed75799a50a2",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.10058784484863281,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.10058784484863281
+      }
+    },
+    {
+      "key": [
+        "0bb733fc337a5f65",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2680015563964844,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2680015563964844
+      }
+    },
+    {
+      "key": [
+        "0cb16375ab0b5689",
+        "N",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.2083282470703125,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.2083282470703125
+      }
+    },
+    {
+      "key": [
+        "0cb7c884c3955b13",
+        "V0_DOWN",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09432506561279297,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09432506561279297
+      }
+    },
+    {
+      "key": [
+        "0bb733fc337a5f65",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.3576622009277344,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.3576622009277344
+      }
+    },
+    {
+      "key": [
+        "0cb7c884c3955b13",
+        "V0_UP",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.10565757751464844,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.10565757751464844
+      }
+    },
+    {
+      "key": [
+        "07146df0e0b552ef",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.04297161102294922,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.04297161102294922
+      }
+    },
+    {
+      "key": [
+        "04ca2c060d89540d",
+        "N",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.1694965362548828,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.1694965362548828
+      }
+    },
+    {
+      "key": [
+        "04ca2c060d89540d",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.20212936401367188,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.20212936401367188
+      }
+    },
+    {
+      "key": [
+        "0cb7c884c3955b13",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.07074356079101562,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.07074356079101562
+      }
+    },
+    {
+      "key": [
+        "0cb16375ab0b5689",
+        "N",
+        42
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.26842498779296875,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.26842498779296875
+      }
+    },
+    {
+      "key": [
+        "0664a16b20b45494",
+        "V0_DOWN",
+        456
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.09953784942626953,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.09953784942626953
+      }
+    },
+    {
+      "key": [
+        "052c68d6ac395a56",
+        "V0_DOWN",
+        123
+      ],
+      "noise_identical": true,
+      "variant_comparisons": {
+        "final_linear_compute_fp32_same_weight_values vs original_out_proj_bf16": 0.08697986602783203,
+        "final_linear_compute_fp32_same_weight_values vs sham_original_projection_then_float": 0.08697986602783203
+      }
+    }
+  ],
+  "hook_compute_dtypes": {
+    "sham_original_projection_then_float": {
+      "torch.bfloat16": 1620
+    },
+    "final_linear_compute_fp32_same_weight_values": {
+      "torch.float32": 1620
+    },
+    "original_out_proj_bf16": {
+      "torch.bfloat16": 1620
+    }
+  }
+}

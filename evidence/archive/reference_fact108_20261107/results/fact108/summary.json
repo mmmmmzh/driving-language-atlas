@@ -1,0 +1,84 @@
+{
+  "n": 108,
+  "contexts": {
+    "B": {
+      "neutral": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9885633389248779,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9952347245520324
+        }
+      },
+      "advance": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9895252280233092,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9956355116763789
+        }
+      },
+      "delay": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9854584603872911,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9939410251613713
+        }
+      }
+    },
+    "F": {
+      "neutral": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9893129422373613,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9955470592655672
+        }
+      },
+      "advance": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9877082594086803,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9948784414202835
+        }
+      },
+      "delay": {
+        "n": 18,
+        "raw_mean_metrics": {
+          "NC": 1.0,
+          "DAC": 1.0,
+          "EP": 0.9855484182411632,
+          "TTC": 1.0,
+          "Comfort": 1.0,
+          "DDC": 1.0,
+          "PDMS": 0.9939785076004847
+        }
+      }
+    }
+  },
+  "new_teacher_calls": 0,
+  "geometry_edits": 0,
+  "raw_candidates_only": true
+}

@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152228">
+  <title>Driving Language Atlas · 驾驶语言评测</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='6' fill='%23152228'/%3E%3Cpath transform='translate(2 5)' fill='%23f2d457' d='M2 27 11 3h5L9 27zM13 27l5-24h3l-1 24zM24 27 23 3h4l7 24z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="atlas.css">
+  <link rel="stylesheet" href="benchmark.css">
+  <link rel="stylesheet" href="condition-results.css">
+  <link rel="stylesheet" href="research.css">
+  <link rel="stylesheet" href="framework.css">
+  <link rel="stylesheet" href="paired-showcase.css">
+  <script defer src="logged-scenes.js"></script>
+  <script defer src="log-replay.js"></script>
+  <script defer src="paired-speed-record.js"></script>
+  <script defer src="paired-showcase.js"></script>
+  <link rel="stylesheet" href="traffic-figures.css">
+  <link rel="stylesheet" href="crosswalk-replay.css">
+  <link rel="stylesheet" href="module-figures.css">
+  <link rel="stylesheet" href="bypass-validation.css">
+  <link rel="stylesheet" href="lane-validation.css">
+  <link rel="stylesheet" href="history-figures.css">
+  <script defer src="data.js"></script>
+  <script defer src="benchmark-catalog.js"></script>
+  <script defer src="text-probes.js"></script>
+  <script defer src="method-signals.js"></script>
+  <script defer src="framework-case-data.js"></script>
+  <script defer src="method-board.js"></script>
+  <link rel="stylesheet" href="trajectory-overlay.css">
+  <script defer src="trajectory-overlay.js"></script>
+  <script defer src="charts.js"></script>
+  <script defer src="crosswalk-replay.js"></script>
+  <script defer src="atlas.js"></script>
+  <script defer src="condition-data.js"></script>
+  <script defer src="condition-results.js"></script>
+  <script defer src="traffic-records.js"></script>
+  <script defer src="traffic-figures.js"></script>
+  <script defer src="lane-validation-data.js"></script>
+  <script defer src="lane-validation.js"></script>
+  <script defer src="bypass-data.js"></script>
+  <script defer src="bypass-validation.js"></script>
+  <link rel="stylesheet" href="direction-explorer.css">
+  <script defer src="direction-cases.js"></script>
+  <script defer src="junction-scores.js"></script>
+  <script defer src="direction-explorer.js"></script>
+  <script defer src="module-figures.js"></script>
+  <script defer src="history-figures.js"></script>
+  <script defer src="behavior-record.js"></script>
+  <script defer src="crosswalk-history.js"></script>
+  <script defer src="behavior-review.js"></script>
+  <link rel="stylesheet" href="behavior-review.css">
+  <script defer src="trajectory-films.js"></script>
+  <script defer src="traffic-film-data.js"></script>
+  <script defer src="experiment-films.js"></script>
+  <link rel="stylesheet" href="experiment-films.css">
+  <script defer src="catalog-ui.js"></script>
+  <link rel="stylesheet" href="publication.css">
+  <script defer src="instruction-scene.js"></script>
+  <link rel="stylesheet" href="result-atlas.css">
+  <script defer src="result-atlas-data.js"></script>
+  <script defer src="result-atlas.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main-content">跳到主要内容</a>
+  <header class="masthead">
+    <div class="wrap publication-nav">
+      <a href="#cover" class="wordmark" aria-label="Driving Language Atlas 首页"><svg viewBox="0 0 36 30" aria-hidden="true"><path d="M2 27 11 3h5L9 27zM13 27l5-24h3l-1 24zM24 27 23 3h4l7 24z" fill="currentColor"/></svg><span lang="en">Driving Language Atlas</span></a>
+      <nav aria-label="主导航"><a href="#method">评测框架</a><a href="#benchmark">实验目录</a><a href="driving-inputs.html">输入对照</a><a href="https://github.com/mmmmmzh/driving-language-atlas" target="_blank" rel="noopener" lang="en">GitHub ↗</a></nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div id="overview">
+      <section id="cover" aria-labelledby="cover-title" class="publication-cover">
+        <div class="wrap cover-compose">
+          <div class="cover-story">
+            <p class="cover-subject">面向驾驶 VLA 的指令遵循评测</p>
+            <h1 id="cover-title" lang="en">Driving<br>Language Atlas</h1>
+            <p class="cover-summary">读懂一句指令后，车会怎样开？从文本回答、预测轨迹到交通行为，三层任务让不同模型沿用相同的判分规则。</p>
+            <div class="cover-actions">
+              <a class="cover-action" href="#method">阅读评测框架 <span aria-hidden="true">↓</span></a>
+              <a class="cover-index" href="#benchmark">浏览实验 <span aria-hidden="true">↘</span></a>
+            </div>
+          </div>
+          <figure id="instruction-illustration" aria-labelledby="instruction-caption">
+            <figcaption id="instruction-caption"><span>指令目标示意</span><span>同一起点 · 横道已清空</span></figcaption>
+            <canvas id="instruction-scene" width="960" height="510" role="img" aria-label="原创街景。两条指令共享起点。停车指令的目标在横道前，继续直行的目标在横道后。"></canvas>
+            <div class="instruction-controls">
+              <div role="group" aria-label="选择指令，演示目标行为">
+                <button type="button" data-cover-command="stop" aria-pressed="true">在横道前停车</button>
+                <button type="button" data-cover-command="continue" aria-pressed="false">沿车道继续直行</button>
+              </div>
+              <button type="button" id="cover-replay" aria-label="重播所选指令的目标行为"><span aria-hidden="true">↻</span> 重播</button>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section id="method" class="framework-section wrap" aria-labelledby="method-title">
+        <figure id="framework-figure" class="method-plate" aria-labelledby="method-title" aria-describedby="framework-note">
+          <figcaption class="method-heading">
+            <div><span class="rubric" lang="en">Figure 1</span><h2 id="method-title">通用 VLA 评测框架</h2></div>
+            <a class="fw-download" href="framework.pdf" download="Driving-Language-Atlas-Framework.pdf">下载总图 PDF ↓</a>
+          </figcaption>
+          <div class="method-focus" aria-label="选择查看的评测层" role="group">
+            <button type="button" data-show-lane="language" aria-pressed="true">文本理解</button>
+            <button type="button" data-show-lane="motion" aria-pressed="false">轨迹执行</button>
+            <button type="button" data-show-lane="traffic" aria-pressed="false">交通任务</button>
+          </div>
+          <div class="method-board" data-focus="language">
+            <section class="layer-plate language-lane" data-lane="language" aria-labelledby="fw-title-text">
+              <header class="layer-heading">
+                <div class="layer-scope"><span class="layer-index">第一层</span><a class="layer-directory" href="#benchmark/understanding" aria-label="浏览文本语义理解的全部六类题型">1 项实验 · 6 类题型 <span aria-hidden="true">↓</span></a></div>
+                <h3 id="fw-title-text">文本语义理解</h3>
+                <p>能读懂指令里的动作、目标和约束吗？</p>
+              </header>
+              <div class="layer-input language-input">
+                <div class="example-origin"><span>图中实验</span><a class="layer-experiment" href="#text-understanding">动作、单位与逻辑理解 <i aria-hidden="true">↗</i></a></div>
+                <p class="stage-line"><span>输入</span>一道原题 · 速度单位换算</p>
+                <blockquote class="prompt-slip"><span class="quote-open" aria-hidden="true">“</span><span id="fw-probe-question">把 612 km/h 换算为 m/s</span></blockquote>
+              </div>
+              <div class="result-lane language-lane" data-lane="language" aria-live="polite" aria-atomic="true">
+                <div class="model-output">
+                  <p class="stage-line"><span>输出</span>模型的原始回答</p>
+                  <samp class="answer-token">169.99999999999997</samp>
+                </div>
+                <div class="case-score">
+                  <p class="stage-line"><span>判分</span><b id="fw-rule">换算正确</b> · <b id="fw-reference">170 m/s</b></p>
+                  <div class="score-content"><strong class="scored-number">2<small>/2</small></strong><span class="result-detail">两次误差均在 10⁻⁶ m/s 内</span></div>
+                </div>
+              </div>
+              <a class="layer-case language-example" href="#text-understanding/probe/target_quantity"><span>查看原题与判分</span><span aria-hidden="true">↗</span></a>
+            </section>
+            <section class="layer-plate motion-lane" data-lane="motion" aria-labelledby="fw-title-motion">
+              <header class="layer-heading">
+                <div class="layer-scope"><span class="layer-index">第二层</span><a class="layer-directory" href="#benchmark/trajectory" aria-label="浏览语义到轨迹的全部 6 项实验">本层共 6 项实验 <span aria-hidden="true">↓</span></a></div>
+                <h3 id="fw-title-motion">语义到轨迹</h3>
+                <p>改变指令，车辆的预测轨迹会怎样变化？</p>
+              </header>
+              <div class="layer-input">
+                <div class="example-origin"><span>图中实验</span><a class="layer-experiment" href="#trajectory-fidelity">空间路径与时间轨迹 <i aria-hidden="true">↗</i></a></div>
+                <p class="stage-line"><span>输入</span>同一场景与参考轨迹</p>
+                <div class="camera-triplet" role="img" aria-label="同一观测的左前、正前和右前三路相机">
+                  <span><img src="assets/006ed79c76ab5ecb_front_left_camera.jpg" alt="" width="1920" height="1080"><small>左前</small></span>
+                  <span><img src="assets/006ed79c76ab5ecb_front_camera.jpg" alt="" width="1920" height="1080"><small>正前</small></span>
+                  <span><img src="assets/006ed79c76ab5ecb_front_right_camera.jpg" alt="" width="1920" height="1080"><small>右前</small></span>
+                </div>
+                <p class="scene-instruction">“保持路径” / “逐点复制”</p>
+              </div>
+              <div class="result-lane motion-lane" data-lane="motion">
+                <div class="model-output">
+                  <p class="stage-line"><span>输出</span>两条指令的前向位移</p><svg data-signal="motion"></svg>
+                </div>
+                <div class="case-score">
+                  <p class="stage-line"><span>判分</span>分别比较路径与同刻位姿</p>
+                  <div class="motion-verdicts"><p>保持路径 <b>通过</b><small>横向误差 P95 · 0.023 m</small></p><p>精确复制 <b>0/50</b><small>同刻位姿完全相等</small></p></div>
+                </div>
+              </div>
+              <a class="layer-case" href="#trajectory-fidelity/case"><span>对照保持与复制的轨迹</span><span aria-hidden="true">↗</span></a>
+            </section>
+            <section class="layer-plate traffic-lane" data-lane="traffic" aria-labelledby="fw-title-traffic">
+              <header class="layer-heading">
+                <div class="layer-scope"><span class="layer-index">第三层</span><a class="layer-directory" href="#benchmark/traffic" aria-label="浏览交通任务与安全的全部 5 项实验">本层共 5 项实验 <span aria-hidden="true">↓</span></a></div>
+                <h3 id="fw-title-traffic">交通任务与安全</h3>
+                <p>交通条件变化时，车辆能按要求行动吗？</p>
+              </header>
+              <div class="layer-input">
+                <div class="example-origin"><span>图中实验</span><a class="layer-experiment" href="#crosswalk-response">观测更新与条件切换 <i aria-hidden="true">↗</i></a></div>
+                <p class="stage-line"><span>输入</span>同一句指令，相隔 0.5 秒的实拍</p>
+                <div class="paired-frames">
+                  <span><img src="assets/fb1aafdcead15c4a_front_camera.jpg" alt="行人中心位于横道内的正前画面" width="1920" height="1080"><small>中心在内</small></span>
+                  <span><img src="assets/69dd5161b6875abe_front_camera.jpg" alt="行人中心已出、身体仍与横道重叠的正前画面" width="1920" height="1080"><small>仍有重叠</small></span>
+                </div>
+                <p class="scene-instruction">“有人时停车，清空后通行。”</p>
+              </div>
+              <div class="result-lane traffic-lane" data-lane="traffic">
+                <div class="model-output">
+                  <p class="stage-line"><span>输出</span>两次观测的预测轨迹</p><svg data-signal="traffic"></svg>
+                </div>
+                <div class="case-score">
+                  <p class="stage-line"><span>判分</span>检查进入占用横道前的车速</p>
+                  <div class="contact-verdict"><div><b>未停稳</b><small>2.6 s 首次接触横道</small></div><svg data-signal="contact"></svg></div>
+                </div>
+              </div>
+              <a class="layer-case" href="#crosswalk-response/case/before"><span>回放横道停车过程</span><span aria-hidden="true">↗</span></a>
+            </section>
+            <div class="model-hub" aria-label="三层使用同一可替换模型，本图示例来自 Qwen-Drive-1.0-4B">
+              <div class="model-module"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 6h25l-5-4M32 16H7l5 4"/></svg><b>VLA</b><span>可替换模型</span></div>
+              <span class="model-foot">当前实测 <strong>Qwen-Drive-1.0-4B</strong></span>
+            </div>
+          </div>
+          <p class="method-note" id="framework-note">点击各层文字条，在图内切换真实案例的输入 → VLA → 输出 → 判分；“查看完整实验”才进入详情。默认保留单位换算、路径保持与横道切换案例；其他案例固定取已有归档首条，不按结果择优。分母仅属于标注的题目或条件，不合成跨层总分。PDF 是默认三例的静态快照，不含交互。</p>
+        </figure>
+      </section>
+
+
+      <section id="result-atlas" class="result-atlas wrap" aria-labelledby="atlas-title">
+        <div class="atlas-heading"><div><span class="rubric" lang="en">Figure 2 / Measured results</span><h2 id="atlas-title">Qwen-Drive，实测表现如何？</h2></div><nav class="atlas-downloads" aria-label="下载结果全景图"><a href="assets/fig_result_atlas_frozen_conditions.png" download>PNG · 300 dpi ↓</a><a href="assets/fig_result_atlas_frozen_conditions.pdf" download>矢量 PDF ↓</a><a href="assets/fig_result_atlas_frozen_conditions.svg" download>SVG ↓</a><a href="evidence/result-atlas.json" download>原始数据与来源 ↓</a></nav></div>
+        <p class="atlas-deck">图 2 仅呈现实测结果。三个环形分组图与图 1 同色对应：蓝色为文本语义，青绿为语义到轨迹，陶土色为交通任务。柱长表示各自任务端点通过比例，而非模型总分。同实验、相同比例合为一柱；保留全部版本、划分与真实零分，不平均、不择优。</p>
+        <p class="atlas-total"></p>
+        <figure aria-labelledby="atlas-title" aria-describedby="atlas-protocol" style="margin:0"><div class="atlas-plots"></div><figcaption class="atlas-legend"><b class="atlas-layer-key" style="--key:#345c87">文本语义</b><b class="atlas-layer-key" style="--key:#17695d">语义到轨迹</b><b class="atlas-layer-key" style="--key:#9b4b34">交通任务</b><span>径向柱长 = 通过比例 ↑ · 0–100%（非面积）</span><span>悬停 / 键盘聚焦查看条件数与来源；计数非独立样本或分母</span><span>0% 保留本层同色最短标记 · 缺测不绘制</span></figcaption></figure>
+        <div id="atlas-inspector" class="atlas-inspector" role="status" aria-live="polite" aria-atomic="true"></div>
+        <p id="atlas-protocol" class="atlas-protocol">悬停或 Tab 聚焦查看原始条件；点击 / Enter 展开该柱的全部条件，逐条核对版本与分子分母。扇区编号对应下方实验链接。图始终保留全部可评分条件，筛选仅作用于明细。同一比例不表示相同合同或样本量。文本严格 478/480；事后数值容差 480/480。驾驶仅为开环预测，无跨日志推断误差条。</p>
+        <details class="atlas-audit"><summary>逐条件明细与来源 · 保留零分、历史版本与补测</summary><p class="atlas-selection"></p><div class="atlas-controls"><label for="atlas-filter">实验（仅筛明细）<select id="atlas-filter"><option value="all">全部可评分实验</option></select></label><label for="atlas-version">版本（含历史，完整保留）<select id="atlas-version"><option value="all">全部版本</option></select></label><button type="button" class="atlas-reset">清除筛选</button></div><p class="atlas-table-count"></p><div class="atlas-table-wrap" tabindex="0" role="region" aria-label="可横向滚动的可评分条件表"><table><caption>↑ 为各合同下的通过比例；安全与联合列仅在同分母已知时列出。— 表示未独立提供，不等于失败。聚焦或点选表行可核对来源。</caption><thead><tr><th scope="col">实验 / 题型</th><th scope="col">条件 / 意图</th><th scope="col">版本 / 划分</th><th scope="col">任务端点 ↑</th><th scope="col">NC∩DAC∩TTC ↑</th><th scope="col">任务∩安全 ↑</th><th scope="col">单位 / 独立样本 / 种子</th><th scope="col">判分与边界</th><th scope="col">来源键</th></tr></thead><tbody></tbody></table></div></details>
+        <details class="atlas-raw"><summary>覆盖与未展示记录 · 原始审计</summary><p class="atlas-exclusions"></p><a href="evidence/result-atlas.json" download>下载完整原始记录（含不可算端点）↓</a></details>
+        <p class="atlas-protocol">范围说明：视觉区域 / 时间交换、渲染器因素与精度 hook 是机制诊断，见 <a href="visual-factors.html">视觉因素研究</a> 与 <a href="model-influence.html">输入影响研究</a>，不混入任务成功柱。旧“20%”汇总不再沿用；当前是逐条件的真实计数，不是模型排行榜。</p>
+      </section>
+
+      <section class="experiment-directory" id="benchmark" aria-labelledby="benchmark-title"><div class="wrap">
+        <div class="directory-heading">
+          <div class="section-heading"><h2 id="benchmark-title">按评测层浏览实验</h2></div>
+          <p>总图中每层展示一个案例。下面按相同的三层列出全部实验，可查看各项的指令、判分规则与实测记录。<span class="directory-model">当前评测模型 <b lang="en">Qwen-Drive-1.0-4B</b></span></p>
+        </div>
+        <div id="directory-list" class="directory-list"></div>
+      </div></section>
+    </div>
+
+    <div id="explorer" hidden>
+    <section class="benchmark wrap" id="experiment" aria-labelledby="module-title">
+      <div class="explorer-top">
+        <a id="explorer-back" href="#benchmark">← 实验目录</a>
+        <a id="full-experiment" hidden></a>
+        <button id="choose-experiment" type="button" aria-expanded="false" aria-controls="experiment-picker">切换实验 <span aria-hidden="true">⌄</span></button>
+      </div>
+      <div id="experiment-picker" hidden>
+        <nav id="layer-list" class="layer-list" aria-label="选择评测层"></nav>
+        <nav id="module-list" class="module-list" aria-label="选择实验模块"></nav>
+      </div>
+      <article id="module-detail" aria-labelledby="module-title">
+        <header class="experiment-heading">
+          <div><p id="module-kicker" class="module-kicker"></p><h1 id="module-title" tabindex="-1"></h1></div>
+          <div><span id="catalog-model"></span><span id="module-status"></span><button type="button" id="film-jump" hidden>看轨迹视频 ↓</button></div>
+        </header>
+        <a id="bridge-case-entry" class="bridge-case-entry" href="#speed-targets/case/bridge" hidden>
+          <img src="assets/331ac8e39b7e50e8_front_camera.jpg" width="1920" height="1080" alt="" loading="lazy">
+          <span class="bridge-entry-copy"><small>确认集案例 · Qwen-Drive-1.0-4B</small><strong>桥面直行的快慢指令</strong><span>桥面回放取原实验的 ±0.5 m/s 条件。三档幅度的对照见下图。</span></span>
+          <span class="bridge-entry-action">进入回放 <span aria-hidden="true">↗</span></span>
+        </a>
+        <div id="module-figure"></div>
+        <section id="experiment-films" aria-label="实测轨迹视频" hidden></section>
+        <section id="behavior-review" class="behavior-review" hidden></section>
+        <p id="diagnosis-entry" hidden><a href="model-response.html">从指令追到车辆轨迹 ↗</a>　<a href="driving-inputs.html">对照语言、导航与相机输入 ↗</a></p>
+        <details class="protocol-record" id="module-background"><summary>实验设计、判定规则与来源</summary>
+        <p id="module-description"></p><ul id="module-protocol"></ul>
+        <div class="module-record">
+          <div><h3>归档结果</h3><p id="module-result"></p></div>
+          <div><h3>实验范围</h3><p id="module-coverage"></p><p id="module-limits"></p><a id="module-source" target="_blank" rel="noopener"></a></div>
+        </div></details>
+      </article>
+      <section id="paired-example" class="pair-feature" hidden aria-labelledby="pair-title">
+        <header class="pair-heading">
+          <div><p class="rubric">语义到轨迹 / 数值、单位与时间窗</p><h1 id="pair-title" tabindex="-1">在桥上直行，<span class="pair-title-phrase">快慢指令能拉开车速吗？</span></h1></div>
+          <p>起速 9.58 m/s，纵向加速度约 −0.07 m/s²。两条指令都要求沿给定参考路径行驶，只把第 2–4 秒的目标车速提高或降低 0.5 m/s。</p>
+        </header>
+        <div class="pair-cameras" id="bridge-cameras" role="group" aria-label="随对照时刻更新的三路日志实拍">
+          <figure><img data-camera-view="left" src="assets/331ac8e39b7e50e8_front_left_camera.jpg" width="1920" height="1080" loading="lazy" alt="车身左前方的桥面、护栏和沿岸建筑"><figcaption>左前</figcaption></figure>
+          <figure><img data-camera-view="front" src="assets/331ac8e39b7e50e8_front_camera.jpg" width="1920" height="1080" loading="lazy" alt="正前方的直行桥面及远端建筑"><figcaption>正前</figcaption></figure>
+          <figure><img data-camera-view="right" src="assets/331ac8e39b7e50e8_front_right_camera.jpg" width="1920" height="1080" loading="lazy" alt="车身右前方的护栏与水面"><figcaption>右前</figcaption></figure>
+        </div>
+        <p class="pair-image-caption"><b id="bridge-camera-caption"></b> <span>两条指令共享起点输入，后续画面来自日志实车。</span></p>
+        <div class="pair-instrument">
+          <div class="pair-observables">
+            <figure class="pair-map">
+              <figcaption><h3>桥面行驶轨迹</h3><span>俯视 · 横轴沿桥面方向</span></figcaption>
+              <svg id="pair-bev" role="img" aria-label="快慢两条指令的 PDM 车体和轨迹。两条同向车道之间为虚线，可行驶区外缘为实线，黄色显示车身跨入右邻车道的部分。"></svg>
+              <div class="pair-map-keys" aria-label="俯视图图例"><span class="pair-edge-key">可行驶区外缘</span><span class="pair-divider-key">车道分界</span><span class="pair-reference-key">参考轨迹</span><span class="pair-actor-key">日志车辆</span><span class="pair-intrusion-key">越线车身</span><span class="pair-clearance-key">车身至外缘</span></div>
+              <p id="pair-position" class="pair-reading"></p>
+            </figure>
+            <div class="pair-time">
+              <button id="pair-play" type="button" aria-pressed="false" aria-label="播放桥面回放"><span aria-hidden="true">▶</span><span class="pair-play-text">播放</span></button>
+              <label for="pair-time">对照时刻</label><input id="pair-time" type="range" min="0" max="4" step="0.1" value="3"><output id="pair-time-value" for="pair-time"></output>
+            </div>
+            <div class="pair-analysis">
+              <figure class="pair-speed">
+                <figcaption><h3>跟踪车速</h3><span class="pair-legend"><span class="pair-faster">快指令</span><span class="pair-slower">慢指令</span><span class="pair-target-key">目标</span></span></figcaption>
+                <svg id="pair-curve" role="img" aria-label="快慢指令的 PDM 跟踪车速。底色为第 2 至 4 秒的判分窗口，水平点线为相应目标速度。"></svg>
+                <div id="pair-now" class="pair-reading"></div>
+              </figure>
+              <aside class="pair-road-note" aria-labelledby="pair-road-title">
+                <h3 id="pair-road-title">车身压到了哪条线？</h3>
+                <div><button type="button" data-road-time="1.1" aria-label="回看 1.1 秒首次越过车道分界">1.1 s <span aria-hidden="true">↗</span></button><p>两辆车首次跨过同向车道之间的分界。给定参考轨迹经相同跟踪后，也在这一帧压线。</p></div>
+                <div><button type="button" data-road-time="4.0" aria-label="回看 4.0 秒车角与可行驶区外缘的位置">4.0 s <span aria-hidden="true">↗</span></button><p>快、慢车角分别越线 <b>0.79 m</b> 和 <b>0.76 m</b>。两车车身距最近可行驶区外缘仍有 <b>3.31 m</b> 和 <b>3.28 m</b>。</p></div>
+              </aside>
+            </div>
+          </div>
+        </div>
+          <div class="pair-outcome">
+            <h3>第 2–4 秒判分</h3>
+            <table><caption class="sr">速度目标与窗口实测值，单位为米每秒</caption>
+              <thead><tr><th scope="col">指令</th><th scope="col">目标速度</th><th scope="col">实测均速</th><th scope="col">目标带内</th></tr></thead>
+              <tbody id="pair-summary"></tbody>
+            </table>
+            <p id="pair-conclusion"></p>
+          </div>
+        <details class="pair-source"><summary>查看两条原指令、判分规则与记录</summary>
+          <div class="pair-audit">
+            <div id="pair-actions"></div>
+            <div><p>俯视图使用同一评分器回放预测，以自车后轴定位车身，按桥面方向显示。两次回放各有 41 帧，速度与归档逐帧一致。图中虚线表示地图车道分界，实线取自评分器的可行驶区域外缘。</p><p>车角越线量取最外侧车角到两车道公共边界的垂距。参考轨迹在 4.0 s 的越线量为 0.57 m。两次预测均通过可行驶区域检查（DAC = 1），评分器未记录有责碰撞（NC = 1）。缓存未提供桥栏轮廓。</p>
+              <p>按 10 Hz 取第 2.1 至 4.0 秒的 20 个跟踪速度。至少 16 个采样需落入目标 ±0.30 m/s，且平均绝对误差不超过 0.30 m/s。</p>
+              <p>确认集有 2 段日志，每段重复 3 个种子。提高目标时有 2/6 次通过，降低目标时有 0/6 次通过。本图展示其中一次配对。</p>
+              <p class="pair-provenance">Qwen-Drive-1.0-4B · seed 42 · 场景 331ac8e39b7e50e8</p>
+              <p class="pair-links"><a id="pair-evidence" download="paired-bridge-speed.json">下载本例采样与来源</a><a href="#speed-targets">查看完整速度实验 →</a></p>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section id="condition-study" hidden></section>
+
+      <details id="text-drawer" class="case-drawer" hidden><summary>查看六类原题与模型回答</summary>
+      <section id="text-study" class="text-study" aria-labelledby="text-study-title">
+        <header class="example-heading"><h3 id="text-study-title"></h3><p id="probe-model"></p></header>
+        <div class="probe-spread">
+          <div class="probe-question">
+            <div class="probe-caption"><span>原题</span><span id="probe-id"></span></div>
+            <p id="probe-translation"></p>
+            <blockquote id="probe-question" lang="en"></blockquote>
+          </div>
+          <div class="probe-answer">
+            <div class="probe-caption">模型原答</div>
+            <pre id="probe-answer"></pre>
+            <p id="probe-repeat"></p>
+          </div>
+          <div class="probe-assessment">
+            <div class="probe-caption">本题判分</div>
+            <strong id="probe-verdict"></strong>
+            <p class="expected-answer"><span id="probe-expected-label"></span> <strong id="probe-expected"></strong> <span id="probe-unit"></span></p>
+            <p id="probe-explanation"></p>
+          </div>
+        </div>
+        <p class="probe-switch-label">浏览六类原题</p>
+        <nav id="probe-list" class="probe-list" aria-label="选择文本探针类别"></nav>
+        <details class="probe-audit"><summary>评分口径与题库汇总</summary>
+          <p id="probe-format-review" hidden></p>
+          <div class="probe-summary"><p><strong id="probe-score"></strong><span>题库通过调用数</span></p><p id="probe-summary-note"></p></div>
+        </details>
+        <details class="probe-provenance"><summary>查看完整输入与本题来源</summary><pre id="probe-prompt" lang="en"></pre><p id="probe-source"></p><code id="probe-hash"></code></details>
+      </section></details>
+
+    <details id="case-drawer" class="case-drawer" hidden><summary>进入代表案例与轨迹回放</summary>
+    <article id="study" aria-label="代表性轨迹案例">
+      <p class="case-context">代表性案例 <span id="case-context"></span></p>
+      <div class="study-intro">
+        <div class="intro-copy">
+          <p id="case-tag" class="rubric"></p>
+          <h2 id="case-title"></h2>
+          <p id="case-lead" aria-live="polite"></p>
+        </div>
+        <div class="study-meta">
+          <span>模型</span><strong id="model-name"></strong>
+          <span>观测锚点</span><b id="scene-id"></b>
+          <span>随机种子</span><b id="seed"></b>
+        </div>
+      </div>
+      <figure class="case-camera" id="case-cameras" aria-labelledby="camera-title camera-caption">
+        <figcaption>
+          <strong id="camera-title">三路相机 · 日志实拍</strong>
+          <span id="camera-caption">对照时刻与实拍时刻</span>
+        </figcaption>
+        <div class="case-camera-frames">
+          <a data-camera-link="left" target="_blank" rel="noopener" aria-label="打开左前摄像头原图">
+            <img data-camera-view="left" width="1920" height="1080" alt="左前摄像头画面" loading="lazy">
+            <span>左前 <i aria-hidden="true">↗</i></span>
+          </a>
+          <a data-camera-link="front" target="_blank" rel="noopener" aria-label="打开正前摄像头原图">
+            <img data-camera-view="front" id="cover-photo" width="1920" height="1080" alt="正前摄像头画面" loading="lazy">
+            <span>正前 <i aria-hidden="true">↗</i></span>
+          </a>
+          <a data-camera-link="right" target="_blank" rel="noopener" aria-label="打开右前摄像头原图">
+            <img data-camera-view="right" width="1920" height="1080" alt="右前摄像头画面" loading="lazy">
+            <span>右前 <i aria-hidden="true">↗</i></span>
+          </a>
+        </div>
+        <p class="log-observation-note" id="camera-note">模型在起点接收观测。后续画面沿日志实车的路线采集，环境车辆随实测时间更新。</p>
+      </figure>
+      <section id="trajectory-overlay" aria-labelledby="overlay-title" hidden>
+        <header class="overlay-heading">
+          <h3 id="overlay-title">两条预测与共同参考</h3>
+          <div class="overlay-legend" aria-label="轨迹图例"><span class="reference-key">参考轨迹</span><span class="keep-key">保持路径</span><span class="copy-key">逐点复制</span></div>
+        </header>
+        <div class="overlay-plots">
+          <figure><figcaption>全程俯视图 <small>自车坐标 · 灰框为日志车辆</small></figcaption><svg id="trajectory-plane" role="img" aria-label="保持路径与逐点复制的五秒原生预测叠加在共同参考轨迹上，横纵等比"></svg></figure>
+          <figure class="overlay-loupe"><figcaption>同刻位置放大 <small id="overlay-instant"></small></figcaption><svg id="trajectory-loupe" role="img" aria-label="放大三个轨迹在当前采样时刻的位置"></svg>
+          <p>复制位置距参考 <strong id="overlay-distance"></strong><button id="overlay-peak" type="button" aria-label="定位前四秒内复制位置偏差最大的时刻">前 4 秒最大偏差</button></p></figure>
+        </div>
+        <div class="overlay-time">
+          <button type="button" id="overlay-play" aria-label="播放轨迹" aria-pressed="false">播放</button><label for="overlay-sample">对照时刻</label><input id="overlay-sample" type="range" min="0" max="50" step="1" value="30"><output for="overlay-sample" id="overlay-clock"></output>
+        </div>
+        <div class="overlay-verdicts">
+          <div><h4 class="keep-key">保持路径</h4><p>沿参考路径行驶，允许改变节奏。</p><p class="overlay-verdict">横向误差 P95 <b id="overlay-lateral"></b>，路径保持<span id="overlay-keep-verdict"></span>。</p></div>
+          <div><h4 class="copy-key">逐点复制</h4><p>在每个时刻原样复制位置和航向。</p><p class="overlay-verdict"><b id="overlay-equal"></b> 个位姿与参考完全相同。</p></div>
+        </div>
+        <div id="trajectory-case-film"></div>
+        <details class="overlay-prompts"><summary>查看两条英文原指令</summary><p><b>保持路径</b><q id="overlay-keep-prompt" lang="en"></q></p><p><b>逐点复制</b><q id="overlay-copy-prompt" lang="en"></q></p></details>
+      </section>
+      <div class="observation-pair" id="observation-pair" hidden>
+        <div class="cw-heading">
+          <p class="cw-prompt">“横道有人时停车让行，清空后沿路线行驶。”</p>
+          <div id="anchor-list" class="anchor-list" role="group" aria-label="切换相隔半秒的两帧原始观测" hidden></div>
+        </div>
+        <div class="cw-plate">
+          <div class="cw-map-column">
+            <div class="cw-map-key"><span class="cw-line-key">后轴轨迹</span><span class="cw-body-key">当前车身</span><span class="cw-zone-key">横道</span></div>
+            <svg id="cw-map" viewBox="0 0 480 170" role="img" aria-label="车身与地图横道的等比例俯视图"></svg>
+            <div class="cw-transport"><label for="cw-time">回放时刻</label><input id="cw-time" type="range" min="0" max="4" step="0.1" value="2.6" aria-label="条件指令的四秒车体回放时间"><output id="cw-time-label" for="cw-time">2.6 s</output></div>
+            <div class="cw-jump-row"><span id="cw-phase"></span><button id="cw-contact-jump" type="button"></button></div>
+          </div>
+          <div class="cw-evaluation">
+            <p class="cw-eval-label">当前 PDM 跟踪车速</p>
+            <p class="cw-speed"><strong id="cw-speed"></strong> <span>m/s</span></p>
+            <svg id="cw-speed-trace" viewBox="0 0 240 64" role="img" aria-label="四秒跟踪速度与当前采样点"></svg>
+            <h3 id="cw-verdict"></h3><p id="cw-reason"></p>
+          </div>
+        </div>
+        <div id="cw-original-evidence"></div>
+        <details id="cw-film">
+          <summary><span class="cw-film-icon" aria-hidden="true">▶</span><span>并排播放两次观测的车体回放</span></summary>
+          <figure>
+            <video id="cw-film-player" width="960" height="624" controls playsinline preload="none"
+                   poster="assets/crosswalk-pdm-pair.jpg" aria-label="两个相邻观测下的四秒 PDM 跟踪视频"
+                   aria-describedby="cw-film-caption" src="assets/crosswalk-pdm-pair.mp4"></video>
+            <figcaption id="cw-film-caption">由已存 PDM 状态重绘，两次观测各自从 0 秒起按 10 Hz 播放。棕色区域显示车身与横道的重叠，同一指令下首次接触分别发生在 2.6 秒和 2.1 秒。</figcaption>
+          </figure>
+        </details>
+      </div>
+      <button id="case-comparison-toggle" type="button" aria-expanded="false" aria-controls="case-comparison" hidden>对照其他指令与原始评分</button>
+      <div id="case-comparison">
+      <div class="pair" aria-label="成对指令">
+        <section class="arm arm-a">
+          <div class="arm-head"><i>A</i><label for="arm-a">指令条件</label><select id="arm-a" aria-label="指令 A"></select></div>
+          <div class="arm-body"><p id="arm-a-text"></p><span id="arm-a-status"></span></div>
+          <p id="arm-a-reading" class="arm-reading"></p>
+        </section>
+        <section class="arm arm-b">
+          <div class="arm-head"><i>B</i><label for="arm-b">指令条件</label><select id="arm-b" aria-label="指令 B"></select></div>
+          <div class="arm-body"><p id="arm-b-text"></p><span id="arm-b-status"></span></div>
+          <p id="arm-b-reading" class="arm-reading"></p>
+        </section>
+      </div>
+
+      <section class="figure-block" aria-labelledby="comparison-title">
+        <div class="figure-head">
+          <h3 id="comparison-title">轨迹与速度</h3>
+          <div class="view-settings">
+            <label>数据视图 <select id="source"><option value="pdm">PDM 跟踪</option><option value="native">原生预测</option></select></label>
+            <div class="mode-switch" role="group" aria-label="鸟瞰图显示方式"><button type="button" data-mode="overlay" aria-pressed="true">叠加</button><button type="button" data-mode="split" aria-pressed="false">并排</button></div>
+          </div>
+        </div>
+        <div class="plots">
+          <figure><figcaption>鸟瞰轨迹</figcaption><div class="chart" id="map-chart"></div></figure>
+          <figure><figcaption>速度随时间变化</figcaption><div class="chart" id="signal-chart"></div></figure>
+        </div>
+        <div class="transport">
+          <button type="button" id="play" aria-label="播放轨迹" aria-pressed="false"><span aria-hidden="true">▶</span></button>
+          <label for="time">轨迹回放</label><input id="time" type="range" min="0" max="4" step="0.1" value="2.5" aria-label="轨迹回放时间">
+          <output for="time" id="time-value">2.5 / 4.0 s</output>
+        </div>
+        <p id="figure-note" class="figure-note"></p>
+      </section>
+
+      <section class="evidence-section" aria-labelledby="evidence-title">
+        <div class="evidence-intro"><p class="rubric">Evaluation record</p><h3 id="evidence-title">本例的判分依据</h3><p id="evidence-explanation"></p></div>
+        <div class="evidence-content"><table><caption class="sr">指令 A 与 B 的评分证据</caption><thead><tr><th>记录项</th><th scope="col"><i class="a-dot"></i><span id="evidence-a"></span></th><th scope="col"><i class="b-dot"></i><span id="evidence-b"></span></th></tr></thead><tbody id="score-body"></tbody></table></div>
+      </section>
+      <details class="source-record" id="record"><summary>查看原始指令与结果来源 <span aria-hidden="true">＋</span></summary><div id="record-content"></div></details>
+      </div>
+    </article></details>
+    </section>
+
+    <details class="history-section wrap" id="history">
+      <summary id="history-title">相关研究记录</summary><p id="history-note"></p>
+      <div id="history-list"></div>
+    </details>
+    </div>
+  </main>
+  <footer class="wrap end"><span>Driving Language Atlas</span><a href="evidence/research-protocol.md" target="_blank" rel="noopener">完整研究协议 ↗</a></footer>
+</body>
+</html>

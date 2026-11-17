@@ -1,0 +1,139 @@
+.hist-figure {
+  margin: 12px 0 4px;
+  padding: 15px 18px;
+  background: #eff3ef;
+  border-left: 2px solid #91aaa1;
+  min-width: 0;
+}
+.hist-figure figcaption {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: var(--ink);
+  font-weight: 700;
+}
+.hist-figure .hist-note,
+.hist-figure .hist-unit {
+  color: var(--secondary);
+  font-size: 11px;
+  line-height: 1.65;
+}
+.hist-figure .hist-note {
+  margin: 12px 0 0;
+}
+.hist-figure .hist-unit {
+  margin: 0 0 8px;
+}
+.hist-groups,
+.hist-number-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr));
+  gap: 10px 25px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.hist-chart,
+.hist-number-notes > * {
+  min-width: 0;
+}
+.hist-bar-row,
+.hist-time-row {
+  display: grid;
+  grid-template-columns: minmax(74px, 1fr) minmax(30px, 1.2fr) 49px;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+.hist-bar-row strong,
+.hist-time-row strong {
+  font: 11px/1.5 var(--mono);
+  justify-self: end;
+  white-space: nowrap;
+}
+.hist-bar-scale,
+.hist-time-axis {
+  display: block;
+  height: 4px;
+  background: #cedbd4;
+}
+.hist-bar-scale i {
+  display: block;
+  height: 100%;
+  background: #39766f;
+}
+.hist-counts {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  color: var(--ink);
+}
+.hist-counts th,
+.hist-counts td {
+  padding: 5px 4px;
+  text-align: left;
+  border-bottom: 1px solid #d2ddd5;
+  font: normal 11px/1.5 var(--sans);
+}
+.hist-counts tbody td {
+  color: #205752;
+  font: 13px/1.5 var(--mono);
+  white-space: nowrap;
+}
+.hist-counts thead th {
+  color: var(--secondary);
+}
+.hist-number-notes b,
+.hist-number-notes strong,
+.hist-number-notes span {
+  display: block;
+}
+.hist-number-notes b {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--secondary);
+}
+.hist-number-notes strong {
+  font: 23px/1.35 var(--serif);
+  overflow-wrap: anywhere;
+  color: #24564f;
+}
+.hist-number-notes span {
+  font-size: 12px;
+  line-height: 1.75;
+}
+.hist-times {
+  max-width: 780px;
+}
+.hist-time-row {
+  grid-template-columns: 78px 1fr 45px;
+}
+.hist-time-axis {
+  height: 2px;
+  position: relative;
+}
+.hist-time-axis i {
+  display: block;
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  top: 50%;
+  border-radius: 50%;
+  background: #39766f;
+  transform: translate(-50%, -50%);
+}
+.hist-ticks {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 53px 0 86px;
+  font: 10px/1.5 var(--mono);
+  color: var(--secondary);
+}
+@media (max-width: 650px) {
+  .hist-figure { padding: 12px; }
+  .hist-number-notes { grid-template-columns: 1fr; }
+  .hist-number-notes strong { font-size: 19px; }
+  .hist-number-notes > * + * { padding-top: 6px; border-top: 1px solid #d2ddd5; }
+  .hist-bar-row { grid-template-columns: minmax(78px, 1fr) minmax(25px, .8fr) 47px; }
+}

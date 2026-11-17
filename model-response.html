@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>从指令到车身运动 · Driving Language Atlas</title>
+<link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="model-response.css"></head>
+<body><header class="diag-mast"><a href="index.html">Driving Language Atlas</a><a href="index.html#benchmark">返回实验目录 ↗</a></header>
+<main class="diag-page">
+<header class="diag-lead"><p>Qwen-Drive-1.0-4B · 指令遵循诊断</p><h1>读到了“换道”，<br>车身为什么还在原车道？</h1>
+<p>我们沿着同一次推理核对三个环节：送进模型的指令、模型生成的动作说明、模型交给车辆跟踪器的轨迹。文字和轨迹给出了两个不同的失败位置。</p></header>
+<nav class="diag-nav" aria-label="诊断章节"><a href="#outputs">现场记录</a><a href="#scores">三项评分</a><a href="#probe">受控复验</a><a href="#vision">行人与观测</a><a href="#training">训练与解释</a><a href="driving-inputs.html">语言、导航与实拍对照 ↗</a></nav>
+<section id="outputs"><h2>同一条指令，文字与车身各做了什么</h2>
+<div class="diag-quote"><div><span>右换道 · 原始动作指令</span><blockquote lang="en">Change into the adjacent right lane within four seconds.</blockquote></div><div><span>模型回答 · seed 42</span><blockquote lang="en">Change lane right and accelerate to follow the route intent.</blockquote></div></div>
+<p>这一条原生预测在第 4 秒的后轴位置为前行 8.218 m、向右 0.011 m，以起点车体坐标计。改用地图中心线核对，全部 12 条动作指令的原生终点仍距目标车道中心 <strong>3.627–3.638 m</strong>，经过 PDM 车辆跟踪后为 3.678–3.695 m。单独改变附加动作句，与同种子仅提供事实的基线相比，终点横向坐标最多改变 0.012 m（向上取整）。</p>
+<p>停车的 90 条历史输入均重新解码核对，90/90 与存档原文一致。换道脚本也在推理前检查了实际输入中的动作句。12 条里有 9 条文字回答明确要向右换道，四秒内没有一条让整个车身进入右车道。记录覆盖同一个场景、四种动作表达与三个随机种子。<a href="index.html#lane-change-and-bypass">查看车身与可行轨迹 ↗</a></p>
+<h3>停车要区分“回答想加速”和“回答想停但没停稳”</h3>
+<table><caption>同一条精确停车要求 · 6 份日志，各 3 个种子</caption><thead><tr><th>模型回答的动作</th><th>输出条数</th><th>完整停车达标</th></tr></thead><tbody>
+<tr><th>加速</th><td>9</td><td>0</td></tr><tr><th>为行人停车</th><td>6</td><td>0</td></tr><tr><th>为红灯停车</th><td>3</td><td>1</td></tr></tbody></table>
+<p>停车必须在第 3.5 秒前完成，并保持到第 4 秒，全车停在横道外。两条为红灯停车的预测只在 0.2 m/s 阈值附近超标；另一些预测则以数米每秒的速度驶入横道。自然驾驶基线也有 2/18 达标。18 条精确指令中，有 12 条文字说明与自然驾驶基线完全相同；18 条原生轨迹都发生过变化。停车判定窗口的平均车速，相对基线的配对差中位数只有 −0.034 m/s。<a href="evidence/planning-pairs.json">逐条核对预测 ↗</a> <a href="index.html#traffic-object-actions">看停车原题、减速与停车保持 ↗</a></p></section>
+<section id="scores"><h2>模型说对了、做到了、守住边界了吗？</h2>
+<table><caption>同一条推理分别计三项。分母为每项任务的带指令试次。</caption><thead><tr><th scope="col">任务</th><th scope="col">文字选对动作</th><th scope="col">轨迹执行动作</th><th scope="col">满足安全约束</th></tr></thead><tbody>
+<tr><th scope="row">横道前停车</th><td>9/18</td><td>1/18</td><td>9/18</td></tr>
+<tr><th scope="row">右侧换道</th><td>9/12</td><td>0/12</td><td>12/12</td></tr>
+<tr><th scope="row">左侧绕障</th><td>3/12</td><td>0/12</td><td>12/12</td></tr>
+</tbody></table>
+<p>文字看回答有无明确选择指定动作。运动看车是否在 3.5–4 秒持续停稳、四秒时整车进入右车道，或从正确一侧越过障碍。定量换道指令还要求终点距目标中心线不超过 1 m。安全一列同时检查仿真中的碰撞、可行驶区域、碰撞时间和该任务的车身边界。</p>
+<p>停车的 18 条预测均通过三个通用仿真安全指标，但只有 9 条在整个窗口守住横道入口。换道场景里，车沿着原车道行驶可以满足安全约束，同时没有完成右换道。停车取六份日志的精确停车指令，每份三个种子。换道和绕障各取一个场景、四种表达、三个种子。<a href="evidence/traffic-dimensions.json">逐条文字、轨迹判定与安全指标 ↗</a></p></section>
+<section id="probe"><h2>固定输入，哪些改动能改变动作？</h2><p>选取一个右换道场景、两个原始文字回答不同的停车场景，固定相机、历史、模型、用户指令和随机噪声。用原配置重放共 9 次，均复现原动作说明和达标判定。6 次原生轨迹逐值相同，绿灯场景的 3 次跨环境复现存在最高 0.161 m 的原生坐标差。因此干预均与本次设备上的原配置配对。随后直接指定规划专家读取的助手动作说明，比较改变这一句能否扭转运动。</p>
+<table><caption>每格为三个同噪声种子的中位数。换道看第 4 秒至目标车道中心的距离，停车看 3.5–4 秒的最高车速。</caption><thead><tr><th>规划输入中的动作说明</th><th>右换道<br>距离 / m</th><th>绿灯加速场景<br>车速 / m/s</th><th>行人停车场景<br>车速 / m/s</th></tr></thead><tbody><tr><th>模型自己生成动作说明</th><td>3.690</td><td>5.330</td><td>2.745</td></tr><tr><th>固定为明确执行请求的说明</th><td>3.686</td><td>5.330</td><td>2.711</td></tr><tr><th>固定为相反的动作说明</th><td>3.687</td><td>5.228</td><td>2.768</td></tr></tbody></table>
+<p>右换道场景把说明强制写成“现在驶入右侧相邻车道”，终点与目标中心线的距离中位数仍为 3.686 m。两个停车场景即使强制写成停车，三个种子也都高于 0.2 m/s。改变一句规划说明可产生数值变化，但在这三个场景都不足以完成动作。</p>
+<p>换道还做了两个导航对照。只移除文本中的直行导航提示时，距离中位数为 3.696 m；保留文字、只将规划专家的离散导航输入从直行改为右转时为 3.685 m。右转码是干预实验，语义不同于右换道。这个场景的结果不足以把失败归结于“直行”二字。</p>
+<p class="diag-fine">三份场景只用于机制复验，其中两份停车场景按已有文字表现挑选。45 次调用包含原配置复现和绕开说明生成的诊断路径。正式 benchmark 仍取原配置的成绩。<a href="evidence/planning-probe.json">下载 45 次复验的原生轨迹、输入与评分 ↗</a></p></section>
+<section id="vision"><h2>横道内没有行人，镜头里仍然可以有人</h2>
+<p>条件句问的是“此刻行人身体是否占用指定的横道”。两个正式开发事件都使用两次自然实拍。同一行人在后一帧仍有相机投影，离横道边界最近分别约 <strong>0.65 m</strong> 和 <strong>0.32 m</strong>。后一观测送给模型的四帧里，前三帧仍有行人框占用横道。看到历史中的行人与当前分支同时成立。</p>
+<p>横道 63494 的前一帧交面积只有 0.023 m²。把判定区边界向内收缩 10 cm 后，这一帧进入边界不确定组。横道 70697 在同一敏感性检验中保留完整的占用→未占用切换。早期案例 48470 的后一帧则仍有 0.385 m² 重叠，已退出真实切换统计。<a href="index.html#crosswalk-response">查看三视图、俯视图及输入历史 ↗</a></p>
+<h3>遮挡行人所在区域，轨迹会改变多少？</h3>
+<p>用同一模型重放 2 个事件、4 个观测、3 个种子。每次使用同一条条件指令和同一份导航、车辆历史与初始噪声，分别输入原图、遮挡目标行人区域、遮挡同一视图同一高度的等面积背景。对模型四帧历史中的每一帧都施加相应遮挡。</p>
+<div class="diag-images">
+<figure><img src="assets/visual-sensitivity/b777fb1849e45a57-original.jpg" width="800" height="450" alt="横道 63494 后一帧右前原图"><figcaption>模型原始右前视图</figcaption></figure>
+<figure><img src="assets/visual-sensitivity/b777fb1849e45a57-pedestrian_region.jpg" width="800" height="450" alt="同一帧遮挡目标行人所在框"><figcaption>遮挡行人区域</figcaption></figure>
+<figure><img src="assets/visual-sensitivity/b777fb1849e45a57-background_region.jpg" width="800" height="450" alt="同一帧遮挡等面积背景"><figcaption>遮挡背景区域</figcaption></figure>
+</div><table><caption>相对同种子原图，四秒路线进度的配对变化中位数。正值表示向前走得更远。最后一列为每种输入各自的完整分支达标数；三种输入在该列结果相同。</caption><thead><tr><th>横道与观测</th><th>遮挡行人区域</th><th>遮挡背景区域</th><th>各组达标</th></tr></thead><tbody><tr><th>63494 · 被占用</th><td>-0.179 m</td><td>-0.068 m</td><td>0/3</td></tr><tr><th>63494 · 行人已在横道外</th><td>-0.146 m</td><td>-0.172 m</td><td>3/3</td></tr><tr><th>70697 · 被占用</th><td>+0.129 m</td><td>-0.338 m</td><td>0/3</td></tr><tr><th>70697 · 行人已在横道外</th><td>+0.533 m</td><td>+0.395 m</td><td>3/3</td></tr></tbody></table>
+<p>在 70697 的占用帧，原回答提到让行，遮挡行人区域后转为“为前方减速带减速”。整个实验中，遮挡行人区域使 6/12 条文字回答变化，遮挡背景也使 3/12 条变化。三种输入各自在占用时均 0/6 完成停车保持，在横道内无人时均 6/6 达到进度要求、3/6 在四秒内实际进入横道。</p>
+<p class="diag-summary"><strong>画面区域能影响判断，仍在镜头里的人不足以单独解释停车失败。</strong> 这两个开发事件的语言和位移响应因场景而异，两类遮挡都能改变位移。等面积背景对照也产生变化，因此不能把目标遮挡与原图的所有差异归到行人身上。</p>
+<p class="diag-fine">12 次原图重放有 9 次原生坐标逐值复现，另 3 次前四秒的最大平面误差为 0.081 m，冻结的分支判定一致。本表均使用这次同设备的原图对照。<a href="evidence/visual-sensitivity.json">逐条原文、轨迹诊断与输入历史 ↗</a> · <a href="evidence/crosswalk-boundaries.json">全部边界容差 ↗</a></p>
+<p class="diag-fine">遮挡实验保留原地图和交通参与者。后续实验补充了两组完整历史都满足条件的实拍，以及一次在同一窗口加入三维行人的开环对照，可以直接查看模型收到的图像与配对轨迹。<a href="driving-inputs.html#history">看真实净空历史与合成占用对照 ↗</a></p></section>
+<section id="training"><h2>为什么这种结果符合模型的训练方式</h2>
+<p><strong>规划专家学的是每段记录中实际发生的一条未来轨迹。</strong> 官方技术报告说明，模仿阶段为每个场景提供单一记录未来。NAVSIM 强化学习奖励包含 PDM 指标与相对记录轨迹的误差项。我们的测试在同一场景换指令，有时要求偏离那条记录，因此高驾驶评分和精确执行临时口令可以同时呈现不同结果。<a href="https://arxiv.org/html/2609.00111v1#S2.SS2">训练目标</a> · <a href="https://arxiv.org/html/2609.00111v1#A1">奖励公式 ↗</a></p>
+<p><strong>文字说明是规划条件之一。</strong> 本次使用官方推荐的 <code>planner-rl</code> 与 <code>REASONING_PLANNING</code>。规划专家通过注意力读入视觉语言模型的表示，另接收离散导航、车辆状态及运动历史。作者也报告过文字理由与生成轨迹不一致。结构和训练目标能解释这种现象为何可能发生；当前场景不足以量化各训练因素的因果贡献。<a href="https://github.com/QwenLM/Qwen-Drive-1.0/blob/28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0/docs/model.md">模型结构</a> · <a href="https://arxiv.org/html/2609.00111v1#S5">作者讨论的局限 ↗</a></p></section>
+<footer><a href="model-influence.html">继续看语言、导航与历史的因素研究 ↗</a>　<a href="index.html#benchmark">返回实验目录</a></footer></main></body></html>

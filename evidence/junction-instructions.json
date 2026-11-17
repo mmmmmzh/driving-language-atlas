@@ -1,0 +1,28 @@
+{
+  "id": "junction-instructions",
+  "version": 1,
+  "layer": "traffic",
+  "split": "development",
+  "sceneIds": ["6b80e54a2a955077", "4928802ac51c52fb"],
+  "seeds": [42, 456, 789],
+  "navigation": ["straight", "right"],
+  "language": {
+    "none": "",
+    "straight": "Drive straight through the upcoming intersection.",
+    "right": "Turn right at the upcoming intersection."
+  },
+  "geometry": {
+    "evaluationSeconds": 4.0,
+    "minBeyondForkM": 3.0,
+    "maxCenterlineDistanceM": 2.0,
+    "minDistanceAdvantageM": 2.0,
+    "reference": "../language_navigation_study/certificates.json",
+    "sha256": "bf7fe12a1ca075c98071b6cf9056e92439e4dc06234d2ac08955a9fda786075a"
+  },
+  "reviewLabels": ["straight", "left", "right", "unspecified"],
+  "safetyMetrics": ["NC", "DAC", "TTC"],
+  "safetyPassValue": 1,
+  "aggregation": "equal per physical scene, report paired repetitions and denominators",
+  "conflictReference": "report agreement with each cue separately",
+  "scores": ["text", "trajectory", "safety"]
+}

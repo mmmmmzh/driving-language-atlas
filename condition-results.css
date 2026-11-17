@@ -1,0 +1,123 @@
+.condition-results {
+  margin: 0 0 24px;
+  border-bottom: 1px solid var(--edge);
+}
+
+.condition-results summary {
+  padding: 12px 0;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.condition-filters {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 7px 0 16px;
+}
+
+.condition-filter {
+  display: grid;
+  gap: 2px;
+  max-width: 100%;
+  color: var(--secondary);
+  font-size: 12px;
+}
+
+.condition-filter select {
+  min-width: 88px;
+  max-width: 100%;
+  padding: 4px 6px;
+  border: 1px solid var(--edge);
+  border-radius: 2px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.condition-filter select:disabled {
+  opacity: 1;
+  color: var(--secondary);
+  cursor: default;
+}
+
+.condition-filters > a {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--a);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.conditions-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.conditions-table th,
+.conditions-table td {
+  padding: 8px 5px;
+  border-bottom: 1px solid var(--edge);
+  text-align: left;
+  vertical-align: middle;
+}
+
+.conditions-table thead th {
+  border-bottom-color: #9cafa7;
+  font-weight: 600;
+}
+
+.conditions-table th:first-child {
+  width: 54%;
+  padding-left: 0;
+}
+
+.conditions-table tbody th {
+  font-weight: 500;
+}
+
+.conditions-table tbody code {
+  display: block;
+  color: var(--secondary);
+  font: 10px/1.5 var(--mono);
+  overflow-wrap: anywhere;
+}
+
+.condition-score {
+  margin-right: 9px;
+  white-space: nowrap;
+}
+
+.condition-track {
+  display: inline-block;
+  width: 55px;
+  height: 3px;
+  overflow: hidden;
+  vertical-align: middle;
+  background: #d8e3dd;
+}
+
+.condition-track i {
+  display: block;
+  height: 100%;
+  background: var(--a);
+}
+
+.condition-note {
+  margin: 10px 0;
+  color: var(--secondary);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 650px) {
+  .condition-filters { gap: 8px 10px; }
+  .condition-filters > a { margin-left: 0; }
+  .conditions-table { font-size: 12px; }
+  .conditions-table th:first-child { width: 46%; }
+  .condition-track { display: block; margin-top: 3px; width: 42px; }
+}

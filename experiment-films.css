@@ -1,0 +1,13 @@
+#experiment-films {margin:clamp(22px,3vw,40px) 0;scroll-margin-top:24px;border-top:1px solid #bfcac4;padding-top:clamp(14px,2vw,24px)}
+:is(#experiment-films,#trajectory-case-film) figure {margin:0;max-width:1050px}
+:is(#experiment-films,#trajectory-case-film) h3 {margin:0 0 .8rem;font-size:clamp(1.15rem,2vw,1.55rem);line-height:1.4;color:#192e2c}
+:is(#experiment-films,#trajectory-case-film) video {display:block;width:100%;height:auto;background:#1b292b;border-radius:5px}
+:is(#experiment-films,#trajectory-case-film) figcaption {display:flex;align-items:baseline;justify-content:space-between;gap:1.5rem;padding:.65rem 0;font-size:.86rem;color:#455b55}
+:is(#experiment-films,#trajectory-case-film) figcaption p {margin:0;line-height:1.65;max-width:75ch}
+.film-links {display:flex;flex-wrap:wrap;gap:.6rem 1rem;flex-shrink:0}
+.film-links a,#diagnosis-entry a {color:#205c51;text-underline-offset:.22em}
+#film-jump {background:none;border:0;border-bottom:1px solid #91aba4;padding:.2rem .05rem;color:#165a4d;cursor:pointer;font:inherit;white-space:nowrap}
+#diagnosis-entry {padding:.68rem 0 1rem;margin:0;font-size:.93rem}
+@media(max-width:700px){:is(#experiment-films,#trajectory-case-film) figcaption{display:block}.film-links{margin-top:.5rem}}
+
+#trajectory-case-film summary{padding:.7rem 0;cursor:pointer;color:#24584e;font-weight:600}

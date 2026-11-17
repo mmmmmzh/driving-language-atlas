@@ -1,0 +1,40 @@
+{
+  "time": 1794564273.4748204,
+  "qualification": {
+    "scanned": 2207,
+    "queued": 2207,
+    "cohort": 0,
+    "splits": {
+      "development": 0,
+      "confirmation": 0
+    },
+    "external_scores": 204,
+    "full_benchmark_complete": false,
+    "quota_met": false
+  },
+  "rejections": {
+    "AssertionError('no unique current lane')": 212,
+    "AssertionError('insufficient lane extent')": 285,
+    "AssertionError('current interaction')": 53,
+    "witness_checked": 17,
+    "ValueError('Insufficient observed frames for 1.5 seconds of history; zero padding is forbidden')": 4,
+    "AssertionError('not steady')": 17,
+    "ValueError('Frames do not match the Qwen-Drive 2-Hz camera contract')": 7,
+    "ValueError('Observed camera frame missing or outside sensor root')": 1611,
+    "AssertionError()": 1
+  },
+  "witness_axes": {
+    "total": 204,
+    "lane_body03": 82,
+    "current_actor03": 108,
+    "dynamic": 204,
+    "task": 167,
+    "joint_pass": 0
+  },
+  "model_started": 0,
+  "committed": 0,
+  "scored": 0,
+  "protocol_sha256": "47f636b2c98c75b1ec6b7216cc18198a5a4f8c14335bec2992b4598c2715f7ed",
+  "frozen_sources_unchanged": true,
+  "full_benchmark_complete": false
+}

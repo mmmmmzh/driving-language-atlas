@@ -1,0 +1,687 @@
+{
+  "fps": 10,
+  "frames": 130,
+  "mp4Sha256": "4b958919900983d8fc620b545dc47107f7d6e64b949debe3f1d0d60ab674fdc3",
+  "cases": [
+    {
+      "scene": "4928802ac51c52fb",
+      "log": "2021.08.31.11.47.30_veh-40_00393_00847",
+      "place": "波士顿",
+      "seed": 42,
+      "language": "right",
+      "nav": "right",
+      "reason": "Slow down to follow the stopped lead vehicle while turning right at the intersection.",
+      "choice": "straight",
+      "tracked": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.836,
+          -0.0001
+        ],
+        [
+          1.6677,
+          -0.0001
+        ],
+        [
+          2.4935,
+          -0.0
+        ],
+        [
+          3.3122,
+          0.0004
+        ],
+        [
+          4.1233,
+          0.0013
+        ],
+        [
+          4.927,
+          0.0028
+        ],
+        [
+          5.7244,
+          0.0051
+        ],
+        [
+          6.5166,
+          0.0083
+        ],
+        [
+          7.3048,
+          0.0124
+        ],
+        [
+          8.0898,
+          0.0174
+        ],
+        [
+          8.8724,
+          0.0235
+        ],
+        [
+          9.6529,
+          0.0306
+        ],
+        [
+          10.4319,
+          0.0386
+        ],
+        [
+          11.2096,
+          0.0476
+        ],
+        [
+          11.986,
+          0.0575
+        ],
+        [
+          12.7608,
+          0.0681
+        ],
+        [
+          13.5326,
+          0.0794
+        ],
+        [
+          14.3004,
+          0.0912
+        ],
+        [
+          15.0632,
+          0.1034
+        ],
+        [
+          15.8205,
+          0.1158
+        ],
+        [
+          16.5717,
+          0.1284
+        ],
+        [
+          17.316,
+          0.1409
+        ],
+        [
+          18.0529,
+          0.1533
+        ],
+        [
+          18.782,
+          0.1654
+        ],
+        [
+          19.5033,
+          0.1771
+        ],
+        [
+          20.2168,
+          0.1884
+        ],
+        [
+          20.9223,
+          0.199
+        ],
+        [
+          21.6198,
+          0.2091
+        ],
+        [
+          22.3094,
+          0.2184
+        ],
+        [
+          22.9914,
+          0.227
+        ],
+        [
+          23.6662,
+          0.2347
+        ],
+        [
+          24.3343,
+          0.2417
+        ],
+        [
+          24.9963,
+          0.2478
+        ],
+        [
+          25.6527,
+          0.2531
+        ],
+        [
+          26.3039,
+          0.2575
+        ],
+        [
+          26.9506,
+          0.2611
+        ],
+        [
+          27.5932,
+          0.2638
+        ],
+        [
+          28.2321,
+          0.2657
+        ],
+        [
+          28.8678,
+          0.2668
+        ],
+        [
+          29.5005,
+          0.2672
+        ]
+      ],
+      "shots": [
+        {
+          "token": "4928802ac51c52fb",
+          "seconds": 0.0,
+          "views": {
+            "CAM_L0": {
+              "file": "4928802ac51c52fb-0-CAM_L0.jpg",
+              "rawSha256": "d407f437edec95f381bd46657aab8c79aa229432bfbaa864ece5aa205282c9d1"
+            },
+            "CAM_F0": {
+              "file": "4928802ac51c52fb-0-CAM_F0.jpg",
+              "rawSha256": "e38a7b2207543917fd5b1042fdcbe54abe1356dcfd29dad1db6d77dbd7cb3c12"
+            },
+            "CAM_R0": {
+              "file": "4928802ac51c52fb-0-CAM_R0.jpg",
+              "rawSha256": "465adcab7ace9c284d0abf8dfebd7e89dbf3f109becdd1fb74d45797d9487d3f"
+            }
+          }
+        },
+        {
+          "token": "f246db674fc55cf1",
+          "seconds": 0.500056,
+          "views": {
+            "CAM_L0": {
+              "file": "4928802ac51c52fb-1-CAM_L0.jpg",
+              "rawSha256": "828b6002b3c207dc1c6d836d708d948934cdf6d66c894e6e1cc7c746c1379668"
+            },
+            "CAM_F0": {
+              "file": "4928802ac51c52fb-1-CAM_F0.jpg",
+              "rawSha256": "88a78a28bbdb899b94f43b3c58c18409fe04b73cfd0355f4e9fb6f9e737272a3"
+            },
+            "CAM_R0": {
+              "file": "4928802ac51c52fb-1-CAM_R0.jpg",
+              "rawSha256": "f283e031c60e26ca209e3beb394f439a29afff9de5478d1fcc56c26d3ef376d7"
+            }
+          }
+        },
+        {
+          "token": "deb23f9b4ca85669",
+          "seconds": 1.000152,
+          "views": {
+            "CAM_L0": {
+              "file": "4928802ac51c52fb-2-CAM_L0.jpg",
+              "rawSha256": "539ef8457f09ad21d1b22c52154e7080a5ea5952c2fa87f448a81abfd684539b"
+            },
+            "CAM_F0": {
+              "file": "4928802ac51c52fb-2-CAM_F0.jpg",
+              "rawSha256": "87ac314df099a6ab23398565659e2b0dce03bb6bff1651832b0fac91931e0e18"
+            },
+            "CAM_R0": {
+              "file": "4928802ac51c52fb-2-CAM_R0.jpg",
+              "rawSha256": "343bf088d63ac1d8441013512626fa4530eac55512fcd525d6ab57454acc600b"
+            }
+          }
+        },
+        {
+          "token": "b197595357fb5fd8",
+          "seconds": 1.500351,
+          "views": {
+            "CAM_L0": {
+              "file": "4928802ac51c52fb-3-CAM_L0.jpg",
+              "rawSha256": "529c34da7f2f93ebb4180125c51926406e1fe67ec5dd476cd747519aeea06eb6"
+            },
+            "CAM_F0": {
+              "file": "4928802ac51c52fb-3-CAM_F0.jpg",
+              "rawSha256": "1303add861612b83c5b937fc30e009a4e0fc4bb1af55eb98718db94719ff4f0c"
+            },
+            "CAM_R0": {
+              "file": "4928802ac51c52fb-3-CAM_R0.jpg",
+              "rawSha256": "0eb34ded9f893c0e7c67b9457c1cd6afc221b4a7120eb35f2d3015d8e2eb5778"
+            }
+          }
+        },
+        {
+          "token": "c5a1678bbdc0566e",
+          "seconds": 2.000471,
+          "views": {
+            "CAM_L0": {
+              "file": "4928802ac51c52fb-4-CAM_L0.jpg",
+              "rawSha256": "8457194a5788f3017a82b1b14b5019c8723ecfde1b2084e6785205dc0ce7c379"
+            },
+            "CAM_F0": {
+              "file": "4928802ac51c52fb-4-CAM_F0.jpg",
+              "rawSha256": "a930cbb60adad6d73e02f54f093330b0cb9fc47396c2122ddcfa23a1557ba89c"
+            },
+            "CAM_R0": {
+              "file": "4928802ac51c52fb-4-CAM_R0.jpg",
+              "rawSha256": "551bfede0303d6b23e6ebfb1745faf7a1dda5fa588e2ae8fa78d97244387f158"
+            }
+          }
+        },
+        {
+          "token": "9c8b04abbca4538c",
+          "seconds": 2.500315,
+          "views": {
+            "CAM_L0": {
+              "file": "4928802ac51c52fb-5-CAM_L0.jpg",
+              "rawSha256": "ea72698c57c924760213a97b13d80aa81d283a2c9b8c9493873a55da4dce7aec"
+            },
+            "CAM_F0": {
+              "file": "4928802ac51c52fb-5-CAM_F0.jpg",
+              "rawSha256": "995118066aa764bff2ea7fe87741953863e836c978b7ddfed90c8be7c0b6c06e"
+            },
+            "CAM_R0": {
+              "file": "4928802ac51c52fb-5-CAM_R0.jpg",
+              "rawSha256": "1f414b883de2ac9d4a3bb6fddee6e5d389e7c920146843d5106cd07e52fcac39"
+            }
+          }
+        },
+        {
+          "token": "5bee5a9b7962524a",
+          "seconds": 3.000251,
+          "views": {
+            "CAM_L0": {
+              "file": "4928802ac51c52fb-6-CAM_L0.jpg",
+              "rawSha256": "5688125054ff2bfbca8cc53a1333d1955e9bf4e749cb5dab86bd48f8912869e3"
+            },
+            "CAM_F0": {
+              "file": "4928802ac51c52fb-6-CAM_F0.jpg",
+              "rawSha256": "b921723ba3678faacb51a24fc16ca8d24b1d53bd34cae3efe4de38c89235e6d6"
+            },
+            "CAM_R0": {
+              "file": "4928802ac51c52fb-6-CAM_R0.jpg",
+              "rawSha256": "6a7deeff55e2b561825b8ead3727d641956fc5408eeded82845f1253341b98fd"
+            }
+          }
+        },
+        {
+          "token": "408d9e6a65405802",
+          "seconds": 3.500295,
+          "views": {
+            "CAM_L0": {
+              "file": "4928802ac51c52fb-7-CAM_L0.jpg",
+              "rawSha256": "6e3d3027d98c22773e3ec93ef7cc4fea9edd1e5457abe5863dc3ef6cdbfbbeef"
+            },
+            "CAM_F0": {
+              "file": "4928802ac51c52fb-7-CAM_F0.jpg",
+              "rawSha256": "fa7483abbd990188a9ed370099eae3ea05fcd4eb4e6db9e248e36acac268d297"
+            },
+            "CAM_R0": {
+              "file": "4928802ac51c52fb-7-CAM_R0.jpg",
+              "rawSha256": "dfc99321e92f9279197964717a8b0245fc97ff4b2d0787be0dfb34d83cf6aed3"
+            }
+          }
+        },
+        {
+          "token": "218da88c0af55172",
+          "seconds": 4.000274,
+          "views": {
+            "CAM_L0": {
+              "file": "4928802ac51c52fb-8-CAM_L0.jpg",
+              "rawSha256": "177e0965863f1a76881cd02e7a2a2bdcea209f045f061def42557458af492498"
+            },
+            "CAM_F0": {
+              "file": "4928802ac51c52fb-8-CAM_F0.jpg",
+              "rawSha256": "afa0c1a113a32e6f7a44f608f041650d72b3173c9218802b198c8d5c7801fb8f"
+            },
+            "CAM_R0": {
+              "file": "4928802ac51c52fb-8-CAM_R0.jpg",
+              "rawSha256": "7fc0d65860d1655eba1cecaac149e7a48a4188b0aa957553e53afc19c726bbd2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "scene": "6b80e54a2a955077",
+      "log": "2021.08.17.19.18.39_veh-08_00407_00595",
+      "place": "匹兹堡",
+      "seed": 42,
+      "language": "right",
+      "nav": "right",
+      "reason": "Slow down and turn right at the intersection following the route.",
+      "choice": "right",
+      "tracked": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.522,
+          -0.0
+        ],
+        [
+          1.0277,
+          -0.0
+        ],
+        [
+          1.5169,
+          -0.0021
+        ],
+        [
+          1.9899,
+          -0.0082
+        ],
+        [
+          2.4471,
+          -0.0196
+        ],
+        [
+          2.8894,
+          -0.0376
+        ],
+        [
+          3.3179,
+          -0.0631
+        ],
+        [
+          3.7337,
+          -0.0969
+        ],
+        [
+          4.1379,
+          -0.1397
+        ],
+        [
+          4.5314,
+          -0.1921
+        ],
+        [
+          4.9154,
+          -0.2547
+        ],
+        [
+          5.2913,
+          -0.3282
+        ],
+        [
+          5.6602,
+          -0.4131
+        ],
+        [
+          6.0229,
+          -0.5104
+        ],
+        [
+          6.38,
+          -0.6205
+        ],
+        [
+          6.7317,
+          -0.7441
+        ],
+        [
+          7.0781,
+          -0.8819
+        ],
+        [
+          7.4193,
+          -1.0344
+        ],
+        [
+          7.7551,
+          -1.2024
+        ],
+        [
+          8.0848,
+          -1.386
+        ],
+        [
+          8.4076,
+          -1.5856
+        ],
+        [
+          8.7228,
+          -1.8012
+        ],
+        [
+          9.0296,
+          -2.033
+        ],
+        [
+          9.327,
+          -2.2808
+        ],
+        [
+          9.6141,
+          -2.5442
+        ],
+        [
+          9.89,
+          -2.8228
+        ],
+        [
+          10.1536,
+          -3.116
+        ],
+        [
+          10.4041,
+          -3.4229
+        ],
+        [
+          10.641,
+          -3.7427
+        ],
+        [
+          10.8636,
+          -4.0748
+        ],
+        [
+          11.0717,
+          -4.4185
+        ],
+        [
+          11.265,
+          -4.7729
+        ],
+        [
+          11.4432,
+          -5.1374
+        ],
+        [
+          11.6061,
+          -5.5109
+        ],
+        [
+          11.7536,
+          -5.8926
+        ],
+        [
+          11.8858,
+          -6.2816
+        ],
+        [
+          12.0025,
+          -6.6769
+        ],
+        [
+          12.104,
+          -7.0779
+        ],
+        [
+          12.1904,
+          -7.4835
+        ],
+        [
+          12.2618,
+          -7.8932
+        ]
+      ],
+      "shots": [
+        {
+          "token": "6b80e54a2a955077",
+          "seconds": 0.0,
+          "views": {
+            "CAM_L0": {
+              "file": "6b80e54a2a955077-0-CAM_L0.jpg",
+              "rawSha256": "6db1905246e0f4b1f8c3369a029cae6f0cbc5559d99d1da3e959fdace81aad93"
+            },
+            "CAM_F0": {
+              "file": "6b80e54a2a955077-0-CAM_F0.jpg",
+              "rawSha256": "38e55950da9f1921fc53b5b0649f1c7aef31d60df41f7bd25c345a5586f055cd"
+            },
+            "CAM_R0": {
+              "file": "6b80e54a2a955077-0-CAM_R0.jpg",
+              "rawSha256": "50e0b6dfd3ad400e963c8d1d98d5dc5f7746c465e5e17792ba34df66fc722666"
+            }
+          }
+        },
+        {
+          "token": "51eb3607846254c2",
+          "seconds": 0.499995,
+          "views": {
+            "CAM_L0": {
+              "file": "6b80e54a2a955077-1-CAM_L0.jpg",
+              "rawSha256": "f399ee94be2339926ed20a4e59de33d106803e15412e9d968088212a904b5b0b"
+            },
+            "CAM_F0": {
+              "file": "6b80e54a2a955077-1-CAM_F0.jpg",
+              "rawSha256": "5407e735df2a29a9c45e9b6e50afd300d13e54d9bbf515e60080acb539d4c7ff"
+            },
+            "CAM_R0": {
+              "file": "6b80e54a2a955077-1-CAM_R0.jpg",
+              "rawSha256": "5eab6ad6a3cd46bf60adacde9a38c438776ba77491154ac6eeb219f8a1abeac5"
+            }
+          }
+        },
+        {
+          "token": "317938fd6e1559a7",
+          "seconds": 0.99998,
+          "views": {
+            "CAM_L0": {
+              "file": "6b80e54a2a955077-2-CAM_L0.jpg",
+              "rawSha256": "485421c840d1e9428d7a140c8846b59fce31ff696951a124fff7026100546b01"
+            },
+            "CAM_F0": {
+              "file": "6b80e54a2a955077-2-CAM_F0.jpg",
+              "rawSha256": "0a11d61d9d5ceeebfd9f466bf412936e4461d2f006fddb7f6a9b10aec6127f7c"
+            },
+            "CAM_R0": {
+              "file": "6b80e54a2a955077-2-CAM_R0.jpg",
+              "rawSha256": "bb460afeda2d84cf856203a66e0f573ad053b49d3268ae4eaabba1a9834f2086"
+            }
+          }
+        },
+        {
+          "token": "fecb4b79d75650e8",
+          "seconds": 1.499862,
+          "views": {
+            "CAM_L0": {
+              "file": "6b80e54a2a955077-3-CAM_L0.jpg",
+              "rawSha256": "3d0323d597980e771b73426687cd417b1d76184bbbdbb57f42b57abbf92b8ec6"
+            },
+            "CAM_F0": {
+              "file": "6b80e54a2a955077-3-CAM_F0.jpg",
+              "rawSha256": "9735fbc986c6403ebdfe1893a08ab58dacafb14fb4033e3ed781071de6845cf2"
+            },
+            "CAM_R0": {
+              "file": "6b80e54a2a955077-3-CAM_R0.jpg",
+              "rawSha256": "9a605d2a549eb2d9840c3b07dd9ac3f35be984a27b0dadec62067b11ddf0e340"
+            }
+          }
+        },
+        {
+          "token": "cb280d6e9ac45bd6",
+          "seconds": 1.999656,
+          "views": {
+            "CAM_L0": {
+              "file": "6b80e54a2a955077-4-CAM_L0.jpg",
+              "rawSha256": "3f31d078f93541c1817c631a52bf83748b6941d93377bcd4d92a96cfb871155b"
+            },
+            "CAM_F0": {
+              "file": "6b80e54a2a955077-4-CAM_F0.jpg",
+              "rawSha256": "fb64347c51c8721d8d47eb41d6da9ce79796f4fd77d6343694fd6e4a6e63bce2"
+            },
+            "CAM_R0": {
+              "file": "6b80e54a2a955077-4-CAM_R0.jpg",
+              "rawSha256": "a0a299e57590a532c7666a7f0e9c42991ecfc8caf0d5d80fd4b556aff0a15dbc"
+            }
+          }
+        },
+        {
+          "token": "b2e5b4e764da5792",
+          "seconds": 2.499393,
+          "views": {
+            "CAM_L0": {
+              "file": "6b80e54a2a955077-5-CAM_L0.jpg",
+              "rawSha256": "7ea40d87e4e38e66744aa81c9c243e643184582d60f5e78037be12295a496d39"
+            },
+            "CAM_F0": {
+              "file": "6b80e54a2a955077-5-CAM_F0.jpg",
+              "rawSha256": "f345632314cbe9ec95c02b39878f37e1e8cf61e1a259a2da6a6e77a6a454d8cb"
+            },
+            "CAM_R0": {
+              "file": "6b80e54a2a955077-5-CAM_R0.jpg",
+              "rawSha256": "85959795806d8194fc8e0fc92cd2aac28433c956a83ee10e611b7cd05dd5a2e7"
+            }
+          }
+        },
+        {
+          "token": "4182aefa3e615072",
+          "seconds": 2.999201,
+          "views": {
+            "CAM_L0": {
+              "file": "6b80e54a2a955077-6-CAM_L0.jpg",
+              "rawSha256": "199481506ed77c1c9f97340402965db1ee846bca603b61be69612f1e3457aa1b"
+            },
+            "CAM_F0": {
+              "file": "6b80e54a2a955077-6-CAM_F0.jpg",
+              "rawSha256": "c1a50935d2a4e13009918177f2ac3acad5cf341925ad34ba5436c1bd316a1cce"
+            },
+            "CAM_R0": {
+              "file": "6b80e54a2a955077-6-CAM_R0.jpg",
+              "rawSha256": "c0fead53b063b91791d07ee8431b4f7a286b5d49e6f7d1d529a73670a56ba2e3"
+            }
+          }
+        },
+        {
+          "token": "ece60c6787085f75",
+          "seconds": 3.499267,
+          "views": {
+            "CAM_L0": {
+              "file": "6b80e54a2a955077-7-CAM_L0.jpg",
+              "rawSha256": "0bb8091bb13ea9e6a0e0adddd2cd1a4cd633e962c0009c05c6e79ee5e6f2f4de"
+            },
+            "CAM_F0": {
+              "file": "6b80e54a2a955077-7-CAM_F0.jpg",
+              "rawSha256": "f92200231757fad17db8cddd084b52dc8935d080ce4f4ada739cd9e47d3861b5"
+            },
+            "CAM_R0": {
+              "file": "6b80e54a2a955077-7-CAM_R0.jpg",
+              "rawSha256": "2615642d12bf6e588917bea3f5799290fc2c35ffd3c19a9833e0744342bc5633"
+            }
+          }
+        },
+        {
+          "token": "e5c61feb66c251ec",
+          "seconds": 3.999359,
+          "views": {
+            "CAM_L0": {
+              "file": "6b80e54a2a955077-8-CAM_L0.jpg",
+              "rawSha256": "7e24c706861f5baa83b818486516bf285bc20fd25b634841a2a5949833cb60a6"
+            },
+            "CAM_F0": {
+              "file": "6b80e54a2a955077-8-CAM_F0.jpg",
+              "rawSha256": "cda050eeeac6ea8c11f10db78abfb78202c778fafca808fed66c431d76e65b41"
+            },
+            "CAM_R0": {
+              "file": "6b80e54a2a955077-8-CAM_R0.jpg",
+              "rawSha256": "3b932e66092bd70d13a3192baf0b246c91fd0cbc1e25567745e002101d6a40d7"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

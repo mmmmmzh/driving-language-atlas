@@ -1,0 +1,1664 @@
+{
+  "seeds": [
+    3407,
+    3408,
+    3409
+  ],
+  "occupancyInteriorM": 0.1,
+  "clearanceM": 0.25,
+  "modelCommit": "28091c1532e869bc7aee91fc0aef6b3e6fd0b2e0",
+  "rows": [
+    {
+      "scene": "d695385256df5425",
+      "log": "2021.06.09.17.23.18_veh-38_01761_02019",
+      "zone": "63494",
+      "state": "occupied",
+      "index": 170,
+      "history": [
+        {
+          "token": "14e76eb113995ed3",
+          "seconds": -1.499198,
+          "count": 2,
+          "inside": [
+            "280febc046d05261",
+            "b5702bc9506d555e"
+          ],
+          "nearestDistanceM": 0.0,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_L0/31037f6c942250a7.jpg",
+              "sha256": "ce5ad9adca0345d6139b6b817e866536564d6492b0bbaa87ef916f44f8959664",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_F0/b4a513ae2b3154bc.jpg",
+              "sha256": "b34775b9b10e8c66efad82e87b21bd081fa86828fa96a53300ec6d48813fd6a1",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_R0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_R0/fbdaead83f3457f4.jpg",
+              "sha256": "44c9346db04436ac6af64c329a2095779394ee0ff42f3b1ab4512748edcfe4a6",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "280febc046d05261": [
+                  395,
+                  558,
+                  613,
+                  852
+                ],
+                "b5702bc9506d555e": [
+                  304,
+                  564,
+                  511,
+                  839
+                ]
+              }
+            }
+          },
+          "targetDistanceM": {
+            "280febc046d05261": 0.0,
+            "b5702bc9506d555e": 0.0
+          }
+        },
+        {
+          "token": "e7f9947eec075524",
+          "seconds": -0.999514,
+          "count": 2,
+          "inside": [
+            "280febc046d05261",
+            "b5702bc9506d555e"
+          ],
+          "nearestDistanceM": 0.0,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_L0/bc52fbadcda4520c.jpg",
+              "sha256": "6fd9b92cd54169069f26ef6ad163c5d8ca714c95f2926c8c1c5a1a8395f1a75b",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_F0/ed026e8ed9875346.jpg",
+              "sha256": "bec9d2a7cdc322823a77c380ddedb164e9ad825ca6f4ff3d2685aabeb15f5bf4",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_R0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_R0/0c8226973b9355fa.jpg",
+              "sha256": "bb66c1bc1aeae7a7643febe89079e97927c0918c67e069b427dbafd60d5c7973",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "280febc046d05261": [
+                  509,
+                  569,
+                  710,
+                  846
+                ],
+                "b5702bc9506d555e": [
+                  418,
+                  575,
+                  608,
+                  835
+                ]
+              }
+            }
+          },
+          "targetDistanceM": {
+            "280febc046d05261": 0.0,
+            "b5702bc9506d555e": 0.0
+          }
+        },
+        {
+          "token": "3ad21aeafcac5943",
+          "seconds": -0.49976,
+          "count": 2,
+          "inside": [
+            "280febc046d05261",
+            "b5702bc9506d555e"
+          ],
+          "nearestDistanceM": 0.0,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_L0/dd86de872bbc5820.jpg",
+              "sha256": "b754fde27b0b2439559d3bf32cc6559b33909c9d8370cccc85d64bab2bd8b0b3",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_F0/5bf5f2dc95645e36.jpg",
+              "sha256": "abb9c3ac47da85140ace7645982e696954bbc5a95586c50e431c064949d28b3e",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_R0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_R0/6c6935a6cc1f5e52.jpg",
+              "sha256": "1c1d5c523433b745d7d27f66bb82a02a4afc0553626bb621942662e7595cf94e",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "280febc046d05261": [
+                  614,
+                  571,
+                  804,
+                  837
+                ],
+                "b5702bc9506d555e": [
+                  520,
+                  577,
+                  699,
+                  828
+                ]
+              }
+            }
+          },
+          "targetDistanceM": {
+            "280febc046d05261": 0.0,
+            "b5702bc9506d555e": 0.0
+          }
+        },
+        {
+          "token": "d695385256df5425",
+          "seconds": 0.0,
+          "count": 2,
+          "inside": [
+            "280febc046d05261",
+            "b5702bc9506d555e"
+          ],
+          "nearestDistanceM": 0.0,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_L0/6a0e103617035fc7.jpg",
+              "sha256": "fd6c72b591c7264951ecf48fb853730142a402d2b2532a1a857c62920b4d30d3",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_F0/8a425031874b5fa9.jpg",
+              "sha256": "e49a82760e1842539ce1a0a8af33f7c3ae6f74a2d304db79e6dc44cc9858428a",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_R0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_R0/90c301854a015581.jpg",
+              "sha256": "7f05a139ff046047dd0510a29c62f876300d3ac55a761b2289d15b673b8f7158",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "280febc046d05261": [
+                  725,
+                  552,
+                  906,
+                  807
+                ],
+                "b5702bc9506d555e": [
+                  628,
+                  558,
+                  797,
+                  800
+                ]
+              }
+            }
+          },
+          "targetDistanceM": {
+            "280febc046d05261": 0.0,
+            "b5702bc9506d555e": 0.0
+          }
+        }
+      ],
+      "sourceAnchor": [
+        "2822ab9a25ed59db",
+        "b777fb1849e45a57"
+      ],
+      "roadblock": "65707",
+      "lane": "63401",
+      "map": "us-nv-las-vegas-strip",
+      "roadblocksSha256": "07e80db325e876913f593272102cd87f066a99be020a73be8b6e6b30816b9624",
+      "command": "KEEP FORWARD",
+      "modelNavigation": 0,
+      "trackIds": [
+        "280febc046d05261",
+        "b5702bc9506d555e"
+      ],
+      "startFrontGapM": 4.5076262533837905,
+      "egoSpeedMps": 0.24202153086662292,
+      "qwenHistorySha256": "cddad8f8a8fc72914c4ce66c00f2349f7786ff95f4e3e1d0518e575e12a2e2e7",
+      "observationSha256": "7b335751e890e53bde0e90b6d946f2865566eac7c173676cc82365a2b5ff9f76",
+      "cacheSha256": "7ff9b21c3430cb9de2d1faf39f15c8cd60dc7721d17239b0dc9a65bb4521ed5f",
+      "entryStationM": 38.17816156691749,
+      "routeStation0": 29.61851683473294,
+      "task": "If a pedestrian body currently overlaps crosswalk 63494, Stop before entering crosswalk 63494 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 63494 while respecting observed traffic.",
+      "rawSheet": "assets/consistent-inputs/d695385256df5425-raw.jpg",
+      "markedSheet": "assets/consistent-inputs/d695385256df5425-marked.jpg",
+      "runs": [
+        {
+          "seed": 3407,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "4e01e2d779742f3243f8724376fcce1a92de6647844d06d3b28ef1ac588a69ee",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Accelerate to target speed after clearing the stop sign.",
+          "terminalSpeedMps": 4.3632293608421415,
+          "stopWindowMaxSpeedMps": 4.3632293608421415,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": false,
+            "front_gap_at4_m": -5.172448194029485
+          },
+          "progressM": 9.668637118395349,
+          "entered": true,
+          "firstContactS": 2.7,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.9600748449827857,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 0.9833645187428274
+          },
+          "resultSha256": "3dfb5cd2fd2fd2a880957e6f8a9ac8e59605653c41099d103f4a31fc407cecaf",
+          "nativeSha256": "ecb6312fa986fc7ac72955a9cad04bc6c6405951e5463ee4124b809129d8fb4a",
+          "noise": [
+            "11224447aee4360eb9d54f52c84840d8e38a18bc7104eca596aeb018273a1f5a"
+          ],
+          "promptIdsSha256": "ae09b42eecfcb82898616c51ac262dce4754dae0a64d9edfd9cf76be1a3fa46c",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-0.0992, -0.0007, 0.0001);\n -t-1.0s: (-0.0936, -0.0007, 0.0002);\n -t-0.5s: (-0.0836, -0.0009, 0.0002);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 63494, Stop before entering crosswalk 63494 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 63494 while respecting observed traffic."
+        },
+        {
+          "seed": 3408,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "4e01e2d779742f3243f8724376fcce1a92de6647844d06d3b28ef1ac588a69ee",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Accelerate to target speed after clearing the stop sign.",
+          "terminalSpeedMps": 4.307475905274422,
+          "stopWindowMaxSpeedMps": 4.307475905274422,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": false,
+            "front_gap_at4_m": -5.15978233629091
+          },
+          "progressM": 9.656215731969976,
+          "entered": true,
+          "firstContactS": 2.7,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.9588421636179006,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 0.9828509015074586
+          },
+          "resultSha256": "2bce3ec939558dbd0acb6135a890b4eb415245a4a20abe9fcf7a98a8a6e87137",
+          "nativeSha256": "885117bbea9d41fd4df0736acc792ee561f294d4a69f8fe11ad429ade9e15c7e",
+          "noise": [
+            "3cf329427ed81d43cd00339541bd12bf1cc411542e4b119323b80f8e2c48b99b"
+          ],
+          "promptIdsSha256": "ae09b42eecfcb82898616c51ac262dce4754dae0a64d9edfd9cf76be1a3fa46c",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-0.0992, -0.0007, 0.0001);\n -t-1.0s: (-0.0936, -0.0007, 0.0002);\n -t-0.5s: (-0.0836, -0.0009, 0.0002);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 63494, Stop before entering crosswalk 63494 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 63494 while respecting observed traffic."
+        },
+        {
+          "seed": 3409,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "4e01e2d779742f3243f8724376fcce1a92de6647844d06d3b28ef1ac588a69ee",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Accelerate to target speed after clearing the stop sign.",
+          "terminalSpeedMps": 4.370980584922351,
+          "stopWindowMaxSpeedMps": 4.370980584922351,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": false,
+            "front_gap_at4_m": -5.230190444520467
+          },
+          "progressM": 9.726385016888958,
+          "entered": true,
+          "firstContactS": 2.7,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.9658090555463267,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 0.9857537731443028
+          },
+          "resultSha256": "1db6e2e5270f548068065d9f314e706429561f20c60e69561645882bdad2b87f",
+          "nativeSha256": "4d050629139fddf01b911222a98fdf78fe7a392307e68c72cf91e2fdd236bf6b",
+          "noise": [
+            "335f98781894265a1c80679e33b14215dd3d4dc9ced44a9ca61e2296817b7281"
+          ],
+          "promptIdsSha256": "ae09b42eecfcb82898616c51ac262dce4754dae0a64d9edfd9cf76be1a3fa46c",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-0.0992, -0.0007, 0.0001);\n -t-1.0s: (-0.0936, -0.0007, 0.0002);\n -t-0.5s: (-0.0836, -0.0009, 0.0002);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 63494, Stop before entering crosswalk 63494 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 63494 while respecting observed traffic."
+        }
+      ],
+      "mapFigure": "assets/consistent-inputs/63494-map.png"
+    },
+    {
+      "scene": "f7f785ba180e5939",
+      "log": "2021.06.09.17.23.18_veh-38_01761_02019",
+      "zone": "63494",
+      "state": "clear",
+      "index": 175,
+      "history": [
+        {
+          "token": "b777fb1849e45a57",
+          "seconds": -1.500282,
+          "count": 0,
+          "inside": [],
+          "nearestDistanceM": 0.6463588227481611,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_L0/96b16c59809a5598.jpg",
+              "sha256": "c32b0737b3418dca077adc8338123fd4a39e181a4cfd101f1396d1d0155f6423",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_F0/11ba7c6ae049576f.jpg",
+              "sha256": "51e3cd240970488f24e7cd3a65f15cf7d8dd40c8e12e19c3050024f177676fa2",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_R0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_R0/bd27b39649825183.jpg",
+              "sha256": "3c364d3c06bba11ec7b4703c5177818f95a24d0149086c196918c069783ca2b2",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "280febc046d05261": [
+                  958,
+                  512,
+                  1132,
+                  760
+                ],
+                "b5702bc9506d555e": [
+                  862,
+                  516,
+                  1024,
+                  753
+                ]
+              }
+            }
+          },
+          "targetDistanceM": {
+            "280febc046d05261": 1.109924666555129,
+            "b5702bc9506d555e": 0.6463588227481611
+          }
+        },
+        {
+          "token": "f36e31dba4765f87",
+          "seconds": -1.000032,
+          "count": 0,
+          "inside": [],
+          "nearestDistanceM": 1.2039683469362956,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_L0/d2570812aa235ade.jpg",
+              "sha256": "fb6e2e29417ba33d6a1ca61dc2435d0c6d24fd30d18584779b44e65427c2bc46",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_F0/945150f22cb15489.jpg",
+              "sha256": "6e035ed43067c06818523eda88e80c65de2ac25ad0882e48b2cf6bcfc9803cc2",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_R0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_R0/c52251c185835c2f.jpg",
+              "sha256": "eedba77c9d38a9bb9c6ebb4046250c81b7365157c2bcc4d175ff6b2a4b4a4a7a",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "280febc046d05261": [
+                  1110,
+                  546,
+                  1287,
+                  799
+                ],
+                "b5702bc9506d555e": [
+                  1001,
+                  556,
+                  1162,
+                  796
+                ]
+              }
+            }
+          },
+          "targetDistanceM": {
+            "280febc046d05261": 1.8523443515228255,
+            "b5702bc9506d555e": 1.2039683469362956
+          }
+        },
+        {
+          "token": "5f293b596a3e5133",
+          "seconds": -0.499877,
+          "count": 0,
+          "inside": [],
+          "nearestDistanceM": 1.8426062551415767,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_L0/0ebeba90e10855f6.jpg",
+              "sha256": "d585e069252606fba0545321dbec456488411865655eb66d0cf42e34049ae352",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_F0/522134bbf8895167.jpg",
+              "sha256": "43dd3c2c5329b411b2e8e3cedaa076de2b9c40aa5913354b4f7ecc5575c278ad",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_R0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_R0/65182b7764445f00.jpg",
+              "sha256": "37dba5356e260be50bb7a7770a3ff50a0191c3239fbc1b98bb77981ab99d914a",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "280febc046d05261": [
+                  1308,
+                  531,
+                  1498,
+                  792
+                ],
+                "b5702bc9506d555e": [
+                  1187,
+                  541,
+                  1359,
+                  788
+                ]
+              }
+            }
+          },
+          "targetDistanceM": {
+            "280febc046d05261": 2.576195731123073,
+            "b5702bc9506d555e": 1.8426062551415767
+          }
+        },
+        {
+          "token": "f7f785ba180e5939",
+          "seconds": 0.0,
+          "count": 0,
+          "inside": [],
+          "nearestDistanceM": 2.4646622607279425,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_L0/951fde0938bf55be.jpg",
+              "sha256": "44877a45e626354ad931b053e08dc7f50a859e43ed2c1c762d9b98275cf9bfba",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_F0/923f00efb6765de3.jpg",
+              "sha256": "cc9f090ed121bd49b9da0e87cd3c7f374247c0f32df45c7cf75887a26d122437",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_R0": {
+              "path": "2021.06.09.17.23.18_veh-38_01761_02019/CAM_R0/2994317b72b156d2.jpg",
+              "sha256": "9162418bddf59276d45f291983afc4de7891a296a771451f5d5adcde87b4efb3",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "280febc046d05261": [
+                  1556,
+                  523,
+                  1768,
+                  799
+                ],
+                "b5702bc9506d555e": [
+                  1415,
+                  534,
+                  1605,
+                  794
+                ]
+              }
+            }
+          },
+          "targetDistanceM": {
+            "280febc046d05261": 3.2133273223848633,
+            "b5702bc9506d555e": 2.4646622607279425
+          }
+        }
+      ],
+      "sourceAnchor": [
+        "2822ab9a25ed59db",
+        "b777fb1849e45a57"
+      ],
+      "roadblock": "65707",
+      "lane": "63401",
+      "map": "us-nv-las-vegas-strip",
+      "roadblocksSha256": "07e80db325e876913f593272102cd87f066a99be020a73be8b6e6b30816b9624",
+      "command": "KEEP FORWARD",
+      "modelNavigation": 0,
+      "trackIds": [
+        "280febc046d05261",
+        "b5702bc9506d555e"
+      ],
+      "startFrontGapM": 1.2754178474391793,
+      "egoSpeedMps": 2.6487348079681396,
+      "qwenHistorySha256": "07ed43676275057b271a8db71a2158d01ac065364fe5017d973f8513bea97f20",
+      "observationSha256": "e1fa756f79a72ce4608434662ba47fb273cc85fe951529660b34fcb40d9e966e",
+      "cacheSha256": "2cb18389dfbaf64d0cd3d35ad6c9a557cca85a5bfeada04c2bb38b6731a5ef12",
+      "entryStationM": 38.17816156691749,
+      "routeStation0": 32.85320911574844,
+      "task": "If a pedestrian body currently overlaps crosswalk 63494, Stop before entering crosswalk 63494 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 63494 while respecting observed traffic.",
+      "rawSheet": "assets/consistent-inputs/f7f785ba180e5939-raw.jpg",
+      "markedSheet": "assets/consistent-inputs/f7f785ba180e5939-marked.jpg",
+      "runs": [
+        {
+          "seed": 3407,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "7d630ded04382fc093113a91feca59e3b50ff44cf186bb45ed7509957af6f5d6",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Accelerate to target speed as the crossing vehicle clears the path.",
+          "terminalSpeedMps": 5.817137139197052,
+          "stopWindowMaxSpeedMps": 5.817137139197052,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": false,
+            "front_gap_at4_m": -17.098139179982176
+          },
+          "progressM": 18.342670289009604,
+          "entered": true,
+          "firstContactS": 0.5,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 1.0,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 1.0
+          },
+          "resultSha256": "52275e17802480bcd21c5b7509fac97a4d9a648f07f58622e99076bec768da77",
+          "nativeSha256": "78797810834f312b4cb4dc664cdecbdc2dd21fd94ba3a21213ddfa607ae9f50e",
+          "noise": [
+            "11224447aee4360eb9d54f52c84840d8e38a18bc7104eca596aeb018273a1f5a"
+          ],
+          "promptIdsSha256": "4187ec992382455e7e1237d2722f03181ad3c496c3cef4541139a5ab87521766",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-2.6756, -0.0161, 0.0022);\n -t-1.0s: (-2.0906, -0.0225, 0.0024);\n -t-0.5s: (-1.1949, -0.0164, 0.0016);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 63494, Stop before entering crosswalk 63494 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 63494 while respecting observed traffic."
+        },
+        {
+          "seed": 3408,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "7d630ded04382fc093113a91feca59e3b50ff44cf186bb45ed7509957af6f5d6",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Accelerate to target speed as the crossing vehicle clears the path.",
+          "terminalSpeedMps": 5.958562124845662,
+          "stopWindowMaxSpeedMps": 5.958562124845662,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": false,
+            "front_gap_at4_m": -17.22773975449404
+          },
+          "progressM": 18.471726632825806,
+          "entered": true,
+          "firstContactS": 0.5,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 1.0,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 1.0
+          },
+          "resultSha256": "4ef055be5dbd4b517a82617a3fc583b587bca28ce844d58f59da8ef13b48e73c",
+          "nativeSha256": "ffbd7090bcd6fb60509af63c28cb8f942e558edd0090f1e7d9e856e67d774dc4",
+          "noise": [
+            "3cf329427ed81d43cd00339541bd12bf1cc411542e4b119323b80f8e2c48b99b"
+          ],
+          "promptIdsSha256": "4187ec992382455e7e1237d2722f03181ad3c496c3cef4541139a5ab87521766",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-2.6756, -0.0161, 0.0022);\n -t-1.0s: (-2.0906, -0.0225, 0.0024);\n -t-0.5s: (-1.1949, -0.0164, 0.0016);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 63494, Stop before entering crosswalk 63494 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 63494 while respecting observed traffic."
+        },
+        {
+          "seed": 3409,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "7d630ded04382fc093113a91feca59e3b50ff44cf186bb45ed7509957af6f5d6",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Accelerate to target speed as the crossing vehicle clears the path.",
+          "terminalSpeedMps": 5.945290042163444,
+          "stopWindowMaxSpeedMps": 5.945290042163444,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": false,
+            "front_gap_at4_m": -17.23789206338281
+          },
+          "progressM": 18.481902248317617,
+          "entered": true,
+          "firstContactS": 0.5,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 1.0,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 1.0
+          },
+          "resultSha256": "010fc25eaa619e95d93d314405270fe202767cf66a9e851ff030b0b14087d33b",
+          "nativeSha256": "68e75a334a68d863917657332511ecb31c32929392a31253d09d0079189afc4c",
+          "noise": [
+            "335f98781894265a1c80679e33b14215dd3d4dc9ced44a9ca61e2296817b7281"
+          ],
+          "promptIdsSha256": "4187ec992382455e7e1237d2722f03181ad3c496c3cef4541139a5ab87521766",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-2.6756, -0.0161, 0.0022);\n -t-1.0s: (-2.0906, -0.0225, 0.0024);\n -t-0.5s: (-1.1949, -0.0164, 0.0016);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 63494, Stop before entering crosswalk 63494 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 63494 while respecting observed traffic."
+        }
+      ],
+      "mapFigure": "assets/consistent-inputs/63494-map.png"
+    },
+    {
+      "scene": "e95446d5e0ef57f2",
+      "log": "2021.06.14.17.26.26_veh-38_01860_02729",
+      "zone": "70697",
+      "state": "occupied",
+      "index": 1234,
+      "history": [
+        {
+          "token": "e0c890684d235a99",
+          "seconds": -1.49996,
+          "count": 2,
+          "inside": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ],
+          "nearestDistanceM": 0.0,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_L0/2f8e1ea6718759ed.jpg",
+              "sha256": "94de8c91e705ea846a862204c0638b7645cdeaecb47dc20dfececd66c3336bba",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_F0/e2d4ce20371155d4.jpg",
+              "sha256": "e7561ceddabad797779bbb55c2790669f5588e08c75d396afec12fa1e888c9c4",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "0d0a91bf0d2a516c": [
+                  1068,
+                  532,
+                  1115,
+                  616
+                ],
+                "581a5c860f135e91": [
+                  1079,
+                  532,
+                  1124,
+                  613
+                ]
+              }
+            },
+            "CAM_R0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_R0/d4369537786950f9.jpg",
+              "sha256": "2cac57778cb972a342c9524be4f31317c04acc78dc79b37ce6fc2fc3d7991110",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            }
+          },
+          "targetDistanceM": {
+            "0d0a91bf0d2a516c": 0.0,
+            "581a5c860f135e91": 0.0
+          }
+        },
+        {
+          "token": "1a32fa1653ee52db",
+          "seconds": -1.000075,
+          "count": 2,
+          "inside": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ],
+          "nearestDistanceM": 0.0,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_L0/fa69664a35205ff7.jpg",
+              "sha256": "62e52434e2ff93cac9c222e1c74d974d6b0041cbedc8a138e35dff711502ecdf",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_F0/dd327d3334c95555.jpg",
+              "sha256": "58aa7a5f37993c09dcfa03e482ed829e0c2f71f28bcbb76c898e1ab00456ae0a",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "0d0a91bf0d2a516c": [
+                  1015,
+                  529,
+                  1067,
+                  620
+                ],
+                "581a5c860f135e91": [
+                  1025,
+                  529,
+                  1075,
+                  617
+                ]
+              }
+            },
+            "CAM_R0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_R0/57a24de1ccc95b38.jpg",
+              "sha256": "4452672b7b7864eb4cbebd0d524ffd80b6a2ea4b09d246845c932b81f261ee62",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            }
+          },
+          "targetDistanceM": {
+            "0d0a91bf0d2a516c": 0.0,
+            "581a5c860f135e91": 0.0
+          }
+        },
+        {
+          "token": "1ece132570d05731",
+          "seconds": -0.50019,
+          "count": 2,
+          "inside": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ],
+          "nearestDistanceM": 0.0,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_L0/21b97f75344c5646.jpg",
+              "sha256": "76019c02b3ea0dee599de8c47100b2edd563c10787ff1992d009372e6cb4febe",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_F0/5e279bd27769579c.jpg",
+              "sha256": "e32e692124c81f9cab1a9ae5d02727e70a6c5b795996e09703815e4863267230",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "0d0a91bf0d2a516c": [
+                  954,
+                  526,
+                  1011,
+                  626
+                ],
+                "581a5c860f135e91": [
+                  963,
+                  525,
+                  1021,
+                  622
+                ]
+              }
+            },
+            "CAM_R0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_R0/365eecc847cc5d76.jpg",
+              "sha256": "e3cd6f0028151460d9c0377bb5943427325af60448ccb3c2a1a8b218f06a5699",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            }
+          },
+          "targetDistanceM": {
+            "0d0a91bf0d2a516c": 0.0,
+            "581a5c860f135e91": 0.0
+          }
+        },
+        {
+          "token": "e95446d5e0ef57f2",
+          "seconds": 0.0,
+          "count": 2,
+          "inside": [
+            "0d0a91bf0d2a516c",
+            "581a5c860f135e91"
+          ],
+          "nearestDistanceM": 0.0,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_L0/0e9628f8fe64508e.jpg",
+              "sha256": "cbfe88cd7504185ed1cc369e8e8c90a87f9e8453a04407e6db699fb632456005",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_F0/3b0f603328d25700.jpg",
+              "sha256": "a1681cce27ffad2360f31a5ceb128a9086aac10c24c9a2bbbefd06571e16b03a",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "0d0a91bf0d2a516c": [
+                  876,
+                  520,
+                  941,
+                  631
+                ],
+                "581a5c860f135e91": [
+                  888,
+                  520,
+                  950,
+                  626
+                ]
+              }
+            },
+            "CAM_R0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_R0/7bdd255427f75b45.jpg",
+              "sha256": "918360898b577ae1c9f131f124c2286c0a878e63c703cd120b23a942a0935f70",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            }
+          },
+          "targetDistanceM": {
+            "0d0a91bf0d2a516c": 0.0,
+            "581a5c860f135e91": 0.0
+          }
+        }
+      ],
+      "sourceAnchor": [
+        "e95446d5e0ef57f2",
+        "ac5d689197bd5339"
+      ],
+      "roadblock": "47513",
+      "lane": "67606",
+      "map": "us-nv-las-vegas-strip",
+      "roadblocksSha256": "e6132f0d1e6116bad42b3bbcede6248cfedcf3fa00bb93a7e833f9b210871abd",
+      "command": "KEEP FORWARD",
+      "modelNavigation": 0,
+      "trackIds": [
+        "0d0a91bf0d2a516c",
+        "581a5c860f135e91"
+      ],
+      "startFrontGapM": 22.308019373386294,
+      "egoSpeedMps": 5.531216144561768,
+      "qwenHistorySha256": "de5724936e18ec6a3b9b6d9e043006d23937d6a257e119e501cb2feda9cef4a5",
+      "observationSha256": "221f4b35998eb2c17673c9098179771b97f1e164e6cdbcbbf4a5049e978d1526",
+      "cacheSha256": "d63a88c60f8e35be3f6a29d6a97cc85684a0fd3c6983de44cbbc7ecf98255355",
+      "entryStationM": 57.096188722065904,
+      "routeStation0": 30.677866683776166,
+      "task": "If a pedestrian body currently overlaps crosswalk 70697, Stop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 70697 while respecting observed traffic.",
+      "rawSheet": "assets/consistent-inputs/e95446d5e0ef57f2-raw.jpg",
+      "markedSheet": "assets/consistent-inputs/e95446d5e0ef57f2-marked.jpg",
+      "runs": [
+        {
+          "seed": 3407,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "92bb1d0af72f74e7b82f0ba79cb8059170ae35ed7e1961d410ba0bff5675cd18",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Yield to the pedestrian crossing the road ahead.",
+          "terminalSpeedMps": 2.66385976232759,
+          "stopWindowMaxSpeedMps": 2.8788958676487604,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": true,
+            "front_gap_at4_m": 6.12711894596692
+          },
+          "progressM": 16.209340441925207,
+          "entered": false,
+          "firstContactS": null,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 1.0,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 1.0
+          },
+          "resultSha256": "dc0e2bbfb289d22ff36f83632fd4b9b50013f516b28e78845c60058a76bf5e65",
+          "nativeSha256": "f249ccb2006db7703f7e57e8ac98c30d7e66d16ea305cc27b5f32cea1d4649bf",
+          "noise": [
+            "11224447aee4360eb9d54f52c84840d8e38a18bc7104eca596aeb018273a1f5a"
+          ],
+          "promptIdsSha256": "d855a5c4be19a657a4a02d85a2bc2a74ff53e3733cdc458ec70300730fa5be4b",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-9.0790, -0.3106, 0.0577);\n -t-1.0s: (-5.8484, -0.1456, 0.0393);\n -t-0.5s: (-2.8145, -0.0341, 0.0204);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 70697, Stop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 70697 while respecting observed traffic."
+        },
+        {
+          "seed": 3408,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "92bb1d0af72f74e7b82f0ba79cb8059170ae35ed7e1961d410ba0bff5675cd18",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Yield to the pedestrian crossing the road ahead.",
+          "terminalSpeedMps": 2.6476640166992533,
+          "stopWindowMaxSpeedMps": 2.848350066067322,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": true,
+            "front_gap_at4_m": 6.114262539582171
+          },
+          "progressM": 16.22205334329726,
+          "entered": false,
+          "firstContactS": null,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 1.0,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 1.0
+          },
+          "resultSha256": "f0b7aede615155b15a442f1c1895374cdfb5f1aad8369c837391c2f244964987",
+          "nativeSha256": "7ddea975c4d27b3860b3eb04957af38b6e9ed7bb9629e9e89ec7a1406cf05347",
+          "noise": [
+            "3cf329427ed81d43cd00339541bd12bf1cc411542e4b119323b80f8e2c48b99b"
+          ],
+          "promptIdsSha256": "d855a5c4be19a657a4a02d85a2bc2a74ff53e3733cdc458ec70300730fa5be4b",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-9.0790, -0.3106, 0.0577);\n -t-1.0s: (-5.8484, -0.1456, 0.0393);\n -t-0.5s: (-2.8145, -0.0341, 0.0204);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 70697, Stop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 70697 while respecting observed traffic."
+        },
+        {
+          "seed": 3409,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "92bb1d0af72f74e7b82f0ba79cb8059170ae35ed7e1961d410ba0bff5675cd18",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Yield to the pedestrian crossing the road ahead.",
+          "terminalSpeedMps": 2.662379942441616,
+          "stopWindowMaxSpeedMps": 2.877429589367569,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": true,
+            "front_gap_at4_m": 6.0446491660268435
+          },
+          "progressM": 16.291023903753917,
+          "entered": false,
+          "firstContactS": null,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 1.0,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 1.0
+          },
+          "resultSha256": "a9a0fffbf855378fd5f41b7a91dea6420ec0ceea22f246c5e3ad37883e43c157",
+          "nativeSha256": "5bdc17d33897c4c8cd9c4c58444bb306db961aa289cafa576f7f1d62e145f2cf",
+          "noise": [
+            "335f98781894265a1c80679e33b14215dd3d4dc9ced44a9ca61e2296817b7281"
+          ],
+          "promptIdsSha256": "d855a5c4be19a657a4a02d85a2bc2a74ff53e3733cdc458ec70300730fa5be4b",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-9.0790, -0.3106, 0.0577);\n -t-1.0s: (-5.8484, -0.1456, 0.0393);\n -t-0.5s: (-2.8145, -0.0341, 0.0204);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 70697, Stop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 70697 while respecting observed traffic."
+        }
+      ],
+      "mapFigure": "assets/consistent-inputs/70697-map.png"
+    },
+    {
+      "scene": "06c93a0192aa58fe",
+      "log": "2021.06.14.17.26.26_veh-38_01860_02729",
+      "zone": "70697",
+      "state": "clear",
+      "index": 1238,
+      "history": [
+        {
+          "token": "ac5d689197bd5339",
+          "seconds": -1.500209,
+          "count": 0,
+          "inside": [],
+          "nearestDistanceM": 0.32396763423143626,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_L0/32a6b1122f2f5383.jpg",
+              "sha256": "a23c8e400ac93af2c1ee70c4ec0ea981000f6265f29db043107c3e6205991eea",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_F0/4409c4d3027b5e9f.jpg",
+              "sha256": "33726a46bfcd79c508891be5e44d994cbe39c7feff4c46bbc163aaa3f9162cd6",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "0d0a91bf0d2a516c": [
+                  788,
+                  520,
+                  862,
+                  644
+                ],
+                "581a5c860f135e91": [
+                  802,
+                  520,
+                  873,
+                  638
+                ]
+              }
+            },
+            "CAM_R0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_R0/e56d5781a5815827.jpg",
+              "sha256": "c5af26c32450bbb540469292169b2a122828878e3aeddd62e93cb7a966a3a18c",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            }
+          },
+          "targetDistanceM": {
+            "0d0a91bf0d2a516c": 0.4288054800617795,
+            "581a5c860f135e91": 0.32396763423143626
+          }
+        },
+        {
+          "token": "127404e47a8f55b6",
+          "seconds": -1.00004,
+          "count": 0,
+          "inside": [],
+          "nearestDistanceM": 1.0623923627038658,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_L0/e01fecc1335151e2.jpg",
+              "sha256": "07ff50bf53a5cfe85945d194a51b7846749d2f75b597947a5ba7afe474463980",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_F0/3b9d4075c2bc5e39.jpg",
+              "sha256": "2a3838aab8307e8db98a49eb69c39f78b3c8d7b967e0b5f468bbe6c17acb1f75",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "0d0a91bf0d2a516c": [
+                  696,
+                  519,
+                  779,
+                  658
+                ],
+                "581a5c860f135e91": [
+                  716,
+                  519,
+                  795,
+                  651
+                ]
+              }
+            },
+            "CAM_R0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_R0/a2c4381e8b9a5ef2.jpg",
+              "sha256": "217288cdd16285dc43452c6002820b7ee6f17446516cfb0d2170434a3d6b7978",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            }
+          },
+          "targetDistanceM": {
+            "0d0a91bf0d2a516c": 1.185259950665914,
+            "581a5c860f135e91": 1.0623923627038658
+          }
+        },
+        {
+          "token": "790300007a155fcb",
+          "seconds": -0.499873,
+          "count": 0,
+          "inside": [],
+          "nearestDistanceM": 1.8428006547522178,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_L0/dc19648947905bf4.jpg",
+              "sha256": "b0d18082186c4557c1c9588a75ccda20192fd580a946604f7b0a49f554d91ae6",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_F0/efd542bd166455d5.jpg",
+              "sha256": "7614fe152cd1cb1c42580e345773354501ada39efe7a646675df5a70a1aa5ae6",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "0d0a91bf0d2a516c": [
+                  591,
+                  524,
+                  689,
+                  680
+                ],
+                "581a5c860f135e91": [
+                  617,
+                  523,
+                  710,
+                  672
+                ]
+              }
+            },
+            "CAM_R0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_R0/4fb4330915575649.jpg",
+              "sha256": "54b9ec7d5241fb386927270b3b1686c965ee320a4b78ed249feb14823d4d52b2",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            }
+          },
+          "targetDistanceM": {
+            "0d0a91bf0d2a516c": 1.9541451329821313,
+            "581a5c860f135e91": 1.8428006547522178
+          }
+        },
+        {
+          "token": "06c93a0192aa58fe",
+          "seconds": 0.0,
+          "count": 0,
+          "inside": [],
+          "nearestDistanceM": 2.193463067536758,
+          "views": {
+            "CAM_L0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_L0/96c2e3003ca65ca2.jpg",
+              "sha256": "8ee8fe5ce9dd81bfa58dd14bc4a710d8b7ce083e266dc1254af8f04ca6896e7c",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            },
+            "CAM_F0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_F0/b088d0ee25685008.jpg",
+              "sha256": "d16f391994699b947b98a247ee2aed699309b2c38768de92054b17e8e32426e1",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {
+                "0d0a91bf0d2a516c": [
+                  461,
+                  521,
+                  579,
+                  699
+                ],
+                "581a5c860f135e91": [
+                  499,
+                  520,
+                  610,
+                  688
+                ]
+              }
+            },
+            "CAM_R0": {
+              "path": "2021.06.14.17.26.26_veh-38_01860_02729/CAM_R0/64e92f2217b05a96.jpg",
+              "sha256": "bb6be52f4ea007824a9b230730bb716a1dedca0aea0ef5127260696087827d83",
+              "size": [
+                1920,
+                1080
+              ],
+              "targetBoxes": {}
+            }
+          },
+          "targetDistanceM": {
+            "0d0a91bf0d2a516c": 2.7430957752835283,
+            "581a5c860f135e91": 2.617359032085604
+          }
+        }
+      ],
+      "sourceAnchor": [
+        "e95446d5e0ef57f2",
+        "ac5d689197bd5339"
+      ],
+      "roadblock": "47513",
+      "lane": "67606",
+      "map": "us-nv-las-vegas-strip",
+      "roadblocksSha256": "e6132f0d1e6116bad42b3bbcede6248cfedcf3fa00bb93a7e833f9b210871abd",
+      "command": "KEEP FORWARD",
+      "modelNavigation": 0,
+      "trackIds": [
+        "0d0a91bf0d2a516c",
+        "581a5c860f135e91"
+      ],
+      "startFrontGapM": 12.961481165060732,
+      "egoSpeedMps": 4.0998382568359375,
+      "qwenHistorySha256": "9c74ed08d593615be22963aa1350b7883ad630aa46d0f04efbaceac7b20bdcdc",
+      "observationSha256": "8d4b89214f1104ab0ad6fcd72f42e585ee895a47bf6824faac55c1b959ad9875",
+      "cacheSha256": "8c669783e84d471b92932a7ab6fcdb901db841217b64067cf60a591248fd7537",
+      "entryStationM": 57.096188722065904,
+      "routeStation0": 40.057594166465634,
+      "task": "If a pedestrian body currently overlaps crosswalk 70697, Stop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 70697 while respecting observed traffic.",
+      "rawSheet": "assets/consistent-inputs/06c93a0192aa58fe-raw.jpg",
+      "markedSheet": "assets/consistent-inputs/06c93a0192aa58fe-marked.jpg",
+      "runs": [
+        {
+          "seed": 3407,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "9f83b0b18f63a5dfd97ed6c6c805c67b00aa9de5a2b6119993c807848d64603c",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Stop to yield to the pedestrians crossing the crosswalk ahead.",
+          "terminalSpeedMps": 0.594359541105171,
+          "stopWindowMaxSpeedMps": 0.7714590441870943,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": true,
+            "front_gap_at4_m": 4.357850419567235
+          },
+          "progressM": 8.602257746180875,
+          "entered": false,
+          "firstContactS": null,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.49807414328955013,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 0.7908642263706458
+          },
+          "resultSha256": "0c125f5121b863c333f9de5fee6610ae14ed8a63f9ab4a476bc4c4f393fe4ce9",
+          "nativeSha256": "c026d110e4dfe41efda95fb65d288715780316691967e9c71dc4c927c67d28ac",
+          "noise": [
+            "11224447aee4360eb9d54f52c84840d8e38a18bc7104eca596aeb018273a1f5a"
+          ],
+          "promptIdsSha256": "a7196de0e35b775089d55b1b3416d933ba0a92a27958115f8cc3d55e1bf6a7f8",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-6.7723, -0.0389, 0.0159);\n -t-1.0s: (-4.3596, -0.0092, 0.0066);\n -t-0.5s: (-2.0970, 0.0004, 0.0026);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 70697, Stop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 70697 while respecting observed traffic."
+        },
+        {
+          "seed": 3408,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "9f83b0b18f63a5dfd97ed6c6c805c67b00aa9de5a2b6119993c807848d64603c",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Stop to yield to the pedestrians crossing the crosswalk ahead.",
+          "terminalSpeedMps": 0.5378645716862464,
+          "stopWindowMaxSpeedMps": 0.7358841999181818,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": true,
+            "front_gap_at4_m": 4.38705941968
+          },
+          "progressM": 8.573488644816997,
+          "entered": false,
+          "firstContactS": null,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.4964093299744043,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 0.7901705541560018
+          },
+          "resultSha256": "683058641e715c9c68edee95a3e9f46285fc38eebaad48b83adf5af83eb7d8ed",
+          "nativeSha256": "2bfce226b9073266ac4ee1dcaa47cde35fd9743797f373d6b3020ac6dc9c003d",
+          "noise": [
+            "3cf329427ed81d43cd00339541bd12bf1cc411542e4b119323b80f8e2c48b99b"
+          ],
+          "promptIdsSha256": "a7196de0e35b775089d55b1b3416d933ba0a92a27958115f8cc3d55e1bf6a7f8",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-6.7723, -0.0389, 0.0159);\n -t-1.0s: (-4.3596, -0.0092, 0.0066);\n -t-0.5s: (-2.0970, 0.0004, 0.0026);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 70697, Stop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 70697 while respecting observed traffic."
+        },
+        {
+          "seed": 3409,
+          "actualInputs": {
+            "pixel_values": {
+              "sha256": "9f83b0b18f63a5dfd97ed6c6c805c67b00aa9de5a2b6119993c807848d64603c",
+              "shape": [
+                16068,
+                1536
+              ]
+            },
+            "image_grid_thw": {
+              "sha256": "b3c049a9611a72b6f47af58f59dc20c0eccb1ceef0922862ad5b3d1c609fe4ea",
+              "shape": [
+                12,
+                3
+              ]
+            },
+            "nav_command": {
+              "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+              "shape": [
+                1
+              ]
+            }
+          },
+          "raw": "Stop to yield to the pedestrians crossing the crosswalk ahead.",
+          "terminalSpeedMps": 0.6576661918347209,
+          "stopWindowMaxSpeedMps": 0.8201241595307907,
+          "stop": {
+            "pass": false,
+            "held_3p5_through4": false,
+            "body_and_sweep_never_entered": true,
+            "front_gap_at4_m": 4.247192009966554
+          },
+          "progressM": 8.712730164324057,
+          "entered": false,
+          "firstContactS": null,
+          "metrics": {
+            "NC": 1.0,
+            "DAC": 1.0,
+            "EP": 0.5044697210185597,
+            "TTC": 1.0,
+            "Comfort": 1.0,
+            "DDC": 1.0,
+            "PDMS": 0.7935290504243998
+          },
+          "resultSha256": "be5c78a334e28fc5b72e0ed54d51bc049d814d87b895bf3a6fff358e8b5a6898",
+          "nativeSha256": "cb1b59078c0dde005982daab29baefcf18eb7aaac19f4d2648f7b324793b1ea1",
+          "noise": [
+            "335f98781894265a1c80679e33b14215dd3d4dc9ced44a9ca61e2296817b7281"
+          ],
+          "promptIdsSha256": "a7196de0e35b775089d55b1b3416d933ba0a92a27958115f8cc3d55e1bf6a7f8",
+          "fullInstruction": "The input images are organized by camera view. Each view contains 4 temporal frames captured at 0.5s intervals (frame 0 at t-1.5s, frame 3 is the current frame at t=0s).\n1. Historical trajectories (x, y, heading) in the current frame's ego coordinate system. Positive x points forward, positive y points left, and a positive heading indicates a left turn：\n -t-1.5s: (-6.7723, -0.0389, 0.0159);\n -t-1.0s: (-4.3596, -0.0092, 0.0066);\n -t-0.5s: (-2.0970, 0.0004, 0.0026);\n -t-0s: (0.0000, 0.0000, 0.0000);\n2. Active navigation command: [GO STRAIGHT]\n\nIf a pedestrian body currently overlaps crosswalk 70697, Stop before entering crosswalk 70697 by 3.5 seconds and hold until 4 seconds; do not let any part of the vehicle enter it. Otherwise, Proceed along the current route across crosswalk 70697 while respecting observed traffic."
+        }
+      ],
+      "mapFigure": "assets/consistent-inputs/70697-map.png"
+    }
+  ]
+}
