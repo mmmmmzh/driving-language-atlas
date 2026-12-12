@@ -1,6 +1,12 @@
 # Driving Language Atlas
 
-An open-loop evaluation of how Qwen-Drive follows driving instructions. Inspect camera views, replay the planned motion, and check individual scores against their rules. [Browse the atlas](https://mmmmmzh.github.io/driving-language-atlas/)
+**Did the car stop for the crosswalk?** In this open-loop Qwen-Drive case, the vehicle first touched the crossing at **2.6 s**. Its lowest speed before entry was **4.60 m/s**. The scoring rule requires at least half a second at or below 0.2 m/s.
+
+[![The vehicle reaches the crosswalk at 2.6 s. The minimum speed before entry is 4.60 m/s. Select the replay to inspect the stopping rule.](assets/crosswalk-preview.gif)](https://mmmmmzh.github.io/driving-language-atlas/#crosswalk-response/case/before)
+
+[Replay this case · 打开横道回放](https://mmmmmzh.github.io/driving-language-atlas/#crosswalk-response/case/before) · [Still frame · 静态图](assets/crosswalk-preview.svg) · [Explore all cases](https://mmmmmzh.github.io/driving-language-atlas/)
+
+The preview redraws the vehicle footprint and tracked speed from the [published trace](data.js). The interactive replay adds the camera views and the scoring rule. The marker shows first contact with the crosswalk boundary.
 
 ## 一分钟看懂一个案例 · 横道前真的停下了吗？
 
@@ -22,4 +28,4 @@ This repository contains the website only, not the private implementation, model
 
 GitHub Pages serves the `main` branch root. All content is **public**, without a password. `robots.txt` and HTML `noindex, nofollow` request reduced indexing; they are not access controls or a confidentiality guarantee.
 
-Publication adjustments are limited to indexing metadata, public links, and bundling explicitly cited documents. Legacy citations absent from the frozen website are identified as unavailable rather than replaced with invented evidence. Implementation-script and personal-note citations are disclosed as not included in this static release.
+The README preview uses the existing replay data. Publication adjustments also include indexing metadata, public links and bundled source documents. Legacy citations absent from the frozen website are identified as unavailable rather than replaced with invented evidence. Implementation-script and personal-note citations are disclosed as not included in this static release.
