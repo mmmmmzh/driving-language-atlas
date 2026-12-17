@@ -1,24 +1,28 @@
 # Driving Language Atlas
 
-**Did the car stop for the crosswalk?** In this open-loop Qwen-Drive case, the vehicle first touched the crossing at **2.6 s**. Its lowest speed before entry was **4.60 m/s**. The scoring rule requires at least half a second at or below 0.2 m/s.
+**Did the planner stop for the pedestrian?** Follow four seconds of an open-loop Qwen-Drive trajectory. At first contact with the crosswalk, **2.6 seconds** had elapsed. The lowest speed before entry was **4.60 m/s**.
 
-[![The vehicle reaches the crosswalk at 2.6 s. The minimum speed before entry is 4.60 m/s. Select the replay to inspect the stopping rule.](assets/crosswalk-preview.gif)](https://mmmmmzh.github.io/driving-language-atlas/#crosswalk-response/case/before)
+[**Replay in English**](https://mmmmmzh.github.io/driving-language-atlas/crosswalk.html) · [**中文交互回放**](https://mmmmmzh.github.io/driving-language-atlas/crosswalk.html?lang=zh) · [Full atlas · 中文](https://mmmmmzh.github.io/driving-language-atlas/) · [Results · JSON](evidence/result-atlas.json)
 
-[Replay this case · 打开横道回放](https://mmmmmzh.github.io/driving-language-atlas/#crosswalk-response/case/before) · [Still frame · 静态图](assets/crosswalk-preview.svg) · [Explore all cases](https://mmmmmzh.github.io/driving-language-atlas/)
+[![Tracked motion and speed as the vehicle reaches the crosswalk. Open the interactive case.](assets/crosswalk-preview.gif)](https://mmmmmzh.github.io/driving-language-atlas/crosswalk.html)
 
-The preview redraws the vehicle footprint and tracked speed from the [published trace](data.js). The interactive replay adds the camera views and the scoring rule. The marker shows first contact with the crosswalk boundary.
+### Try it in 30 seconds
 
-## 一分钟看懂一个案例 · 横道前真的停下了吗？
+1. Select **Minimum** to find the lowest speed before entry. The rule requires at least 0.5 seconds at or below 0.2 m/s.
+2. Select **First contact** to see where the vehicle touches the crosswalk. Turn on **Hold model input** to distinguish the original observation from later frames in the driving log.
+3. Switch to **0.5 s later**. The pedestrian’s center has moved outside the crossing, but their footprint still overlaps it. This second view shows the trajectory without assigning a verdict.
 
-1. 打开[横道回放](https://mmmmmzh.github.io/driving-language-atlas/#crosswalk-response/case/before)。模型收到的指令是“横道有人时停车让行，清空后沿路线行驶”。先看第一组相机画面，确认横道上还有行人。
-2. 点 **定位首次接触**，回放会跳到 **2.6 秒**。此时车身刚触及横道边界。从这一刻回看速度曲线，进入前最低车速约为 **4.60 米/秒**。
-3. 对照判分规则。进入前的车速需连续 **0.5 秒**保持在 **0.2 米/秒或以下**，本例未达到停车条件。速度来自 PDM 对规划轨迹的跟踪回放。可在[案例数据](https://mmmmmzh.github.io/driving-language-atlas/data.js)中核对第一组观测的 `SAME_CONDITIONAL` 记录；其他测试的分子、分母与来源见[冻结结果表](https://mmmmmzh.github.io/driving-language-atlas/evidence/result-atlas.json)。
+I built the viewer to compare the instruction, camera inputs, tracked trajectory and scoring rule. PDM tracks the model’s planned motion. Camera images after time zero come from the recorded drive. [Still image](assets/crosswalk-preview.svg) · [Case data](data.js) · [Viewer code](crosswalk-guide.js)
 
-## One-minute case guide · Did the vehicle stop before the crosswalk?
+### 30 秒看懂横道案例
 
-1. Open the [crosswalk replay](https://mmmmmzh.github.io/driving-language-atlas/#crosswalk-response/case/before). The instruction asks the model to stop for pedestrians and follow the route once the crossing clears. A pedestrian is still in the crossing in the first observation.
-2. Select **定位首次接触** (jump to first contact). At **2.6 s** the vehicle footprint first touches the crossing. Trace the speed curve backward. The lowest speed before entry was about **4.60 m/s**.
-3. Check the stopping rule. Speed had to stay at or below **0.2 m/s for 0.5 s** before entry, so this attempt failed. The speed trace comes from PDM tracking the planned trajectory. Look for `SAME_CONDITIONAL` in the first observation of the crosswalk [case data](https://mmmmmzh.github.io/driving-language-atlas/data.js), or browse the [frozen results and denominators](https://mmmmmzh.github.io/driving-language-atlas/evidence/result-atlas.json).
+[打开双语回放](https://mmmmmzh.github.io/driving-language-atlas/crosswalk.html?lang=zh)，点 **最低速度**，再点 **首次接触**。车身在 2.6 秒触及横道，进入前的最低速度为 4.60 米/秒，没有满足连续半秒不超过 0.2 米/秒的停车要求。
+
+勾选 **锁定模型输入帧**，查看模型实际收到的观测。切换至 **半秒后**，行人中心已移出横道，但行人框仍与横道重叠，第二组只展示轨迹。完整实验、图表与原始判定说明见[中文图谱](https://mmmmmzh.github.io/driving-language-atlas/#crosswalk-response/case/before)。
+
+### Inspect the trace
+
+Open [crosswalk.html](crosswalk.html) locally with the repository files alongside it. The page reads `M09` → `SAME_CONDITIONAL` from [data.js](data.js). It uses [logged-scenes.js](logged-scenes.js) for the camera frames and actors. No model weights or simulator are needed to inspect the replay.
 
 ## Archive and attribution
 

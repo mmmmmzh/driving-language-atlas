@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102932">
+  <title>Did the planner yield? · Driving Language Atlas</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%23102932'/%3E%3Cpath transform='translate(1 3)' fill='%23f2d457' d='M2 27 11 3h5L9 27zM13 27l5-24h3l-1 24zM24 27 23 3h4l7 24z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="crosswalk-guide.css">
+  <script defer src="data.js"></script>
+  <script defer src="logged-scenes.js"></script>
+  <script defer src="log-replay.js"></script>
+  <script defer src="crosswalk-guide.js"></script>
+</head>
+<body>
+  <header><div class="page bar">
+    <a href="./" class="brand"><svg viewBox="0 0 36 30" aria-hidden="true"><path fill="currentColor" d="M2 27 11 3h5L9 27zM13 27l5-24h3l-1 24zM24 27 23 3h4l7 24z"/></svg>Driving Language Atlas</a>
+    <nav><a href="https://github.com/mmmmmzh/driving-language-atlas">GitHub ↗</a><button id="language" lang="zh-CN">中文</button></nav>
+  </div></header>
+  <main class="page">
+    <noscript>Enable JavaScript to play the recorded trace. <a href="https://github.com/mmmmmzh/driving-language-atlas">Read the case on GitHub</a>.</noscript>
+    <section class="intro">
+      <div>
+        <div id="scope" class="kicker"></div>
+        <h1 data-en="Did the planner yield?" data-zh="横道有人，规划器停车了吗？"></h1>
+        <p data-en="The instruction asks the car to stop before an occupied crosswalk. Compare the tracked motion with the stopping rule." data-zh="指令要求横道有人时在进入前停车。对照跟踪轨迹和判分规则，看看车身到达横道时发生了什么。"></p>
+      </div>
+      <div class="observations">
+        <span class="label" data-en="Model observation" data-zh="模型接收的观察"></span>
+        <div class="pair"><button id="early" data-en="First frame" data-zh="第一帧"></button><button id="late" data-en="0.5 s later" data-zh="半秒后"></button></div>
+      </div>
+    </section>
+    <div class="camera-head">
+      <span><strong id="camera-kind"></strong> <span id="camera-time"></span></span>
+      <label><input type="checkbox" id="hold"> <span data-en="Hold model input" data-zh="锁定模型输入帧"></span></label>
+    </div>
+    <div id="cameras">
+      <a target="_blank" rel="noopener"><img data-view="left" alt=""><span data-en="Front left" data-zh="左前"></span></a>
+      <a target="_blank" rel="noopener"><img data-view="front" alt=""><span data-en="Front" data-zh="正前"></span></a>
+      <a target="_blank" rel="noopener"><img data-view="right" alt=""><span data-en="Front right" data-zh="右前"></span></a>
+    </div>
+    <p class="sub" data-en="Only the initial views go to the model. Later camera frames come from the recorded drive at 2 Hz. The planned motion below updates at 10 Hz." data-zh="模型只接收起始画面。后续相机图像来自驾驶日志，每秒更新 2 次。下方的规划跟踪回放每秒更新 10 次。"></p>
+    <section class="board">
+      <div class="topline">
+        <div class="map-panel">
+          <div class="map-legend">
+            <span class="car" data-en="Tracked vehicle" data-zh="跟踪车身"></span>
+            <span class="person" data-en="Logged pedestrian" data-zh="日志行人"></span>
+            <span class="crossing" data-en="Crosswalk" data-zh="横道"></span>
+          </div>
+          <svg id="map" viewBox="0 0 520 168" role="img"></svg>
+        </div>
+        <div class="speed-panel">
+          <div class="speed-value"><div><span class="label" data-en="Tracked speed" data-zh="跟踪速度"></span>
+            <div><strong id="speed"></strong> m/s</div></div><span id="phase"></span></div>
+          <svg id="speed-plot" viewBox="0 0 350 112" role="img"></svg>
+        </div>
+      </div>
+      <div class="controls">
+        <button id="play"></button>
+        <output for="seek" id="clock"></output>
+        <input id="seek" type="range" min="0" max="40" step="1" value="26">
+        <button id="minimum"></button>
+        <button id="contact"></button>
+      </div>
+      <div id="result"><strong id="verdict"></strong><span id="explanation"></span></div>
+    </section>
+    <details>
+      <summary data-en="How to read this case" data-zh="怎样理解这次回放"></summary>
+      <p class="label" data-en="Original instruction" data-zh="模型收到的原始指令"></p>
+      <blockquote id="prompt" lang="en"></blockquote>
+      <p data-en="At time zero the model gets one observation. PDM tracks the predicted trajectory over four seconds. Each camera group uses the latest recorded timestamp at or before the playback time, with a 3 ms tolerance. The vehicle outline and the speed curve share the playback clock." data-zh="模型接收起点的一组观测，PDM 对预测轨迹跟踪四秒。每组相机画面使用回放时刻及之前最近的日志时间戳，容差 3 毫秒。车身轮廓和速度曲线共用回放时钟。"></p>
+      <p data-en="The two inputs are half a second apart. On the later frame the pedestrian’s center is outside the crossing, but their footprint still overlaps it. That case is shown without a pass or fail label. These are open-loop records from a single scene." data-zh="两组输入相隔半秒。后一帧行人中心移出横道，行人框仍与横道相交，因此只展示轨迹，不作通过或失败判定。本页仅展示同一场景的开环记录。"></p>
+      <p id="record" class="mono"></p>
+    </details>
+    <footer>
+      <a id="original" data-en="Full case in Chinese ↗" data-zh="查看完整案例 ↗"></a>
+      <a href="https://github.com/mmmmmzh/driving-language-atlas/blob/main/data.js" data-en="Trace data" data-zh="轨迹数据"></a>
+      <a href="evidence/result-atlas.json" data-en="All results · JSON" data-zh="汇总结果 · JSON"></a>
+      <a href="https://github.com/mmmmmzh" data-en="May’s profile" data-zh="May 的主页"></a>
+    </footer>
+  </main>
+</body>
+</html>

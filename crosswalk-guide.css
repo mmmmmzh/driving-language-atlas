@@ -1,0 +1,129 @@
+/* Standalone guide for the two archived crosswalk observations. */
+:root {
+  color-scheme: light;
+  --ink: #122c34;
+  --sub: #49646a;
+  --line: #d4e0db;
+  --teal: #08695f;
+  --gold: #f4d362;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+* { box-sizing: border-box }
+body { background: #faf9f3; margin: 0; color: var(--ink); font: 16px/1.48 system-ui, "Microsoft YaHei", sans-serif; font-variant-numeric: tabular-nums }
+.page { max-width: 1192px; margin: auto; padding: 0 36px }
+header { background: #102932; color: #fff }
+a { color: var(--teal); text-underline-offset: 3px }
+.bar, nav, .brand, .camera-head, .controls, .map-legend, .speed-value, .intro, footer { display: flex; align-items: center; gap: 16px }
+.bar, .camera-head, .speed-value, .intro { justify-content: space-between }
+.bar { min-height: 58px }
+.bar a { color: #edf9f5; text-decoration: none }
+.bar a:hover { text-decoration: underline }
+.brand { font-weight: 700; letter-spacing: -.03em; gap: 9px }
+.brand svg { width: 27px; color: var(--gold) }
+button, summary, label, input { cursor: pointer }
+button { font: inherit; font-weight: 600; background: #fff; color: var(--ink); border: 1px solid #bccfc8; border-radius: 7px; padding: 8px 13px }
+button:hover { background: #f1f9f6; border-color: var(--teal) }
+button:active { transform: translateY(1px) }
+button[aria-pressed="true"], #play { background: var(--ink); color: #fff; border-color: var(--ink) }
+button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #db8f25; outline-offset: 3px }
+nav, .controls, .pair, footer, .camera-head { font-size: 14px }
+#language { background: transparent; border-color: #6e8c8e; color: white; padding: 5px 10px }
+h1, p, blockquote { margin: 0 }
+h1 { font-size: clamp(32px,3.5vw,48px); letter-spacing: -.045em; line-height: 1.15; margin: 5px 0 9px }
+.intro { margin: 28px 0 22px; align-items: end }
+.intro p { max-width: 715px; color: var(--sub) }
+.label, .kicker, .mono, #clock { font: 600 12px/1.45 var(--mono); color: var(--sub) }
+.kicker, .label { text-transform: uppercase; letter-spacing: .06em }
+.kicker { color: var(--teal) }
+.pair { display: flex; gap: 6px; white-space: nowrap; margin-top: 7px }
+.camera-head { margin: 10px 0 7px }
+#camera-time { font: 14px var(--mono); margin-left: 4px }
+input { accent-color: var(--teal) }
+#hold { vertical-align: middle; position: relative; bottom: 1px }
+#cameras { display: grid; grid-template-columns: repeat(3,1fr); gap: 3px; border-radius: 10px; overflow: hidden; background: #15313a }
+#cameras a { display: block; position: relative }
+#cameras img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: contain; color: #fff }
+#cameras span { position: absolute; bottom: 7px; left: 8px; background: #102932dc; color: #fff; font-size: 12px; padding: 2px 8px; border-radius: 4px }
+#cameras a:hover span { color: var(--gold) }
+.sub { font-size: 13px; color: var(--sub); margin: 7px 0 16px }
+.board { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden }
+.topline { display: grid; grid-template-columns: 1.43fr 1fr }
+.topline > div { min-width: 0; padding: 16px 20px 9px }
+.map-panel { border-right: 1px solid var(--line) }
+.map-legend { font-size: 12px; color: var(--sub); gap: 15px; flex-wrap: wrap }
+.map-legend span:before { content: ""; display: inline-block; width: 13px; height: 9px; border-radius: 2px; margin-right: 6px; background: #3c9b8c }
+.map-legend .person:before { background: #b987a0 }
+.map-legend .crossing:before { background: repeating-linear-gradient(115deg,#f6e5c6,#f6e5c6 3px,#bd9653 4px,#bd9653 5px) }
+svg { display: block }
+#map, #speed-plot { width: 100%; font: 11px var(--mono) }
+#map { margin: 5px auto 0 }
+#speed { font-size: 30px; line-height: 1.1; color: var(--teal); letter-spacing: -.03em }
+#phase { font-size: 13px; color: var(--sub); text-align: right }
+.controls { padding: 12px 20px; border-top: 1px solid var(--line); gap: 12px }
+.controls button { white-space: nowrap; font-size: 13px }
+#play { min-width: 92px }
+#play:hover { background: #1a5053 }
+#clock { font-size: 15px; color: var(--ink); min-width: 45px }
+#seek { width: 50px; flex: 1; margin: 0; min-height: 32px }
+#result { padding: 15px 20px; color: #6f3719; background: #fff1df; font-size: 15px; line-height: 1.55 }
+#result.neutral { color: #264d57; background: #e9f2f4 }
+#verdict { margin-right: 10px }
+details { padding: 18px 0; border-bottom: 1px solid var(--line) }
+summary { color: var(--teal); font-weight: 600 }
+details p, blockquote { max-width: 76ch; margin: 12px 0 0 }
+blockquote { border-left: 3px solid #dbae41; padding-left: 15px; font-style: italic }
+footer { flex-wrap: wrap; gap: 8px 22px; padding: 17px 0 30px }
+@media(max-width:920px) {
+  .page { padding: 0 22px }
+  .topline { grid-template-columns: 1.2fr 1fr }
+  .topline > div { padding: 12px 14px 6px }
+  .intro { align-items: start; flex-direction: column; gap: 11px; margin: 20px 0 15px }
+  .observations { display: flex; align-items: center; gap: 12px; flex-wrap: wrap }
+  .pair { margin: 0 }
+  .map-legend { gap: 5px 10px; font-size: 11px }
+  .controls { gap: 8px; padding: 10px 14px }
+  .controls button { padding: 7px 9px }
+}
+@media(max-width:720px) {
+  .page { padding: 0 14px }
+  .bar { min-height: 52px; gap: 8px }
+  .brand { font-size: 14px; gap: 6px }
+  .brand svg { width: 20px }
+  nav { font-size: 12px; gap: 9px }
+  #language { padding: 4px 7px }
+  .intro { margin: 17px 0 12px }
+  h1 { font-size: clamp(26px,6vw,34px) }
+  .intro p, #result { font-size: 14px }
+  .kicker, .label, .mono { font-size: 11px }
+  .observations { gap: 5px 12px }
+  .camera-head, .pair, #camera-time { font-size: 12px }
+  .camera-head { gap: 5px; flex-wrap: wrap }
+  #camera-time { margin-left: 0 }
+  .pair button { padding: 6px 10px }
+  #cameras span { font-size: 10px; padding: 1px 4px; left: 3px; bottom: 4px }
+  #cameras { gap: 2px }
+  .sub { font-size: 12px; margin-bottom: 12px }
+  .topline { grid-template-columns: 1fr }
+  .topline > div { padding: 10px 12px 6px }
+  .map-panel { border-right: none; border-bottom: 1px solid var(--line) }
+  #speed-plot { max-height: 118px }
+  #map { max-height: 155px }
+  .controls { display: grid; grid-template-columns: auto 1fr 1fr auto; padding: 10px 12px; gap: 8px }
+  #seek { width: 100%; grid-column: 3/5; min-width: 0 }
+  #minimum { grid-column: 1/3 }
+  #contact { grid-column: 3/5 }
+  .controls button { padding: 7px 4px; font-size: 12px; white-space: normal }
+  #play { min-width: 65px }
+  #result { padding: 12px 14px }
+  #verdict { display: block; margin-bottom: 2px }
+  .map-legend { font-size: 10px }
+  .map-legend span:before { width: 10px; height: 7px; margin-right: 3px }
+  .speed-value { gap: 6px }
+  #phase, details, footer { font-size: 13px }
+  .mono { overflow-wrap: anywhere }
+}
+@media(max-width:365px) {
+  .brand { font-size: 13px }
+  .brand svg { display: none }
+  #language { font-size: 11px }
+}

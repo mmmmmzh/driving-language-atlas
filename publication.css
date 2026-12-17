@@ -126,7 +126,7 @@
 }
 .cover-action:hover { background: #ffe982; }
 .cover-action span { font: 21px/1 Instrument, sans-serif; }
-.cover-actions { display: flex; align-items: center; gap: 23px; }
+.cover-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
 .cover-index { display: inline-flex; align-items: baseline; gap: 8px; color: #eeefe8; font-size: 14px; }
 .cover-index:hover { color: var(--signal); }
 .cover-index span { font-family: Instrument, sans-serif; }
